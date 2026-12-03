@@ -32,12 +32,16 @@ export interface SiteConfigData {
   socialLinks: SocialLink[];
 }
 
-export interface HomeHeroContent {
+export interface HomeHeroSlide {
+  id: string;
   eyebrow: string;
   title: string;
   subtitle: string;
   primaryCta: NavItem;
   secondaryCta: NavItem;
+  image: string;
+  imageAlt: string;
+  caption: string;
 }
 
 export interface HomeFeatureItem {
@@ -45,6 +49,7 @@ export interface HomeFeatureItem {
   title: string;
   description: string;
   tag: string;
+  icon: "layers" | "search" | "zap" | "database";
 }
 
 export interface HomeCtaBanner {
@@ -54,10 +59,12 @@ export interface HomeCtaBanner {
 }
 
 export interface HomePageContent {
-  hero: HomeHeroContent;
+  heroSlides: HomeHeroSlide[];
   pillarsHeading: string;
   pillarsSubheading: string;
   pillars: HomeFeatureItem[];
+  servicesCarouselHeading: string;
+  servicesCarouselSubheading: string;
   ctaBanner: HomeCtaBanner;
 }
 
@@ -71,6 +78,7 @@ export interface AboutValueItem {
   id: string;
   title: string;
   description: string;
+  icon: "shield" | "cpu" | "accessibility" | "compass";
 }
 
 export interface TeamMember {
@@ -87,6 +95,8 @@ export interface AboutPageContent {
   subtitle: string;
   storyHeading: string;
   storyParagraphs: string[];
+  storyImage: string;
+  storyImageAlt: string;
   valuesHeading: string;
   values: AboutValueItem[];
   teamHeading: string;
@@ -103,6 +113,9 @@ export interface ServiceProcessStep {
 export interface ServiceItem {
   slug: string;
   tag: string;
+  icon: "code" | "search" | "palette" | "gauge";
+  image: string;
+  imageAlt: string;
   title: string;
   shortDescription: string;
   overview: string;
@@ -166,6 +179,8 @@ export interface ContactPageContent {
   inquiryTypes: string[];
   detailsHeading: string;
   details: ContactDetailItem[];
+  studioImage: string;
+  studioImageAlt: string;
   responseNote: string;
 }
 
@@ -185,4 +200,33 @@ export interface LegalDocumentContent {
 export interface LegalPagesContent {
   privacy: LegalDocumentContent;
   terms: LegalDocumentContent;
+}
+
+export interface MetricItem {
+  label: string;
+  value: string;
+  detail: string;
+}
+
+export interface StandardItem {
+  id: string;
+  icon: "layers" | "search" | "zap" | "shield";
+  title: string;
+  description: string;
+}
+
+export interface SharedSectionsContent {
+  metricsStrip: MetricItem[];
+  processSection: {
+    eyebrow: string;
+    heading: string;
+    subheading: string;
+    steps: ServiceProcessStep[];
+  };
+  standardsSection: {
+    eyebrow: string;
+    heading: string;
+    subheading: string;
+    items: StandardItem[];
+  };
 }

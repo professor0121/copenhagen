@@ -12,25 +12,31 @@
     "Most company websites become brittle within months because styling, content, SEO metadata, and business logic are tangled together inside individual pages.",
     "Copenhagen approaches web development like a core software product: strict TypeScript boundaries, tokenized CSS custom properties, schema-validated configuration, and technical SEO baked directly into the App Router."
   ],
+  "storyImage": "/images/hero-studio.jpg",
+  "storyImageAlt": "Copenhagen Nordic engineering studio workspace in warm oak and forest green",
   "valuesHeading": "Operating Principles",
   "values": [
     {
       "id": "consistency",
+      "icon": "shield",
       "title": "Consistency Over Shortcuts",
       "description": "Shared design tokens, typed content loaders, and reusable UI primitives eliminate duplicated logic and visual drift."
     },
     {
       "id": "performance",
+      "icon": "cpu",
       "title": "Server-First Performance",
       "description": "We default to React Server Components, optimize media and fonts natively, and keep client-side JavaScript lean."
     },
     {
       "id": "accessibility",
+      "icon": "accessibility",
       "title": "Accessible by Default",
       "description": "Semantic HTML, keyboard navigation, WCAG-conscious contrast, and reduced-motion safeguards are mandatory."
     },
     {
       "id": "transparency",
+      "icon": "compass",
       "title": "Evidence-Based SEO",
       "description": "We follow official search engine documentation, build clean crawlable structures, and avoid ranking gimmicks."
     }
@@ -58,4 +64,3 @@
     }
   ]
 }
-

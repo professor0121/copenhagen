@@ -1,0 +1,77 @@
+{
+  "metricsStrip": [
+    {
+      "label": "Type Safety",
+      "value": "Strict TS",
+      "detail": "Zero any across UI, loaders & APIs"
+    },
+    {
+      "label": "Persistence",
+      "value": "JSON + Zod",
+      "detail": "Schema-validated static content layer"
+    },
+    {
+      "label": "Accessibility",
+      "value": "WCAG 2.2 AA",
+      "detail": "Semantic HTML & reduced-motion safe"
+    },
+    {
+      "label": "Search Ready",
+      "value": "JSON-LD + SEO",
+      "detail": "Native App Router metadata & sitemaps"
+    }
+  ],
+  "processSection": {
+    "eyebrow": "Methodology",
+    "heading": "Consistent Three-Phase Delivery",
+    "subheading": "Every engagement follows an auditable architecture, implementation, and validation workflow.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Analyze & Audit",
+        "description": "Inspect existing requirements, URL structure, performance bottlenecks, and design constraints before writing code."
+      },
+      {
+        "step": "02",
+        "title": "Architect & Tokenize",
+        "description": "Establish CSS custom properties, strict TypeScript interfaces, reusable components, and Schema.org structured data."
+      },
+      {
+        "step": "03",
+        "title": "Validate & Deliver",
+        "description": "Verify TypeScript strict mode, ESLint, responsive breakpoints, accessibility, and clean static production builds."
+      }
+    ]
+  },
+  "standardsSection": {
+    "eyebrow": "Engineering Baseline",
+    "heading": "Included Across Every Engagement",
+    "subheading": "Non-negotiable production standards built into every route, component, and deployment.",
+    "items": [
+      {
+        "id": "tokens",
+        "icon": "layers",
+        "title": "Centralized CSS Variables",
+        "description": "Brand colors, radii, spacing, and typography live in globals.css for effortless light/dark theming and future rebrands."
+      },
+      {
+        "id": "seo",
+        "icon": "search",
+        "title": "Technical SEO & Canonicals",
+        "description": "Programmatic sitemap.ts, robots.ts, canonical URLs, and verified Schema.org JSON-LD blocks on every page."
+      },
+      {
+        "id": "motion",
+        "icon": "zap",
+        "title": "GSAP + Lenis Choreography",
+        "description": "Smooth scroll and subtle onload/onhover animations with automatic cleanup and prefers-reduced-motion fallbacks."
+      },
+      {
+        "id": "security",
+        "icon": "shield",
+        "title": "Validated Inputs & Headers",
+        "description": "Zod runtime validation, strict security response headers, and centralized Axios + TanStack Query state handling."
+      }
+    ]
+  }
+}

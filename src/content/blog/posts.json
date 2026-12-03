@@ -27,6 +27,8 @@
       "publishedAt": "2026-11-15",
       "updatedAt": "2026-11-28",
       "readingTimeMinutes": 5,
+      "image": "/images/service-design.jpg",
+      "imageAlt": "Nordic color palette swatch book and typographic specimen sheet",
       "author": {
         "name": "Copenhagen Architecture Team",
         "role": "UI/UX & Frontend Engineering"
@@ -55,6 +57,8 @@
       "categorySlug": "architecture",
       "publishedAt": "2026-11-18",
       "readingTimeMinutes": 4,
+      "image": "/images/service-architecture.jpg",
+      "imageAlt": "Overhead architectural blueprints and forest-green notebook on oak desk",
       "author": {
         "name": "Copenhagen Architecture Team",
         "role": "Systems Architecture"
@@ -83,6 +87,8 @@
       "categorySlug": "seo",
       "publishedAt": "2026-11-22",
       "readingTimeMinutes": 6,
+      "image": "/images/hero-studio.jpg",
+      "imageAlt": "Minimalist architectural studio monitor displaying clean web architecture",
       "author": {
         "name": "Copenhagen SEO Practice",
         "role": "Technical SEO"
@@ -110,6 +116,8 @@
       "categorySlug": "engineering",
       "publishedAt": "2026-11-26",
       "readingTimeMinutes": 5,
+      "image": "/images/service-performance.jpg",
+      "imageAlt": "Nordic workspace with ultra-wide display showing smooth performance curves",
       "author": {
         "name": "Copenhagen Architecture Team",
         "role": "Motion & Performance"
@@ -132,4 +140,3 @@
     }
   ]
 }
-

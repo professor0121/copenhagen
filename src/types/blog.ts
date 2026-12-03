@@ -22,6 +22,8 @@ export interface BlogPost {
   publishedAt: string;
   updatedAt?: string;
   readingTimeMinutes: number;
+  image: string;
+  imageAlt: string;
   author: BlogAuthor;
   tags: string[];
   sections: BlogSection[];
@@ -33,4 +35,3 @@ export interface BlogContentData {
   categories: BlogCategory[];
   posts: BlogPost[];
 }
-

@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import { HomeSections } from "@/components/home/HomeSections";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getSeoConfig } from "@/config/seo";
-import { getHomePageContent } from "@/lib/content";
+import {
+  getBlogContent,
+  getHomePageContent,
+  getServicesCatalogContent,
+  getSharedSectionsContent,
+} from "@/lib/content";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { buildWebPageSchema } from "@/lib/seo/structured-data";
 
@@ -14,6 +19,9 @@ export function generateMetadata(): Metadata {
 
 export default function HomePage() {
   const content = getHomePageContent();
+  const { services } = getServicesCatalogContent();
+  const blog = getBlogContent();
+  const shared = getSharedSectionsContent();
   const seo = getSeoConfig();
 
   return (
@@ -25,8 +33,13 @@ export default function HomePage() {
           path: "/",
         })}
       />
-      <HomeSections content={content} />
+      <HomeSections
+        content={content}
+        services={services}
+        posts={blog.posts}
+        categories={blog.categories}
+        shared={shared}
+      />
     </>
   );
 }
-

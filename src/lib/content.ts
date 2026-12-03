@@ -10,6 +10,7 @@ import contactJson from "@/content/pages/contact.json";
 import legalJson from "@/content/pages/legal.json";
 import faqsJson from "@/content/faqs.json";
 import blogJson from "@/content/blog/posts.json";
+import sectionsJson from "@/content/sections.json";
 import type {
   AboutPageContent,
   ContactPageContent,
@@ -20,6 +21,7 @@ import type {
   PricingPageContent,
   ServiceItem,
   ServicesCatalogContent,
+  SharedSectionsContent,
   SiteConfigData,
 } from "@/types/site";
 import type { BlogCategory, BlogContentData, BlogPost } from "@/types/blog";
@@ -76,23 +78,34 @@ const seoSchema = z.object({
 });
 
 const homeSchema = z.object({
-  hero: z.object({
-    eyebrow: z.string().min(1),
-    title: z.string().min(1),
-    subtitle: z.string().min(1),
-    primaryCta: navItemSchema,
-    secondaryCta: navItemSchema,
-  }),
+  heroSlides: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        eyebrow: z.string().min(1),
+        title: z.string().min(1),
+        subtitle: z.string().min(1),
+        primaryCta: navItemSchema,
+        secondaryCta: navItemSchema,
+        image: z.string().min(1),
+        imageAlt: z.string().min(1),
+        caption: z.string().min(1),
+      })
+    )
+    .min(1),
   pillarsHeading: z.string().min(1),
   pillarsSubheading: z.string().min(1),
   pillars: z.array(
     z.object({
       id: z.string().min(1),
       tag: z.string().min(1),
+      icon: z.enum(["layers", "search", "zap", "database"]),
       title: z.string().min(1),
       description: z.string().min(1),
     })
   ),
+  servicesCarouselHeading: z.string().min(1),
+  servicesCarouselSubheading: z.string().min(1),
   ctaBanner: z.object({
     title: z.string().min(1),
     description: z.string().min(1),
@@ -107,10 +120,13 @@ const aboutSchema = z.object({
   subtitle: z.string().min(1),
   storyHeading: z.string().min(1),
   storyParagraphs: z.array(z.string().min(1)),
+  storyImage: z.string().min(1),
+  storyImageAlt: z.string().min(1),
   valuesHeading: z.string().min(1),
   values: z.array(
     z.object({
       id: z.string().min(1),
+      icon: z.enum(["shield", "cpu", "accessibility", "compass"]),
       title: z.string().min(1),
       description: z.string().min(1),
     })
@@ -136,6 +152,9 @@ const servicesSchema = z.object({
     z.object({
       slug: z.string().min(1),
       tag: z.string().min(1),
+      icon: z.enum(["code", "search", "palette", "gauge"]),
+      image: z.string().min(1),
+      imageAlt: z.string().min(1),
       title: z.string().min(1),
       shortDescription: z.string().min(1),
       overview: z.string().min(1),
@@ -193,6 +212,8 @@ const contactSchema = z.object({
       href: z.string().optional(),
     })
   ),
+  studioImage: z.string().min(1),
+  studioImageAlt: z.string().min(1),
   responseNote: z.string().min(1),
 });
 
@@ -241,6 +262,8 @@ const blogSchema = z.object({
       publishedAt: z.string().min(1),
       updatedAt: z.string().optional(),
       readingTimeMinutes: z.number().positive(),
+      image: z.string().min(1),
+      imageAlt: z.string().min(1),
       author: z.object({
         name: z.string().min(1),
         role: z.string().min(1),
@@ -254,6 +277,41 @@ const blogSchema = z.object({
       ),
     })
   ),
+});
+
+const sharedSectionsSchema = z.object({
+  metricsStrip: z.array(
+    z.object({
+      label: z.string().min(1),
+      value: z.string().min(1),
+      detail: z.string().min(1),
+    })
+  ),
+  processSection: z.object({
+    eyebrow: z.string().min(1),
+    heading: z.string().min(1),
+    subheading: z.string().min(1),
+    steps: z.array(
+      z.object({
+        step: z.string().min(1),
+        title: z.string().min(1),
+        description: z.string().min(1),
+      })
+    ),
+  }),
+  standardsSection: z.object({
+    eyebrow: z.string().min(1),
+    heading: z.string().min(1),
+    subheading: z.string().min(1),
+    items: z.array(
+      z.object({
+        id: z.string().min(1),
+        icon: z.enum(["layers", "search", "zap", "shield"]),
+        title: z.string().min(1),
+        description: z.string().min(1),
+      })
+    ),
+  }),
 });
 
 function createCachedLoader<T>(schema: z.ZodType<T>, rawData: unknown): () => T {
@@ -308,6 +366,11 @@ export const getBlogContent = createCachedLoader<BlogContentData>(
   blogSchema,
   blogJson
 );
+export const getSharedSectionsContent =
+  createCachedLoader<SharedSectionsContent>(
+    sharedSectionsSchema,
+    sectionsJson
+  );
 
 export function getServiceBySlug(slug: string): ServiceItem | undefined {
   return getServicesCatalogContent().services.find(

@@ -28,10 +28,13 @@ export function CtaBanner({
       <div className="rounded-2xl border border-border bg-primary px-8 py-12 text-primary-foreground shadow-md md:px-12">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <div className="max-w-xl">
-            <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+            <p className="font-mono text-xs uppercase tracking-wider text-accent">
+              Start a Conversation
+            </p>
+            <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">
               {title}
             </h2>
-            <p className="mt-2 text-sm leading-relaxed opacity-90 sm:text-base">
+            <p className="mt-2.5 text-sm leading-relaxed opacity-90 sm:text-base">
               {description}
             </p>
           </div>
@@ -39,14 +42,17 @@ export function CtaBanner({
             asChild
             variant="secondary"
             size="lg"
-            className="shrink-0 bg-accent text-accent-foreground hover:opacity-90"
+            className="group shrink-0 bg-accent text-accent-foreground hover:opacity-90"
           >
             <Link
               href={actionHref}
               onClick={() => trackCTAClick(actionLabel, trackingLocation)}
             >
-              {actionLabel}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <span>{actionLabel}</span>
+              <ArrowRight
+                className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
+                aria-hidden="true"
+              />
             </Link>
           </Button>
         </div>
@@ -54,4 +60,3 @@ export function CtaBanner({
     </Section>
   );
 }
-

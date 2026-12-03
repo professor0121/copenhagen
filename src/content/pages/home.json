@@ -1,45 +1,91 @@
 {
-  "hero": {
-    "eyebrow": "Copenhagen Digital Foundation",
-    "title": "Resilient web architecture engineered for clarity, speed, and scale.",
-    "subtitle": "Built on Next.js App Router, strict TypeScript, centralized design tokens, structured SEO, and accessible interactive primitives.",
-    "primaryCta": {
-      "label": "Explore Services",
-      "href": "/services"
+  "heroSlides": [
+    {
+      "id": "architecture",
+      "eyebrow": "01 / COPENHAGEN DIGITAL FOUNDATION",
+      "title": "Resilient web architecture engineered for clarity, speed, and scale.",
+      "subtitle": "Built on Next.js App Router, strict TypeScript, centralized design tokens, structured SEO, and accessible interactive primitives.",
+      "primaryCta": {
+        "label": "Explore Services",
+        "href": "/services"
+      },
+      "secondaryCta": {
+        "label": "About Copenhagen",
+        "href": "/about"
+      },
+      "image": "/images/hero-studio.jpg",
+      "imageAlt": "Nordic engineering workspace displaying clean dark-green and warm-sand web architecture wireframes",
+      "caption": "Modular App Router Architecture"
     },
-    "secondaryCta": {
-      "label": "About Copenhagen",
-      "href": "/about"
+    {
+      "id": "design-systems",
+      "eyebrow": "02 / TOKENIZED DESIGN SYSTEM",
+      "title": "Unified design tokens built for zero-flash Light and Dark themes.",
+      "subtitle": "Every brand color, spacing scale, and UI primitive inherits from CSS custom properties—making future visual updates effortless.",
+      "primaryCta": {
+        "label": "See Pricing Tiers",
+        "href": "/pricing"
+      },
+      "secondaryCta": {
+        "label": "Read Journal",
+        "href": "/blog"
+      },
+      "image": "/images/service-design.jpg",
+      "imageAlt": "Minimalist Scandinavian color swatch book featuring forest green, sage, warm sand, and cream tokens",
+      "caption": "CSS Variable Single Source of Truth"
+    },
+    {
+      "id": "technical-seo",
+      "eyebrow": "03 / SEARCH & PERFORMANCE",
+      "title": "Technical SEO and Core Web Vitals engineered directly into code.",
+      "subtitle": "Native metadata, canonicals, programmatic sitemaps, Schema.org JSON-LD, and GSAP + Lenis motion that respects reduced-motion preferences.",
+      "primaryCta": {
+        "label": "Start a Project",
+        "href": "/contact"
+      },
+      "secondaryCta": {
+        "label": "SEO Architecture",
+        "href": "/services/technical-seo-architecture"
+      },
+      "image": "/images/service-performance.jpg",
+      "imageAlt": "Minimalist Nordic desk with ultra-wide display showing calm web performance telemetry",
+      "caption": "Core Web Vitals & Schema.org Ready"
     }
-  },
-  "pillarsHeading": "Core Engineering Pillars",
-  "pillarsSubheading": "Every layer is modular, configuration-driven, and designed for long-term maintainability without unnecessary complexity.",
+  ],
+  "pillarsHeading": "Built on four structural disciplines",
+  "pillarsSubheading": "Every engagement is anchored by measurable performance budgets, strict type safety, and maintainable design tokens.",
   "pillars": [
     {
       "id": "design-system",
-      "tag": "01 / Design System",
-      "title": "Tokenized Theme Architecture",
+      "tag": "01 / DESIGN SYSTEM",
+      "icon": "layers",
+      "title": "Tokenized Component Architecture",
       "description": "Centralized CSS custom properties power light, dark, and system themes with zero-flash initial rendering and instant palette updates."
     },
     {
       "id": "technical-seo",
-      "tag": "02 / Technical SEO",
-      "title": "Search & Schema Readiness",
+      "tag": "02 / TECHNICAL SEO",
+      "icon": "search",
+      "title": "Semantic Structure & Crawlability",
       "description": "Native App Router metadata, canonical URLs, dynamic sitemap and robots routes, and Schema.org JSON-LD structured data."
     },
     {
       "id": "motion-performance",
-      "tag": "03 / Motion & Speed",
+      "tag": "03 / MOTION & SPEED",
+      "icon": "zap",
       "title": "GSAP + Lenis Precision",
       "description": "Smooth scrolling and scroll-triggered reveals wrapped in clean GSAP contexts that respect prefers-reduced-motion."
     },
     {
       "id": "type-safe-content",
-      "tag": "04 / Content & State",
+      "tag": "04 / CONTENT & STATE",
+      "icon": "database",
       "title": "Schema-Validated JSON Data",
       "description": "Centralized JSON content validated with Zod, paired with Zustand UI state and centralized Axios + TanStack Query infrastructure."
     }
   ],
+  "servicesCarouselHeading": "Enterprise Services",
+  "servicesCarouselSubheading": "Explore our core capabilities in interactive detail—each backed by clear deliverables and typed architecture.",
   "ctaBanner": {
     "title": "Ready to customize for your brand",
     "description": "Review our modular service capabilities or start a project conversation with our architecture team.",

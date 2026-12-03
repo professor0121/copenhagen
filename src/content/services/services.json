@@ -15,7 +15,10 @@
   "services": [
     {
       "slug": "web-engineering",
-      "tag": "01 / Engineering",
+      "tag": "01 / ENGINEERING",
+      "icon": "code",
+      "image": "/images/service-architecture.jpg",
+      "imageAlt": "Architectural grid blueprints and silver laptop on a warm oak engineering desk",
       "title": "Enterprise Web Engineering",
       "shortDescription": "Production Next.js App Router applications with strict TypeScript, modular architecture, and zero unnecessary backend bloat.",
       "overview": "We design and build modern Next.js applications engineered around Server Components, clean domain boundaries, and schema-validated configuration so your site remains fast and easy to extend.",
@@ -57,7 +60,10 @@
     },
     {
       "slug": "technical-seo-architecture",
-      "tag": "02 / Search",
+      "tag": "02 / SEARCH",
+      "icon": "search",
+      "image": "/images/hero-studio.jpg",
+      "imageAlt": "Calm Scandinavian studio monitor showing clean web structure and search metadata",
       "title": "Technical SEO Architecture",
       "shortDescription": "Search-engine-first Next.js implementation covering metadata, canonicalization, sitemaps, and Schema.org JSON-LD.",
       "overview": "Technical SEO works best when built directly into the application layer. We implement native App Router metadata APIs, structured data, clean crawl paths, and Google Search Console readiness.",
@@ -99,7 +105,10 @@
     },
     {
       "slug": "design-systems",
-      "tag": "03 / Design Systems",
+      "tag": "03 / DESIGN SYSTEMS",
+      "icon": "palette",
+      "image": "/images/service-design.jpg",
+      "imageAlt": "Scandinavian design system swatch book with forest green, sage, warm sand, and cream palettes",
       "title": "Design Systems & Motion",
       "shortDescription": "Tokenized CSS custom properties, light/dark/system theming, and accessible GSAP + Lenis interactions.",
       "overview": "We bridge brand identity and frontend implementation using CSS variables as a single source of truth, paired with Radix-based UI primitives and motion that respects reduced-motion preferences.",
@@ -141,7 +150,10 @@
     },
     {
       "slug": "performance-optimization",
-      "tag": "04 / Performance",
+      "tag": "04 / PERFORMANCE",
+      "icon": "gauge",
+      "image": "/images/service-performance.jpg",
+      "imageAlt": "Nordic workspace with ultra-wide monitor displaying Core Web Vitals performance telemetry",
       "title": "Core Web Vitals & Speed",
       "shortDescription": "Server-first rendering, bundle discipline, image/font optimization, and Core Web Vitals tuning.",
       "overview": "Fast websites convert better and preserve crawl budget. We eliminate unnecessary client JavaScript, optimize media and font delivery, and verify real-world responsiveness across devices.",
@@ -183,4 +195,3 @@
     }
   ]
 }
-

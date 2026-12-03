@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 import { CtaBanner } from "@/components/common/CtaBanner";
 import { PageHeader } from "@/components/common/PageHeader";
+import { RevealGroup } from "@/components/common/RevealGroup";
 import { Section } from "@/components/common/Section";
+import { FaqGridSection } from "@/components/sections/FaqGridSection";
+import { MetricsStripSection } from "@/components/sections/MetricsStripSection";
+import { ProcessStepsSection } from "@/components/sections/ProcessStepsSection";
+import { ServicesCarouselSection } from "@/components/sections/ServicesCarouselSection";
+import { StandardsGridSection } from "@/components/sections/StandardsGridSection";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { Button } from "@/components/ui/button";
+import { ServiceCard } from "@/components/services/ServiceCard";
 import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { getServicesCatalogContent } from "@/lib/content";
+  getFaqsContent,
+  getServicesCatalogContent,
+  getSharedSectionsContent,
+} from "@/lib/content";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { buildWebPageSchema } from "@/lib/seo/structured-data";
 
@@ -29,6 +30,8 @@ export function generateMetadata(): Metadata {
 
 export default function ServicesPage() {
   const catalog = getServicesCatalogContent();
+  const shared = getSharedSectionsContent();
+  const faqs = getFaqsContent();
 
   return (
     <>
@@ -40,6 +43,7 @@ export default function ServicesPage() {
         })}
       />
 
+      {/* 1. Common Hero */}
       <PageHeader
         breadcrumbs={[
           { name: "Home", href: "/" },
@@ -50,56 +54,61 @@ export default function ServicesPage() {
         subtitle={catalog.subtitle}
       />
 
-      <Section>
-        <div className="grid gap-6 md:grid-cols-2">
-          {catalog.services.map((service) => (
-            <Card
-              key={service.slug}
-              className="flex flex-col justify-between transition-colors hover:border-secondary"
-            >
-              <CardHeader>
-                <div className="flex items-center justify-between gap-3">
-                  <span className="text-xs font-semibold uppercase tracking-wider text-secondary">
-                    {service.tag}
-                  </span>
-                  <span className="text-xs text-muted-foreground">
-                    {service.timeline}
-                  </span>
-                </div>
-                <CardTitle className="mt-2 text-2xl">{service.title}</CardTitle>
-                <CardDescription className="mt-2">
-                  {service.shortDescription}
-                </CardDescription>
-              </CardHeader>
+      {/* 2. Metrics Strip */}
+      <MetricsStripSection items={shared.metricsStrip} />
 
-              <CardContent className="space-y-5">
-                <ul className="space-y-2">
-                  {service.deliverables.slice(0, 3).map((item) => (
-                    <li
-                      key={item}
-                      className="flex items-start gap-2.5 text-sm text-foreground"
-                    >
-                      <CheckCircle2
-                        className="mt-0.5 h-4 w-4 shrink-0 text-secondary"
-                        aria-hidden="true"
-                      />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
+      {/* 3. Featured Capabilities Carousel */}
+      <ServicesCarouselSection
+        eyebrow="Featured Carousel"
+        heading="Capabilities Overview"
+        subheading="Browse our modular services interactively or jump straight into detailed technical scope."
+        services={catalog.services}
+        className="bg-surface/50"
+      />
 
-                <Button asChild variant="outline" className="w-full justify-between">
-                  <Link href={`/services/${service.slug}`}>
-                    <span>View Service Details</span>
-                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                </Button>
-              </CardContent>
-            </Card>
-          ))}
+      {/* 4. All Services Grid */}
+      <Section className="border-t border-border">
+        <div className="mb-8 max-w-2xl">
+          <p className="font-mono text-xs uppercase tracking-wider text-secondary">
+            Full Catalog
+          </p>
+          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+            Detailed Service Tracks
+          </h2>
         </div>
+
+        <RevealGroup mode="scroll" className="grid gap-6 md:grid-cols-2">
+          {catalog.services.map((service) => (
+            <ServiceCard
+              key={service.slug}
+              service={service}
+              deliverableLimit={3}
+            />
+          ))}
+        </RevealGroup>
       </Section>
 
+      {/* 5. Delivery Process */}
+      <ProcessStepsSection
+        eyebrow={shared.processSection.eyebrow}
+        heading={shared.processSection.heading}
+        subheading={shared.processSection.subheading}
+        steps={shared.processSection.steps}
+        className="bg-surface/50"
+      />
+
+      {/* 6. Engineering Baseline */}
+      <StandardsGridSection
+        eyebrow={shared.standardsSection.eyebrow}
+        heading={shared.standardsSection.heading}
+        subheading={shared.standardsSection.subheading}
+        items={shared.standardsSection.items}
+      />
+
+      {/* 7. Frequently Asked Questions */}
+      <FaqGridSection faqs={faqs} className="bg-surface/50" />
+
+      {/* 8. Common CTA Banner */}
       <CtaBanner
         title="Need a tailored technical roadmap?"
         description="Compare engagement models on our pricing page or send us your project requirements."
@@ -110,4 +119,3 @@ export default function ServicesPage() {
     </>
   );
 }
-
