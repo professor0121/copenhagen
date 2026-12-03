@@ -100,7 +100,9 @@ function ContactFormInner({
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="text-2xl">{heading}</CardTitle>
+        <CardTitle as="h2" className="text-2xl">
+          {heading}
+        </CardTitle>
         <CardDescription>{subheading}</CardDescription>
       </CardHeader>
       <CardContent>

@@ -91,7 +91,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
           <aside className="space-y-6">
             <Card>
               <CardHeader>
-                <CardTitle>{contact.detailsHeading}</CardTitle>
+                <CardTitle as="h2">{contact.detailsHeading}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-sm">
                 {contact.details.map((item) => (

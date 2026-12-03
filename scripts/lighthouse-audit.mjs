@@ -4,7 +4,7 @@ import path from "node:path";
 import * as chromeLauncher from "chrome-launcher";
 import lighthouse from "lighthouse";
 
-const PORT = 3000;
+const PORT = Number(process.env.LIGHTHOUSE_PORT || 3410);
 const BASE_URL = `http://127.0.0.1:${PORT}`;
 const DEFAULT_ROUTES = ["/", "/about", "/services", "/pricing", "/blog", "/contact"];
 

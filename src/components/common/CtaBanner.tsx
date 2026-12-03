@@ -28,7 +28,7 @@ export function CtaBanner({
       <div className="rounded-2xl border border-border bg-primary px-8 py-12 text-primary-foreground shadow-md md:px-12">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <div className="max-w-xl">
-            <p className="font-mono text-xs uppercase tracking-wider text-accent">
+            <p className="font-mono text-xs uppercase tracking-wider text-primary-foreground/85">
               Start a Conversation
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">

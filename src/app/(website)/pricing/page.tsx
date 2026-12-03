@@ -85,9 +85,11 @@ export default function PricingPage() {
             >
               <CardHeader>
                 <div className="flex items-center justify-between gap-2">
-                  <CardTitle className="text-xl">{tier.name}</CardTitle>
+                  <CardTitle as="h2" className="text-xl">
+                    {tier.name}
+                  </CardTitle>
                   {tier.badge ? (
-                    <span className="rounded-full bg-accent px-2.5 py-0.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-accent-foreground">
+                    <span className="rounded-full bg-primary px-2.5 py-0.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-primary-foreground">
                       {tier.badge}
                     </span>
                   ) : null}
