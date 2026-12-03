@@ -1,0 +1,14 @@
+{
+  "titleTemplate": "%s | Copenhagen",
+  "defaultTitle": "Copenhagen — Modern Digital Engineering & Web Architecture",
+  "defaultDescription": "Production-ready web architecture built with Next.js, TypeScript, accessible UI primitives, technical SEO, and performance-first engineering.",
+  "keywords": [
+    "web engineering",
+    "Next.js architecture",
+    "technical SEO",
+    "enterprise web development"
+  ],
+  "locale": "en_US",
+  "ogImagePath": "/og-image.png"
+}
+

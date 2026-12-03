@@ -1,0 +1,69 @@
+{
+  "seo": {
+    "title": "Pricing",
+    "description": "Transparent engagement tiers for Next.js architecture, technical SEO implementation, and enterprise web development.",
+    "keywords": ["web development pricing", "Next.js engagement", "technical SEO packages"]
+  },
+  "eyebrow": "Pricing & Engagements",
+  "title": "Structured tiers tailored to your platform stage.",
+  "subtitle": "Configurable engagement placeholders in src/content/pages/pricing.json. Update figures and scope to match your commercial model.",
+  "tiers": [
+    {
+      "id": "foundation",
+      "name": "Core Foundation",
+      "priceLabel": "Custom Scope",
+      "billingNote": "Ideal for early launch & technical audit",
+      "description": "Essential Next.js App Router setup, tokenized design system, and baseline technical SEO.",
+      "features": [
+        "Strict TypeScript + Tailwind CSS + shadcn/ui setup",
+        "Centralized CSS variable palette & Light/Dark switcher",
+        "Metadata API, sitemap.ts, robots.ts & Organization JSON-LD",
+        "Typecheck, ESLint & production build validation"
+      ],
+      "cta": {
+        "label": "Inquire About Foundation",
+        "href": "/contact?plan=foundation"
+      }
+    },
+    {
+      "id": "growth",
+      "name": "Growth Platform",
+      "badge": "Recommended",
+      "highlighted": true,
+      "priceLabel": "Fixed Milestone",
+      "billingNote": "Full marketing site + blog + technical SEO",
+      "description": "Complete multi-page architecture with centralized JSON CMS layer, analytics, and GSAP motion.",
+      "features": [
+        "All Core Foundation deliverables",
+        "Service, Pricing, About, Contact & Blog routes",
+        "GSAP ScrollTrigger + Lenis smooth scroll integration",
+        "GA4 / GTM / Meta Pixel event tracking utilities",
+        "Schema.org Service, Article & BreadcrumbList markup"
+      ],
+      "cta": {
+        "label": "Start Growth Engagement",
+        "href": "/contact?plan=growth"
+      }
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise Retainer",
+      "priceLabel": "Monthly Partnership",
+      "billingNote": "Ongoing architecture, SEO & Core Web Vitals",
+      "description": "Continuous engineering, Search Console monitoring, experimentation, and feature expansion.",
+      "features": [
+        "Dedicated senior architecture & technical SEO support",
+        "Core Web Vitals (LCP, INP, CLS) profiling & tuning",
+        "Custom API integrations via Axios & TanStack Query",
+        "Ongoing content optimization & technical audits"
+      ],
+      "cta": {
+        "label": "Discuss Enterprise Needs",
+        "href": "/contact?plan=enterprise"
+      }
+    }
+  ],
+  "faqHeading": "Frequently Asked Questions",
+  "faqSubheading": "Common questions around project architecture, content management, and SEO readiness."
+}
+

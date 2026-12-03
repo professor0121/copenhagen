@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "eyebrow": "Copenhagen Digital Foundation",
+    "title": "Resilient web architecture engineered for clarity, speed, and scale.",
+    "subtitle": "Built on Next.js App Router, strict TypeScript, centralized design tokens, structured SEO, and accessible interactive primitives.",
+    "primaryCta": {
+      "label": "Explore Services",
+      "href": "/services"
+    },
+    "secondaryCta": {
+      "label": "About Copenhagen",
+      "href": "/about"
+    }
+  },
+  "pillarsHeading": "Core Engineering Pillars",
+  "pillarsSubheading": "Every layer is modular, configuration-driven, and designed for long-term maintainability without unnecessary complexity.",
+  "pillars": [
+    {
+      "id": "design-system",
+      "tag": "01 / Design System",
+      "title": "Tokenized Theme Architecture",
+      "description": "Centralized CSS custom properties power light, dark, and system themes with zero-flash initial rendering and instant palette updates."
+    },
+    {
+      "id": "technical-seo",
+      "tag": "02 / Technical SEO",
+      "title": "Search & Schema Readiness",
+      "description": "Native App Router metadata, canonical URLs, dynamic sitemap and robots routes, and Schema.org JSON-LD structured data."
+    },
+    {
+      "id": "motion-performance",
+      "tag": "03 / Motion & Speed",
+      "title": "GSAP + Lenis Precision",
+      "description": "Smooth scrolling and scroll-triggered reveals wrapped in clean GSAP contexts that respect prefers-reduced-motion."
+    },
+    {
+      "id": "type-safe-content",
+      "tag": "04 / Content & State",
+      "title": "Schema-Validated JSON Data",
+      "description": "Centralized JSON content validated with Zod, paired with Zustand UI state and centralized Axios + TanStack Query infrastructure."
+    }
+  ],
+  "ctaBanner": {
+    "title": "Ready to customize for your brand",
+    "description": "Review our modular service capabilities or start a project conversation with our architecture team.",
+    "action": {
+      "label": "Get in Touch",
+      "href": "/contact"
+    }
+  }
+}

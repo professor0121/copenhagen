@@ -1,0 +1,61 @@
+{
+  "seo": {
+    "title": "About",
+    "description": "Learn about Copenhagen's engineering standards, modular Next.js architecture philosophy, and senior delivery approach.",
+    "keywords": ["about Copenhagen", "web engineering studio", "Next.js architecture"]
+  },
+  "eyebrow": "About Copenhagen",
+  "title": "Built on engineering discipline, clarity, and measurable quality.",
+  "subtitle": "We partner with technology-focused organizations to architect websites that stay fast, search-ready, and maintainable long after launch.",
+  "storyHeading": "Our Engineering Philosophy",
+  "storyParagraphs": [
+    "Most company websites become brittle within months because styling, content, SEO metadata, and business logic are tangled together inside individual pages.",
+    "Copenhagen approaches web development like a core software product: strict TypeScript boundaries, tokenized CSS custom properties, schema-validated configuration, and technical SEO baked directly into the App Router."
+  ],
+  "valuesHeading": "Operating Principles",
+  "values": [
+    {
+      "id": "consistency",
+      "title": "Consistency Over Shortcuts",
+      "description": "Shared design tokens, typed content loaders, and reusable UI primitives eliminate duplicated logic and visual drift."
+    },
+    {
+      "id": "performance",
+      "title": "Server-First Performance",
+      "description": "We default to React Server Components, optimize media and fonts natively, and keep client-side JavaScript lean."
+    },
+    {
+      "id": "accessibility",
+      "title": "Accessible by Default",
+      "description": "Semantic HTML, keyboard navigation, WCAG-conscious contrast, and reduced-motion safeguards are mandatory."
+    },
+    {
+      "id": "transparency",
+      "title": "Evidence-Based SEO",
+      "description": "We follow official search engine documentation, build clean crawlable structures, and avoid ranking gimmicks."
+    }
+  ],
+  "teamHeading": "Core Practice Leads",
+  "teamSubheading": "Placeholder leadership profiles stored in src/content/pages/about.json—ready to update with your team details.",
+  "team": [
+    {
+      "id": "lead-architect",
+      "name": "Principal Web Architect",
+      "role": "System Architecture & Next.js",
+      "bio": "Oversees modular App Router design, strict TypeScript contracts, and long-term platform maintainability."
+    },
+    {
+      "id": "seo-strategist",
+      "name": "Technical SEO Lead",
+      "role": "Search Architecture & Analytics",
+      "bio": "Leads crawlability audits, Schema.org structured data, Search Console readiness, and GA4 instrumentation."
+    },
+    {
+      "id": "ui-engineer",
+      "name": "Design Systems Engineer",
+      "role": "UI Primitives & Motion",
+      "bio": "Maintains CSS variable tokens, accessible shadcn/ui components, and GSAP + Lenis interactions."
+    }
+  ]
+}
+

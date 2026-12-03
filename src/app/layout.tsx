@@ -1,0 +1,86 @@
+import { Suspense, type ReactNode } from "react";
+import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
+import { AppProviders } from "@/components/providers/AppProviders";
+import { AnalyticsScripts } from "@/components/analytics/AnalyticsScripts";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { OrganizationSchema } from "@/components/seo/OrganizationSchema";
+import { getSeoConfig } from "@/config/seo";
+import { THEME_STORAGE_KEY } from "@/lib/constants";
+import { buildWebSiteSchema } from "@/lib/seo/structured-data";
+import "./globals.css";
+
+const geistSans = Geist({
+  subsets: ["latin"],
+  variable: "--font-geist-sans",
+  display: "swap",
+});
+
+const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  variable: "--font-geist-mono",
+  display: "swap",
+});
+
+export function generateMetadata(): Metadata {
+  const seo = getSeoConfig();
+
+  return {
+    metadataBase: new URL(seo.siteUrl),
+    title: {
+      default: seo.defaultTitle,
+      template: seo.titleTemplate,
+    },
+    description: seo.defaultDescription,
+    keywords: seo.keywords,
+    ...(seo.gscVerification
+      ? {
+          verification: {
+            google: seo.gscVerification,
+          },
+        }
+      : {}),
+  };
+}
+
+const themeInitScript = `
+(function() {
+  try {
+    var key = '${THEME_STORAGE_KEY}';
+    var stored = localStorage.getItem(key);
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var resolved = stored === 'dark' || (stored !== 'light' && prefersDark) ? 'dark' : 'light';
+    var root = document.documentElement;
+    if (resolved === 'dark') root.classList.add('dark');
+    else root.classList.remove('dark');
+    root.dataset.theme = resolved;
+  } catch (e) {}
+})();
+`;
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: ReactNode;
+}>) {
+  return (
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable}`}
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <OrganizationSchema />
+        <JsonLd data={buildWebSiteSchema()} />
+      </head>
+      <body className="min-h-screen bg-background text-foreground antialiased">
+        <AppProviders>{children}</AppProviders>
+        <Suspense fallback={null}>
+          <AnalyticsScripts />
+        </Suspense>
+      </body>
+    </html>
+  );
+}
+

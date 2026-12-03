@@ -1,0 +1,23 @@
+[
+  {
+    "id": "no-database",
+    "question": "Does this architecture require an external database?",
+    "answer": "No. Static pages, services, pricing tiers, and editorial posts are managed through Zod-validated JSON files in src/content/. A database is only introduced if future transactional or user-generated requirements demand one."
+  },
+  {
+    "id": "theme-customization",
+    "question": "How easy is it to change the brand color palette later?",
+    "answer": "All brand colors are centralized as CSS custom properties in src/app/globals.css (--brand-forest, --brand-sage, --brand-sand, --brand-cream) and mirrored in src/config/theme.ts for server-generated icons and Open Graph images."
+  },
+  {
+    "id": "seo-readiness",
+    "question": "Is Google Search Console and GA4 tracking included?",
+    "answer": "Yes. You only need to populate NEXT_PUBLIC_GSC_VERIFICATION, NEXT_PUBLIC_GA4_ID, NEXT_PUBLIC_GTM_ID, or NEXT_PUBLIC_META_PIXEL_ID inside .env.local."
+  },
+  {
+    "id": "accessibility-motion",
+    "question": "How are animations handled for users who prefer reduced motion?",
+    "answer": "Both SmoothScrollProvider (Lenis) and GSAP scroll reveals check prefers-reduced-motion via useReducedMotion() and disable smooth-scroll inertia and entrance animations automatically."
+  }
+]
+

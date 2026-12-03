@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "title": "Contact",
+    "description": "Start a conversation with Copenhagen about Next.js web engineering, design systems, or technical SEO.",
+    "keywords": ["contact Copenhagen", "Next.js consultation", "technical SEO inquiry"]
+  },
+  "eyebrow": "Contact",
+  "title": "Let's plan your next web architecture milestone.",
+  "subtitle": "Share your goals, timeline, and technical requirements. All form submissions are validated with Zod and wired through the centralized Axios + TanStack Query client.",
+  "formHeading": "Project Inquiry",
+  "formSubheading": "Fill in the details below and we will respond within one business day.",
+  "inquiryTypes": [
+    "Enterprise Web Engineering",
+    "Technical SEO Architecture",
+    "Design System & Motion",
+    "Core Web Vitals Optimization",
+    "General Consultation"
+  ],
+  "detailsHeading": "Direct Channels",
+  "details": [
+    {
+      "label": "Email",
+      "value": "hello@example.com",
+      "href": "mailto:hello@example.com"
+    },
+    {
+      "label": "Location",
+      "value": "Copenhagen"
+    },
+    {
+      "label": "Availability",
+      "value": "Monday – Friday, 09:00 – 17:30 CET"
+    }
+  ],
+  "responseNote": "Note: This starter endpoint validates and logs submissions safely on the server. Connect your preferred email provider or webhook inside src/app/api/contact/route.ts when deploying."
+}
+

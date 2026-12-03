@@ -1,0 +1,61 @@
+{
+  "privacy": {
+    "seo": {
+      "title": "Privacy Policy",
+      "description": "How Copenhagen collects, validates, and protects visitor and inquiry data."
+    },
+    "title": "Privacy Policy",
+    "lastUpdated": "2026-12-03",
+    "intro": "This Privacy Policy template outlines how information submitted through this website or collected via optional analytics tools is handled. Update it to match your organization's legal entity and jurisdiction before launch.",
+    "sections": [
+      {
+        "heading": "1. Information You Provide",
+        "body": [
+          "When you submit an inquiry through our contact form, we process your name, email address, organization, inquiry category, and message strictly to respond to your request."
+        ]
+      },
+      {
+        "heading": "2. Analytics & Cookies",
+        "body": [
+          "Analytics scripts (such as Google Analytics 4, Google Tag Manager, or Meta Pixel) only load when configured via environment variables and should be paired with your organization's consent preferences."
+        ]
+      },
+      {
+        "heading": "3. Contact",
+        "body": [
+          "For privacy questions or data removal requests, contact us at the email address listed in our footer."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "seo": {
+      "title": "Terms of Service",
+      "description": "Terms governing the use of the Copenhagen website and informational resources."
+    },
+    "title": "Terms of Service",
+    "lastUpdated": "2026-12-03",
+    "intro": "These Terms of Service template terms govern access to and use of this website. Review and customize them with legal counsel prior to production release.",
+    "sections": [
+      {
+        "heading": "1. Informational Content",
+        "body": [
+          "All articles, technical guides, and service descriptions published on this website are provided for general informational purposes and do not constitute a binding commercial agreement until confirmed in writing."
+        ]
+      },
+      {
+        "heading": "2. Intellectual Property",
+        "body": [
+          "All original trademarks, design assets, and written materials remain the property of their respective owners."
+        ]
+      },
+      {
+        "heading": "3. Limitation of Liability",
+        "body": [
+          "We strive to keep all published technical information accurate and current, but provide the website on an as-is basis without warranties of any kind."
+        ]
+      }
+    ]
+  }
+}
+

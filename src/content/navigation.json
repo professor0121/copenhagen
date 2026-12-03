@@ -1,0 +1,37 @@
+{
+  "header": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Services", "href": "/services" },
+    { "label": "Pricing", "href": "/pricing" },
+    { "label": "Blog", "href": "/blog" }
+  ],
+  "cta": {
+    "label": "Contact",
+    "href": "/contact"
+  },
+  "footerColumns": [
+    {
+      "title": "Company",
+      "links": [
+        { "label": "Home", "href": "/" },
+        { "label": "About", "href": "/about" },
+        { "label": "Pricing", "href": "/pricing" },
+        { "label": "Contact", "href": "/contact" }
+      ]
+    },
+    {
+      "title": "Capabilities",
+      "links": [
+        { "label": "All Services", "href": "/services" },
+        { "label": "Web Engineering", "href": "/services/web-engineering" },
+        { "label": "Technical SEO", "href": "/services/technical-seo-architecture" },
+        { "label": "Engineering Blog", "href": "/blog" }
+      ]
+    }
+  ],
+  "legalLinks": [
+    { "label": "Privacy Policy", "href": "/privacy" },
+    { "label": "Terms of Service", "href": "/terms" }
+  ]
+}

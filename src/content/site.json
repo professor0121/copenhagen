@@ -1,0 +1,21 @@
+{
+  "name": "Copenhagen",
+  "tagline": "Modern Digital Engineering & Web Architecture",
+  "description": "Enterprise-grade technology solutions built with clarity, speed, and technical precision.",
+  "email": "hello@example.com",
+  "location": "Copenhagen",
+  "copyrightName": "Copenhagen",
+  "socialLinks": [
+    {
+      "platform": "github",
+      "url": "https://github.com",
+      "label": "GitHub"
+    },
+    {
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com",
+      "label": "LinkedIn"
+    }
+  ]
+}
+

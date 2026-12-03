@@ -1,0 +1,186 @@
+{
+  "seo": {
+    "title": "Services",
+    "description": "End-to-end Next.js web engineering, technical SEO architecture, design systems, and Core Web Vitals performance optimization.",
+    "keywords": [
+      "Next.js engineering services",
+      "technical SEO architecture",
+      "design systems",
+      "web performance optimization"
+    ]
+  },
+  "eyebrow": "Services",
+  "title": "Engineering & SEO capabilities built for production scale.",
+  "subtitle": "Modular engagements designed to help technology teams ship fast, search-ready, maintainable web platforms.",
+  "services": [
+    {
+      "slug": "web-engineering",
+      "tag": "01 / Engineering",
+      "title": "Enterprise Web Engineering",
+      "shortDescription": "Production Next.js App Router applications with strict TypeScript, modular architecture, and zero unnecessary backend bloat.",
+      "overview": "We design and build modern Next.js applications engineered around Server Components, clean domain boundaries, and schema-validated configuration so your site remains fast and easy to extend.",
+      "timeline": "4–8 weeks",
+      "idealFor": "Technology companies launching or replatforming their core web presence.",
+      "deliverables": [
+        "Next.js App Router architecture with strict TypeScript",
+        "Centralized JSON content layer with Zod runtime validation",
+        "Accessible, responsive component library powered by shadcn/ui",
+        "Production CI checks for type safety, linting, and static builds"
+      ],
+      "outcomes": [
+        "Predictable codebase structure across growing engineering teams",
+        "Zero-database static simplicity where dynamic persistence is not required",
+        "Clean handoff with typed interfaces and maintainable conventions"
+      ],
+      "process": [
+        {
+          "step": "01",
+          "title": "Architecture Blueprint",
+          "description": "Audit existing constraints, map routes and data contracts, and establish folder conventions."
+        },
+        {
+          "step": "02",
+          "title": "Foundation & Components",
+          "description": "Build design tokens, layout primitives, and reusable domain components."
+        },
+        {
+          "step": "03",
+          "title": "Validation & Handoff",
+          "description": "Verify TypeScript strict checks, accessibility, responsive layout, and production builds."
+        }
+      ],
+      "seo": {
+        "title": "Enterprise Web Engineering",
+        "description": "Production Next.js App Router and TypeScript web engineering services built for maintainability, security, and scale.",
+        "keywords": ["Next.js development", "enterprise web engineering", "TypeScript web architecture"]
+      }
+    },
+    {
+      "slug": "technical-seo-architecture",
+      "tag": "02 / Search",
+      "title": "Technical SEO Architecture",
+      "shortDescription": "Search-engine-first Next.js implementation covering metadata, canonicalization, sitemaps, and Schema.org JSON-LD.",
+      "overview": "Technical SEO works best when built directly into the application layer. We implement native App Router metadata APIs, structured data, clean crawl paths, and Google Search Console readiness.",
+      "timeline": "2–4 weeks",
+      "idealFor": "Teams seeking sustainable organic discoverability without brittle plugins or hacks.",
+      "deliverables": [
+        "Dynamic generateMetadata() and canonical URL helpers",
+        "Programmatic sitemap.ts, robots.ts, and opengraph-image generation",
+        "Page-specific JSON-LD schemas (Organization, WebSite, Service, Article, BreadcrumbList)",
+        "Technical crawlability, heading hierarchy, and internal linking audit"
+      ],
+      "outcomes": [
+        "Clean indexation signals with zero duplicate canonical conflicts",
+        "Rich result eligibility backed strictly by visible page content",
+        "Search Console and GA4 event instrumentation ready for measurement"
+      ],
+      "process": [
+        {
+          "step": "01",
+          "title": "Discovery & Crawl Audit",
+          "description": "Inspect URL architecture, indexing directives, metadata gaps, and Core Web Vitals."
+        },
+        {
+          "step": "02",
+          "title": "Native Next.js Implementation",
+          "description": "Wire centralized SEO config, canonicals, sitemaps, and Schema.org JSON-LD."
+        },
+        {
+          "step": "03",
+          "title": "Verification & Roadmap",
+          "description": "Validate structured data output and outline a 30/60/90-day organic growth plan."
+        }
+      ],
+      "seo": {
+        "title": "Technical SEO Architecture",
+        "description": "Native Next.js technical SEO implementation including Metadata API, canonicals, sitemaps, and Schema.org JSON-LD.",
+        "keywords": ["technical SEO", "Next.js SEO", "Schema.org JSON-LD"]
+      }
+    },
+    {
+      "slug": "design-systems",
+      "tag": "03 / Design Systems",
+      "title": "Design Systems & Motion",
+      "shortDescription": "Tokenized CSS custom properties, light/dark/system theming, and accessible GSAP + Lenis interactions.",
+      "overview": "We bridge brand identity and frontend implementation using CSS variables as a single source of truth, paired with Radix-based UI primitives and motion that respects reduced-motion preferences.",
+      "timeline": "3–6 weeks",
+      "idealFor": "Product and marketing sites needing visual consistency and effortless future rebranding.",
+      "deliverables": [
+        "Centralized CSS custom properties for color, typography, spacing, and elevation",
+        "Zero-flash Light, Dark, and System theme switcher",
+        "Composable shadcn/ui + Tailwind v4 component primitives",
+        "GSAP ScrollTrigger & Lenis smooth scrolling with clean lifecycle cleanup"
+      ],
+      "outcomes": [
+        "Instant global palette updates without touching component markup",
+        "WCAG 2.2 AA contrast, keyboard navigation, and reduced-motion compliance",
+        "Refined interactive polish without layout shift or bundle bloat"
+      ],
+      "process": [
+        {
+          "step": "01",
+          "title": "Token Definition",
+          "description": "Establish brand palette variables, semantic surface mappings, and contrast ratios."
+        },
+        {
+          "step": "02",
+          "title": "Primitive Assembly",
+          "description": "Build accessible buttons, cards, navigation, and form controls."
+        },
+        {
+          "step": "03",
+          "title": "Motion Integration",
+          "description": "Add purposeful GSAP + Lenis reveals with full cleanup and reduced-motion guards."
+        }
+      ],
+      "seo": {
+        "title": "Design Systems & Motion",
+        "description": "CSS-variable design systems, accessible shadcn/ui components, and reduced-motion-safe GSAP + Lenis interactions.",
+        "keywords": ["design system engineering", "CSS variables theme", "GSAP Lenis Next.js"]
+      }
+    },
+    {
+      "slug": "performance-optimization",
+      "tag": "04 / Performance",
+      "title": "Core Web Vitals & Speed",
+      "shortDescription": "Server-first rendering, bundle discipline, image/font optimization, and Core Web Vitals tuning.",
+      "overview": "Fast websites convert better and preserve crawl budget. We eliminate unnecessary client JavaScript, optimize media and font delivery, and verify real-world responsiveness across devices.",
+      "timeline": "2–3 weeks",
+      "idealFor": "Existing React or Next.js sites experiencing slow LCP, high INP, or layout shifts.",
+      "deliverables": [
+        "Server Component vs. Client Component boundary refactoring",
+        "next/image AVIF/WebP sizing and next/font swap configuration",
+        "Third-party analytics script loading optimization",
+        "LCP, INP, and CLS remediation report"
+      ],
+      "outcomes": [
+        "Leaner client-side JavaScript bundles",
+        "Stable layouts with zero unexpected cumulative shifts",
+        "Faster time-to-interactive across mobile networks"
+      ],
+      "process": [
+        {
+          "step": "01",
+          "title": "Baseline Profiling",
+          "description": "Measure bundle composition, rendering waterfalls, and Core Web Vitals bottlenecks."
+        },
+        {
+          "step": "02",
+          "title": "Targeted Refactoring",
+          "description": "Move non-interactive UI to Server Components and optimize asset loading."
+        },
+        {
+          "step": "03",
+          "title": "Post-Fix Verification",
+          "description": "Re-test production builds and document measurable improvements."
+        }
+      ],
+      "seo": {
+        "title": "Core Web Vitals & Speed",
+        "description": "Next.js performance optimization focused on Core Web Vitals (LCP, INP, CLS), lean bundles, and Server Components.",
+        "keywords": ["Core Web Vitals optimization", "Next.js performance", "LCP INP CLS"]
+      }
+    }
+  ]
+}
+

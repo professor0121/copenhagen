@@ -1,0 +1,135 @@
+{
+  "heading": "Engineering & SEO Journal",
+  "subheading": "Practical architecture notes, technical SEO guides, and design-system patterns from the Copenhagen engineering team.",
+  "categories": [
+    {
+      "slug": "architecture",
+      "name": "Architecture",
+      "description": "Modular Next.js structures, strict TypeScript patterns, and configuration-driven systems."
+    },
+    {
+      "slug": "seo",
+      "name": "Technical SEO",
+      "description": "Crawlability, Schema.org JSON-LD, App Router metadata, and Core Web Vitals."
+    },
+    {
+      "slug": "engineering",
+      "name": "Frontend Engineering",
+      "description": "Design tokens, zero-flash theming, accessible primitives, and GSAP + Lenis motion."
+    }
+  ],
+  "posts": [
+    {
+      "slug": "css-variables-as-design-system-backbone",
+      "title": "Using CSS Custom Properties as a Single Source of Truth in Next.js",
+      "excerpt": "How centralizing brand hex values into semantic CSS variables makes light/dark theming and future rebrands effortless.",
+      "categorySlug": "engineering",
+      "publishedAt": "2026-11-15",
+      "updatedAt": "2026-11-28",
+      "readingTimeMinutes": 5,
+      "author": {
+        "name": "Copenhagen Architecture Team",
+        "role": "UI/UX & Frontend Engineering"
+      },
+      "tags": ["Design Tokens", "Tailwind CSS", "Theming"],
+      "sections": [
+        {
+          "heading": "Why Hardcoded Colors Slow Teams Down",
+          "paragraphs": [
+            "Scattering raw hex values across components creates brittle visual inconsistencies and turns simple palette updates into repository-wide search-and-replace tasks.",
+            "By isolating raw brand hex codes into root CSS custom properties and referencing only semantic tokens like --background, --surface, and --primary in components, you separate brand identity from layout implementation."
+          ]
+        },
+        {
+          "heading": "Zero-Flash Theme Switching",
+          "paragraphs": [
+            "Persisting light, dark, or system preferences requires resolving the active theme before React hydrates. A minimal inline script in the document head sets the .dark class synchronously, eliminating initial paint flicker while Zustand keeps interactive switcher controls synchronized."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "schema-validated-json-content-without-a-database",
+      "title": "Configuration-Driven Websites: Validated JSON Over Unnecessary Databases",
+      "excerpt": "When static company websites benefit from Zod-validated JSON files instead of complex CMS or database infrastructure.",
+      "categorySlug": "architecture",
+      "publishedAt": "2026-11-18",
+      "readingTimeMinutes": 4,
+      "author": {
+        "name": "Copenhagen Architecture Team",
+        "role": "Systems Architecture"
+      },
+      "tags": ["Next.js", "Zod", "TypeScript"],
+      "sections": [
+        {
+          "heading": "Matching Infrastructure to Actual Requirements",
+          "paragraphs": [
+            "Marketing sites, service catalogs, and editorial blogs rarely need transactional database overhead on day one. Keeping structured content in typed JSON files lets teams version-control copy changes alongside code.",
+            "Pairing JSON imports with Zod schemas guarantees that missing fields or malformed links fail loudly during build validation instead of silently breaking production pages."
+          ]
+        },
+        {
+          "heading": "Clean Upgrade Path",
+          "paragraphs": [
+            "Because UI components consume normalized TypeScript interfaces via dedicated loader utilities in src/lib/content.ts, swapping the underlying data source later requires touching only the loader layer."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nextjs-app-router-technical-seo-checklist",
+      "title": "Technical SEO Essentials for Next.js App Router Sites",
+      "excerpt": "A practical engineering checklist covering metadataBase, canonical URLs, programmatic sitemaps, and valid JSON-LD.",
+      "categorySlug": "seo",
+      "publishedAt": "2026-11-22",
+      "readingTimeMinutes": 6,
+      "author": {
+        "name": "Copenhagen SEO Practice",
+        "role": "Technical SEO"
+      },
+      "tags": ["Technical SEO", "App Router", "JSON-LD"],
+      "sections": [
+        {
+          "heading": "Centralize Metadata & Canonicals",
+          "paragraphs": [
+            "Always configure metadataBase in the root layout so relative Open Graph image URLs resolve properly. Use a shared metadata builder to enforce unique titles, descriptions, and canonical URLs across every static and dynamic route."
+          ]
+        },
+        {
+          "heading": "Keep Structured Data Grounded in Visible Content",
+          "paragraphs": [
+            "Schema.org JSON-LD helps search engines understand Organization, Service, BreadcrumbList, and Article entities. Only emit schema properties that match real, visible page content—never fabricate ratings or misleading attributes."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "accessible-gsap-and-lenis-scroll-architecture",
+      "title": "Integrating Lenis Smooth Scrolling with GSAP ScrollTrigger Safely",
+      "excerpt": "How to synchronize smooth scrolling and scroll-triggered animations while preventing memory leaks and respecting reduced motion.",
+      "categorySlug": "engineering",
+      "publishedAt": "2026-11-26",
+      "readingTimeMinutes": 5,
+      "author": {
+        "name": "Copenhagen Architecture Team",
+        "role": "Motion & Performance"
+      },
+      "tags": ["GSAP", "Lenis", "Accessibility"],
+      "sections": [
+        {
+          "heading": "Single Instance, Synchronized Ticker",
+          "paragraphs": [
+            "Multiple Lenis instances or uncleaned animation frames degrade scroll responsiveness. Mount a single centralized provider that drives Lenis through GSAP's ticker and notifies ScrollTrigger on scroll events."
+          ]
+        },
+        {
+          "heading": "Respecting prefers-reduced-motion",
+          "paragraphs": [
+            "Before initializing Lenis or registering GSAP timelines, check the user's prefers-reduced-motion media query. Users who request reduced motion should experience crisp, immediate content visibility without forced scroll inertia."
+          ]
+        }
+      ]
+    }
+  ]
+}
+
