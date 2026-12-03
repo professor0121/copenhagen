@@ -1,6 +1,7 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { Suspense, useState, type FormEvent } from "react";
+import { useSearchParams } from "next/navigation";
 import { useMutation } from "@tanstack/react-query";
 import { CheckCircle2, Loader2 } from "lucide-react";
 import { QueryProvider } from "@/components/providers/QueryProvider";
@@ -36,14 +37,16 @@ function ContactFormInner({
   initialPlan,
 }: ContactFormProps) {
   const { trackFormSubmission, trackConversion } = useAnalytics();
+  const searchParams = useSearchParams();
+  const resolvedPlan = initialPlan ?? searchParams.get("plan") ?? undefined;
 
   const [values, setValues] = useState<ContactFormValues>({
     name: "",
     email: "",
     company: "",
     inquiryType: inquiryTypes[0] ?? "General Consultation",
-    message: initialPlan
-      ? `Interested in the ${initialPlan} engagement scope.`
+    message: resolvedPlan
+      ? `Interested in the ${resolvedPlan} engagement scope.`
       : "",
   });
 
@@ -281,7 +284,9 @@ function ContactFormInner({
 export function ContactForm(props: ContactFormProps) {
   return (
     <QueryProvider>
-      <ContactFormInner {...props} />
+      <Suspense fallback={null}>
+        <ContactFormInner {...props} />
+      </Suspense>
     </QueryProvider>
   );
 }

@@ -30,10 +30,6 @@ import {
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { buildWebPageSchema } from "@/lib/seo/structured-data";
 
-interface ContactPageProps {
-  searchParams: Promise<{ plan?: string }>;
-}
-
 export function generateMetadata(): Metadata {
   const contact = getContactPageContent();
   return buildPageMetadata({
@@ -44,9 +40,8 @@ export function generateMetadata(): Metadata {
   });
 }
 
-export default async function ContactPage({ searchParams }: ContactPageProps) {
+export default function ContactPage() {
   const contact = getContactPageContent();
-  const { plan } = await searchParams;
   const shared = getSharedSectionsContent();
   const { services } = getServicesCatalogContent();
   const pricing = getPricingPageContent();
@@ -84,7 +79,6 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
               heading={contact.formHeading}
               subheading={contact.formSubheading}
               inquiryTypes={contact.inquiryTypes}
-              initialPlan={plan}
             />
           </div>
 

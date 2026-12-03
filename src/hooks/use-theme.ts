@@ -21,6 +21,7 @@ function resolveSystemTheme(): ResolvedTheme {
 
 function applyThemeToDocument(resolved: ResolvedTheme): void {
   const root = document.documentElement;
+  if (root.dataset.theme === resolved) return;
   root.classList.toggle("dark", resolved === "dark");
   root.dataset.theme = resolved;
 }

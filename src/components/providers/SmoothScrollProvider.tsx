@@ -8,8 +8,8 @@ interface SmoothScrollProviderProps {
 }
 
 /**
- * Lazily initializes Lenis + GSAP ScrollTrigger after idle / first interaction
- * so initial hydration and Core Web Vitals (TBT, FCP, LCP) stay unblocked.
+ * Lazily initializes Lenis + GSAP ScrollTrigger on first desktop wheel input
+ * so initial hydration, mobile scrolling, and Core Web Vitals (TBT, LCP) stay unblocked.
  */
 export function SmoothScrollProvider({ children }: SmoothScrollProviderProps) {
   const prefersReducedMotion = useReducedMotion();
@@ -59,28 +59,18 @@ export function SmoothScrollProvider({ children }: SmoothScrollProviderProps) {
       };
     };
 
-    const onFirstScrollInput = () => {
+    const onWheel = () => {
       void initSmoothScroll();
     };
 
-    window.addEventListener("wheel", onFirstScrollInput, {
+    window.addEventListener("wheel", onWheel, {
       once: true,
       passive: true,
     });
-    window.addEventListener("touchstart", onFirstScrollInput, {
-      once: true,
-      passive: true,
-    });
-
-    const idleTimer = window.setTimeout(() => {
-      void initSmoothScroll();
-    }, 2000);
 
     return () => {
       cancelled = true;
-      window.clearTimeout(idleTimer);
-      window.removeEventListener("wheel", onFirstScrollInput);
-      window.removeEventListener("touchstart", onFirstScrollInput);
+      window.removeEventListener("wheel", onWheel);
       cleanup?.();
     };
   }, [prefersReducedMotion]);

@@ -40,9 +40,9 @@ export function CtaBanner({
           </div>
           <Button
             asChild
-            variant="secondary"
+            variant="accent"
             size="lg"
-            className="group shrink-0 bg-accent text-accent-foreground hover:opacity-90"
+            className="group shrink-0"
           >
             <Link
               href={actionHref}

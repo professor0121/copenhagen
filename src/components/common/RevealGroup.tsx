@@ -12,16 +12,15 @@ interface RevealGroupProps {
 }
 
 /**
- * Lightweight, Core-Web-Vitals-safe reveal wrapper.
- * Above-the-fold elements (`mode="load"`) remain immediately visible on SSR paint
- * so FCP and LCP are never delayed. Below-the-fold grids animate smoothly via
- * GPU-composited transitions when entering the viewport.
+ * Zero-reflow, Core-Web-Vitals-safe reveal wrapper.
+ * Uses IntersectionObserver asynchronously without synchronous layout reads
+ * so TBT and forced-reflow stay minimal while below-the-fold sections animate smoothly.
  */
 export function RevealGroup({
   children,
   mode = "scroll",
   selector = "[data-reveal]",
-  stagger = 0.06,
+  stagger = 0.05,
   className,
 }: RevealGroupProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -29,34 +28,27 @@ export function RevealGroup({
 
   useEffect(() => {
     const container = containerRef.current;
-    if (prefersReducedMotion || !container || mode === "load") return;
-
-    const targets = Array.from(container.querySelectorAll<HTMLElement>(selector));
-    if (targets.length === 0) return;
-
-    const rect = container.getBoundingClientRect();
     if (
-      rect.top <= window.innerHeight * 0.95 ||
+      prefersReducedMotion ||
+      !container ||
+      mode === "load" ||
       typeof IntersectionObserver === "undefined"
     ) {
       return;
     }
 
-    for (const el of targets) {
-      el.style.opacity = "0";
-      el.style.transform = "translate3d(0, 14px, 0)";
-    }
+    const targets = Array.from(container.querySelectorAll<HTMLElement>(selector));
+    if (targets.length === 0) return;
 
+    let initialized = false;
     let revealed = false;
+
     const revealAll = () => {
       if (revealed) return;
       revealed = true;
       targets.forEach((el, index) => {
-        el.style.transition = `opacity 450ms cubic-bezier(0.22, 1, 0.36, 1) ${Math.round(
-          index * stagger * 1000
-        )}ms, transform 450ms cubic-bezier(0.22, 1, 0.36, 1) ${Math.round(
-          index * stagger * 1000
-        )}ms`;
+        const delayMs = Math.round(index * stagger * 1000);
+        el.style.transition = `opacity 420ms cubic-bezier(0.22, 1, 0.36, 1) ${delayMs}ms, transform 420ms cubic-bezier(0.22, 1, 0.36, 1) ${delayMs}ms`;
         el.style.opacity = "1";
         el.style.transform = "translate3d(0, 0, 0)";
       });
@@ -64,12 +56,28 @@ export function RevealGroup({
 
     const observer = new IntersectionObserver(
       (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
+        const entry = entries[0];
+        if (!entry) return;
+
+        if (!initialized) {
+          initialized = true;
+          if (entry.isIntersecting || entry.boundingClientRect.top <= window.innerHeight) {
+            observer.disconnect();
+            return;
+          }
+          for (const el of targets) {
+            el.style.opacity = "0";
+            el.style.transform = "translate3d(0, 12px, 0)";
+          }
+          return;
+        }
+
+        if (entry.isIntersecting) {
           observer.disconnect();
           revealAll();
         }
       },
-      { threshold: 0.02, rootMargin: "0px 0px 40px 0px" }
+      { threshold: 0.01, rootMargin: "0px 0px 40px 0px" }
     );
 
     observer.observe(container);

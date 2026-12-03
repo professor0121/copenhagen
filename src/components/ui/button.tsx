@@ -12,6 +12,8 @@ const buttonVariants = cva(
           "bg-primary text-primary-foreground shadow-sm hover:opacity-90",
         secondary:
           "bg-secondary text-secondary-foreground shadow-sm hover:opacity-90",
+        accent:
+          "bg-accent text-accent-foreground shadow-sm hover:opacity-90",
         outline:
           "border border-border bg-transparent text-foreground hover:bg-muted",
         ghost: "text-foreground hover:bg-muted",
