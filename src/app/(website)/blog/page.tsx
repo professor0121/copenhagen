@@ -75,6 +75,7 @@ export default function BlogPage() {
         subheading="Browse our latest technical deep dives in the interactive carousel."
         posts={blog.posts}
         categories={blog.categories}
+        prioritizeFirst
         className="bg-surface/50"
       />
 

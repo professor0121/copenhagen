@@ -1,9 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import gsap from "gsap";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/common/Section";
@@ -21,7 +20,6 @@ const AUTOPLAY_INTERVAL_MS = 6500;
 export function HeroSlider({ slides }: HeroSliderProps) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
   const prefersReducedMotion = useReducedMotion();
   const { trackCTAClick } = useAnalytics();
 
@@ -36,39 +34,6 @@ export function HeroSlider({ slides }: HeroSliderProps) {
     [slideCount]
   );
 
-  // Onload staggered entrance choreography
-  useEffect(() => {
-    if (prefersReducedMotion || !containerRef.current) return;
-
-    const ctx = gsap.context(() => {
-      gsap.from("[data-hero-onload]", {
-        y: 20,
-        opacity: 0,
-        duration: 0.65,
-        stagger: 0.08,
-        ease: "power3.out",
-      });
-    }, containerRef);
-
-    return () => ctx.revert();
-  }, [prefersReducedMotion]);
-
-  // Subtle crossfade transition on slide change
-  useEffect(() => {
-    if (prefersReducedMotion || !containerRef.current) return;
-
-    const ctx = gsap.context(() => {
-      gsap.fromTo(
-        "[data-slide-content]",
-        { opacity: 0.35, y: 10 },
-        { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }
-      );
-    }, containerRef);
-
-    return () => ctx.revert();
-  }, [activeIndex, prefersReducedMotion]);
-
-  // Respectful autoplay that pauses on hover/focus and disables on reduced motion
   useEffect(() => {
     if (prefersReducedMotion || isPaused || slideCount <= 1) return;
 
@@ -82,9 +47,8 @@ export function HeroSlider({ slides }: HeroSliderProps) {
   if (!activeSlide) return null;
 
   return (
-    <Section className="pt-14 pb-16 md:pt-20 md:pb-24">
+    <Section className="pt-12 pb-14 md:pt-18 md:pb-22">
       <div
-        ref={containerRef}
         id="top"
         role="region"
         aria-roledescription="carousel"
@@ -96,7 +60,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
         className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12"
       >
         <div className="lg:col-span-6">
-          <div data-hero-onload data-slide-content>
+          <div key={activeSlide.id} className="transition-opacity duration-300">
             <p className="inline-flex items-center rounded-full border border-border bg-surface px-3.5 py-1 font-mono text-xs font-medium tracking-wider text-secondary uppercase">
               {activeSlide.eyebrow}
             </p>
@@ -108,10 +72,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
             </p>
           </div>
 
-          <div
-            data-hero-onload
-            className="mt-8 flex flex-wrap items-center gap-4"
-          >
+          <div className="mt-8 flex flex-wrap items-center gap-4">
             <Button asChild size="lg" className="group">
               <Link
                 href={activeSlide.primaryCta.href}
@@ -145,28 +106,26 @@ export function HeroSlider({ slides }: HeroSliderProps) {
           </div>
 
           {slideCount > 1 ? (
-            <div
-              data-hero-onload
-              className="mt-10 flex items-center justify-between gap-4 border-t border-border pt-5"
-            >
-              <div className="flex items-center gap-2.5">
+            <div className="mt-10 flex items-center justify-between gap-4 border-t border-border pt-5">
+              <div className="flex items-center gap-2">
                 {slides.map((slide, idx) => {
                   const isActive = idx === activeIndex;
+                  const slideLabel = String(idx + 1).padStart(2, "0");
                   return (
                     <button
                       key={slide.id}
                       type="button"
                       onClick={() => goTo(idx)}
-                      aria-label={`Show slide ${idx + 1}: ${slide.caption}`}
+                      aria-label={`${slideLabel} — ${slide.caption}`}
                       aria-current={isActive ? "true" : undefined}
                       className={cn(
-                        "inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-xs transition-all cursor-pointer",
+                        "inline-flex min-h-10 min-w-10 items-center justify-center rounded-full px-3 font-mono text-xs transition-colors cursor-pointer",
                         isActive
                           ? "bg-primary text-primary-foreground"
                           : "text-muted-foreground hover:bg-surface hover:text-foreground"
                       )}
                     >
-                      <span>{String(idx + 1).padStart(2, "0")}</span>
+                      <span>{slideLabel}</span>
                     </button>
                   );
                 })}
@@ -179,7 +138,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
                   size="icon"
                   aria-label="Previous hero slide"
                   onClick={() => goTo(activeIndex - 1)}
-                  className="h-9 w-9 rounded-full"
+                  className="h-10 w-10 rounded-full"
                 >
                   <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                 </Button>
@@ -189,7 +148,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
                   size="icon"
                   aria-label="Next hero slide"
                   onClick={() => goTo(activeIndex + 1)}
-                  className="h-9 w-9 rounded-full"
+                  className="h-10 w-10 rounded-full"
                 >
                   <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 </Button>
@@ -198,7 +157,7 @@ export function HeroSlider({ slides }: HeroSliderProps) {
           ) : null}
         </div>
 
-        <div data-hero-onload className="lg:col-span-6">
+        <div className="lg:col-span-6">
           <div className="group relative overflow-hidden rounded-2xl border border-border bg-surface p-2 shadow-md">
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-muted">
               <Image
@@ -207,7 +166,9 @@ export function HeroSlider({ slides }: HeroSliderProps) {
                 alt={activeSlide.imageAlt}
                 fill
                 priority={activeIndex === 0}
-                sizes="(max-width: 1024px) 100vw, 50vw"
+                fetchPriority={activeIndex === 0 ? "high" : "auto"}
+                quality={75}
+                sizes="(max-width: 1024px) 92vw, 46vw"
                 className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />
             </div>

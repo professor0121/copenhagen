@@ -13,9 +13,10 @@ import type { BlogCategory, BlogPost } from "@/types/blog";
 interface BlogCardProps {
   post: BlogPost;
   category?: BlogCategory;
+  priority?: boolean;
 }
 
-export function BlogCard({ post, category }: BlogCardProps) {
+export function BlogCard({ post, category, priority = false }: BlogCardProps) {
   return (
     <Card
       data-reveal
@@ -27,7 +28,10 @@ export function BlogCard({ post, category }: BlogCardProps) {
             src={post.image}
             alt={post.imageAlt}
             fill
-            sizes="(max-width: 768px) 100vw, 50vw"
+            priority={priority}
+            fetchPriority={priority ? "high" : "auto"}
+            quality={75}
+            sizes="(max-width: 768px) 92vw, 46vw"
             className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
           />
         </div>

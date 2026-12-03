@@ -63,6 +63,7 @@ export default function ServicesPage() {
         heading="Capabilities Overview"
         subheading="Browse our modular services interactively or jump straight into detailed technical scope."
         services={catalog.services}
+        prioritizeFirst
         className="bg-surface/50"
       />
 

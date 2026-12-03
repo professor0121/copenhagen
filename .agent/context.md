@@ -16,8 +16,9 @@
     - Centralized Zod-validated JSON content (`src/content/*` loaded via `src/lib/content.ts`).
     - Technical SEO & Schema.org JSON-LD (`metadata.ts`, `canonical.ts`, `structured-data.ts`, `robots.ts`, `sitemap.ts`, `manifest.ts`, `opengraph-image.tsx`, `icon.tsx`).
     - Analytics helpers & loader (`GA4`, `GTM`, `Meta Pixel`) + Axios `apiClient` + TanStack Query `QueryProvider`.
-    - Core layout (`Header`, `Navigation`, `Footer`, `Breadcrumbs`, `PageHeader`, `CtaBanner`) and Home page (`src/app/(website)/page.tsx`) + `not-found.tsx`.
-    - All `arch.md` & legal routes: `/about`, `/services`, `/services/[slug]`, `/pricing`, `/contact` (with Zod + Axios + TanStack Query `/api/contact`), `/blog`, `/blog/[slug]`, `/blog/category/[slug]`, `/privacy`, `/terms`, plus `ServiceSchema` & `ArticleSchema` JSON-LD and dynamic `sitemap.ts`.
+    - Core layout (`Header` with active link indicator, `Navigation`, `Footer`, `Breadcrumbs`, `PageHeader` Common Hero, `CtaBanner` Common CTA, `HeroSlider`, `HorizontalCarousel`, `RevealGroup`, `IconBadge`, and shared 8-section blocks under `src/components/sections/`).
+    - Cohesive Nordic editorial imagery stored locally under `public/images/` (`hero-studio.jpg`, `service-architecture.jpg`, `service-design.jpg`, `service-performance.jpg`).
+    - All `arch.md` & legal routes with consistent 8-section structure on all main pages (`/`, `/about`, `/services`, `/services/[slug]`, `/pricing`, `/contact` with Zod + Axios + TanStack Query `/api/contact`, `/blog`, `/blog/[slug]`, `/blog/category/[slug]`), plus `/privacy`, `/terms`, `ServiceSchema` & `ArticleSchema` JSON-LD, and dynamic `sitemap.ts`.
   - **Pending:** Business discovery (replacing placeholder company/brand info, domain URL, copy, and tracking IDs in `.env.local` & `src/content/*`).
 
 ---

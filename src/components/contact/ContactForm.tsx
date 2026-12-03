@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { useMutation } from "@tanstack/react-query";
 import { CheckCircle2, Loader2 } from "lucide-react";
+import { QueryProvider } from "@/components/providers/QueryProvider";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -28,7 +29,7 @@ interface ContactFormProps {
 
 type FieldErrors = Partial<Record<keyof ContactFormValues, string>>;
 
-export function ContactForm({
+function ContactFormInner({
   heading,
   subheading,
   inquiryTypes,
@@ -272,6 +273,14 @@ export function ContactForm({
         </form>
       </CardContent>
     </Card>
+  );
+}
+
+export function ContactForm(props: ContactFormProps) {
+  return (
+    <QueryProvider>
+      <ContactFormInner {...props} />
+    </QueryProvider>
   );
 }
 

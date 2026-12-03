@@ -83,7 +83,7 @@ export function HorizontalCarousel({
             size="icon"
             aria-label={`Previous ${label} slide`}
             onClick={() => scrollToIndex(activeIndex - 1)}
-            className="h-9 w-9 rounded-full"
+            className="h-10 w-10 rounded-full"
           >
             <ChevronLeft className="h-4 w-4" aria-hidden="true" />
           </Button>
@@ -93,7 +93,7 @@ export function HorizontalCarousel({
             size="icon"
             aria-label={`Next ${label} slide`}
             onClick={() => scrollToIndex(activeIndex + 1)}
-            className="h-9 w-9 rounded-full"
+            className="h-10 w-10 rounded-full"
           >
             <ChevronRight className="h-4 w-4" aria-hidden="true" />
           </Button>
@@ -125,7 +125,7 @@ export function HorizontalCarousel({
       </div>
 
       {items.length > 1 ? (
-        <div className="mt-4 flex items-center justify-center gap-2">
+        <div className="mt-4 flex items-center justify-center gap-1">
           {items.map((_, idx) => {
             const isActive = idx === activeIndex;
             return (
@@ -135,13 +135,18 @@ export function HorizontalCarousel({
                 aria-label={`Go to slide ${idx + 1}`}
                 aria-current={isActive ? "true" : undefined}
                 onClick={() => scrollToIndex(idx)}
-                className={cn(
-                  "h-2 rounded-full transition-all cursor-pointer",
-                  isActive
-                    ? "w-7 bg-primary"
-                    : "w-2 bg-border hover:bg-secondary"
-                )}
-              />
+                className="inline-flex h-10 min-w-10 items-center justify-center rounded-full px-1 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              >
+                <span
+                  aria-hidden="true"
+                  className={cn(
+                    "h-2 rounded-full transition-all",
+                    isActive
+                      ? "w-7 bg-primary"
+                      : "w-2 bg-border hover:bg-secondary"
+                  )}
+                />
+              </button>
             );
           })}
         </div>

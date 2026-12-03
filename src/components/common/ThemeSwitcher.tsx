@@ -24,7 +24,7 @@ export function ThemeSwitcher() {
     <div
       role="group"
       aria-label="Theme preference"
-      className="inline-flex items-center rounded-lg border border-border bg-surface p-1"
+      className="inline-flex items-center gap-0.5 rounded-lg border border-border bg-surface p-1"
     >
       {THEME_MODES.map((option) => {
         const Icon = THEME_ICONS[option];
@@ -39,7 +39,7 @@ export function ThemeSwitcher() {
             aria-pressed={isActive}
             title={THEME_LABELS[option]}
             className={cn(
-              "inline-flex h-7 w-7 items-center justify-center rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring cursor-pointer",
+              "inline-flex h-9 w-9 items-center justify-center rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring cursor-pointer",
               isActive
                 ? "bg-primary text-primary-foreground shadow-sm"
                 : "text-muted-foreground hover:text-foreground"

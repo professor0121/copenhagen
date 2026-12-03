@@ -23,7 +23,7 @@
   --primary: var(--brand-forest);
   --primary-foreground: var(--brand-cream);
 
-  --secondary: var(--brand-sage);
+  --secondary: #4E5A3E;
   --secondary-foreground: #FFFFFF;
 
   --accent: var(--brand-sand);
@@ -69,7 +69,7 @@
   --primary: var(--brand-sand);
   --primary-foreground: var(--brand-forest);
 
-  --secondary: var(--brand-sage);
+  --secondary: #A7B58F;
   --secondary-foreground: #101D17;
 
   --accent: var(--brand-sage);

@@ -74,7 +74,10 @@ export default function RootLayout({
         <OrganizationSchema />
         <JsonLd data={buildWebSiteSchema()} />
       </head>
-      <body className="min-h-screen bg-background text-foreground antialiased">
+      <body
+        suppressHydrationWarning
+        className="min-h-screen bg-background text-foreground antialiased"
+      >
         <AppProviders>{children}</AppProviders>
         <Suspense fallback={null}>
           <AnalyticsScripts />

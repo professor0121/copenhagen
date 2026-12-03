@@ -9,6 +9,7 @@ interface ServicesCarouselSectionProps {
   heading: string;
   subheading: string;
   services: ServiceItem[];
+  prioritizeFirst?: boolean;
   className?: string;
   id?: string;
 }
@@ -18,6 +19,7 @@ export function ServicesCarouselSection({
   heading,
   subheading,
   services,
+  prioritizeFirst = false,
   className,
   id,
 }: ServicesCarouselSectionProps) {
@@ -38,8 +40,12 @@ export function ServicesCarouselSection({
             </p>
           </div>
         }
-        items={services.map((service) => (
-          <ServiceCard key={service.slug} service={service} />
+        items={services.map((service, index) => (
+          <ServiceCard
+            key={service.slug}
+            service={service}
+            priority={prioritizeFirst && index === 0}
+          />
         ))}
       />
     </Section>

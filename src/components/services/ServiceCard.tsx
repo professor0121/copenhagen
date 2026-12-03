@@ -14,11 +14,13 @@ import type { ServiceItem } from "@/types/site";
 interface ServiceCardProps {
   service: ServiceItem;
   deliverableLimit?: number;
+  priority?: boolean;
 }
 
 export function ServiceCard({
   service,
   deliverableLimit = 2,
+  priority = false,
 }: ServiceCardProps) {
   return (
     <Card
@@ -31,7 +33,10 @@ export function ServiceCard({
             src={service.image}
             alt={service.imageAlt}
             fill
-            sizes="(max-width: 768px) 90vw, (max-width: 1200px) 45vw, 33vw"
+            priority={priority}
+            fetchPriority={priority ? "high" : "auto"}
+            quality={75}
+            sizes="(max-width: 768px) 88vw, (max-width: 1200px) 45vw, 32vw"
             className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
           />
         </div>

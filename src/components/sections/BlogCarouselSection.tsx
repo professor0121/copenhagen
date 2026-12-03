@@ -10,6 +10,7 @@ interface BlogCarouselSectionProps {
   subheading: string;
   posts: BlogPost[];
   categories: BlogCategory[];
+  prioritizeFirst?: boolean;
   className?: string;
 }
 
@@ -19,6 +20,7 @@ export function BlogCarouselSection({
   subheading,
   posts,
   categories,
+  prioritizeFirst = false,
   className,
 }: BlogCarouselSectionProps) {
   const categoryMap = new Map(categories.map((cat) => [cat.slug, cat]));
@@ -41,11 +43,12 @@ export function BlogCarouselSection({
             </p>
           </div>
         }
-        items={posts.map((post) => (
+        items={posts.map((post, index) => (
           <BlogCard
             key={post.slug}
             post={post}
             category={categoryMap.get(post.categorySlug)}
+            priority={prioritizeFirst && index === 0}
           />
         ))}
       />

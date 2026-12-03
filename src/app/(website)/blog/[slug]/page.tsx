@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, Clock } from "lucide-react";
+import { ArrowLeft, Clock } from "lucide-react";
 import { CategoryFilter } from "@/components/blog/CategoryFilter";
 import { CtaBanner } from "@/components/common/CtaBanner";
 import { PageHeader } from "@/components/common/PageHeader";

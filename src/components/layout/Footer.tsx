@@ -33,12 +33,12 @@ export function Footer() {
               <h2 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
                 {column.title}
               </h2>
-              <ul className="mt-3 space-y-2.5">
+              <ul className="mt-3 space-y-1">
                 {column.links.map((link) => (
                   <li key={link.href + link.label}>
                     <Link
                       href={link.href}
-                      className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                      className="inline-block py-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
                     >
                       {link.label}
                     </Link>
@@ -58,7 +58,7 @@ export function Footer() {
               <Link
                 key={legal.href}
                 href={legal.href}
-                className="transition-colors hover:text-foreground"
+                className="inline-block py-1.5 transition-colors hover:text-foreground"
               >
                 {legal.label}
               </Link>
@@ -71,7 +71,7 @@ export function Footer() {
                 href={social.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition-colors hover:text-foreground"
+                className="inline-block py-1.5 transition-colors hover:text-foreground"
               >
                 {social.label}
               </a>
