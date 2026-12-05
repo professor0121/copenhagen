@@ -1,8 +1,17 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import configPromise from "@payload-config";
 import { getPayload, type Payload } from "payload";
+import { isHttpD1Configured } from "@/lib/payload/d1-http";
 
 export async function isD1BindingReady(): Promise<boolean> {
+  if (isHttpD1Configured()) {
+    return true;
+  }
+
+  if (process.env.VERCEL) {
+    return false;
+  }
+
   try {
     const cloudflare = await getCloudflareContext({ async: true });
     const db = cloudflare?.env?.blog_cloud_db ?? cloudflare?.env?.DB;

@@ -2,7 +2,9 @@ import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 import { withPayload } from "@payloadcms/next/withPayload";
 import type { NextConfig } from "next";
 
-initOpenNextCloudflareForDev();
+if (process.env.NODE_ENV === "development" && !process.env.VERCEL) {
+  initOpenNextCloudflareForDev();
+}
 
 const nextConfig: NextConfig = {
   turbopack: {

@@ -11,8 +11,9 @@
 # Testing
 /coverage
 
-# Next.js & OpenNext Cloudflare
+# Next.js, Vercel & OpenNext Cloudflare
 /.next/
+/.vercel
 /.open-next/
 /out/
 /build
@@ -40,3 +41,6 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
+.env*

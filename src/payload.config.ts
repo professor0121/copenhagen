@@ -12,6 +12,7 @@ import { Newsletter } from "./collections/Newsletter";
 import { Posts } from "./collections/Posts";
 import { PublicWorks } from "./collections/PublicWorks";
 import { Users } from "./collections/Users";
+import { createHttpD1Binding, isHttpD1Configured } from "./lib/payload/d1-http";
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
@@ -24,8 +25,13 @@ function resolveSyncD1Binding(): AnyD1Database | undefined {
       return db as unknown as AnyD1Database;
     }
   } catch {
-    // Worker / Wrangler context unavailable (e.g. build/CLI)
+    // Worker / Wrangler context unavailable (e.g. build, CLI, or Vercel)
   }
+
+  if (isHttpD1Configured()) {
+    return createHttpD1Binding();
+  }
+
   return undefined;
 }
 
