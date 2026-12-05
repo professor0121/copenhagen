@@ -13,13 +13,13 @@ import "./globals.css";
 const geistSans = Geist({
   subsets: ["latin"],
   variable: "--font-geist-sans",
-  display: "swap",
+  display: "optional",
 });
 
 const geistMono = Geist_Mono({
   subsets: ["latin"],
   variable: "--font-geist-mono",
-  display: "swap",
+  display: "optional",
 });
 
 export function generateMetadata(): Metadata {
@@ -58,6 +58,12 @@ const themeInitScript = `
 })();
 `;
 
+const hasAnalyticsEnabled = Boolean(
+  process.env.NEXT_PUBLIC_GA4_ID ||
+    process.env.NEXT_PUBLIC_GTM_ID ||
+    process.env.NEXT_PUBLIC_META_PIXEL_ID
+);
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -79,9 +85,11 @@ export default function RootLayout({
         className="min-h-screen bg-background text-foreground antialiased"
       >
         <AppProviders>{children}</AppProviders>
-        <Suspense fallback={null}>
-          <AnalyticsScripts />
-        </Suspense>
+        {hasAnalyticsEnabled ? (
+          <Suspense fallback={null}>
+            <AnalyticsScripts />
+          </Suspense>
+        ) : null}
       </body>
     </html>
   );

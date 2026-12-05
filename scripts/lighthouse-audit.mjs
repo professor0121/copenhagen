@@ -111,7 +111,7 @@ async function main() {
               audit.scoreDisplayMode === "binary")
         )
         .sort((a, b) => (a.score ?? 1) - (b.score ?? 1))
-        .slice(0, 6)
+        .slice(0, 8)
         .map((audit) => ({
           id: audit.id,
           title: audit.title,
@@ -120,17 +120,29 @@ async function main() {
           snippets: Array.isArray(audit.details?.items)
             ? audit.details.items
                 .slice(0, 3)
-                .map(
-                  (it) =>
-                    it.node?.snippet ||
+                .map((it) => {
+                  const nodeInfo = it.node
+                    ? `${it.node.snippet || ""} [${it.node.nodeLabel || ""}] ${it.node.explanation || ""}`
+                    : "";
+                  return (
+                    nodeInfo.trim() ||
                     it.explanation ||
                     it.reason ||
                     it.url ||
                     ""
-                )
+                  );
+                })
                 .filter(Boolean)
             : [],
         }));
+
+      const lcpNode =
+        audits["largest-contentful-paint-element"]?.details?.items?.[0]?.items?.[0]?.node?.snippet ||
+        audits["largest-contentful-paint-element"]?.details?.items?.[0]?.node?.snippet ||
+        "";
+      const bootup = (audits["bootup-time"]?.details?.items ?? [])
+        .slice(0, 3)
+        .map((b) => `${Math.round(b.total ?? 0)}ms ${b.url}`);
 
       results.push({
         route,
@@ -144,6 +156,8 @@ async function main() {
         cls: formatAuditValue(audits["cumulative-layout-shift"]),
         si: formatAuditValue(audits["speed-index"]),
         opportunities,
+        lcpNode,
+        bootup,
       });
     }
 
@@ -166,8 +180,10 @@ async function main() {
     );
 
     for (const item of results) {
-      if (item.opportunities.length > 0) {
-        console.log(`\nTop issues/opportunities for ${item.route}:`);
+      if (item.lcpNode || item.bootup.length > 0 || item.opportunities.length > 0) {
+        console.log(`\nDiagnostics for ${item.route}:`);
+        if (item.lcpNode) console.log(`  LCP element: ${item.lcpNode}`);
+        if (item.bootup.length > 0) console.log(`  Bootup JS: ${item.bootup.join(" | ")}`);
         for (const opp of item.opportunities) {
           console.log(
             `  - [${opp.score}] ${opp.id}: ${opp.title}${opp.displayValue ? ` (${opp.displayValue})` : ""}`

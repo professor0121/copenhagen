@@ -1,10 +1,5 @@
-"use client";
-
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { Section } from "@/components/common/Section";
-import { useAnalytics } from "@/hooks/use-analytics";
+import { TrackedCtaButton } from "@/components/common/TrackedCtaButton";
 
 interface CtaBannerProps {
   title: string;
@@ -21,8 +16,6 @@ export function CtaBanner({
   actionHref,
   trackingLocation,
 }: CtaBannerProps) {
-  const { trackCTAClick } = useAnalytics();
-
   return (
     <Section className="border-t border-border">
       <div className="rounded-2xl border border-border bg-primary px-8 py-12 text-primary-foreground shadow-md md:px-12">
@@ -38,23 +31,11 @@ export function CtaBanner({
               {description}
             </p>
           </div>
-          <Button
-            asChild
-            variant="accent"
-            size="lg"
-            className="group shrink-0"
-          >
-            <Link
-              href={actionHref}
-              onClick={() => trackCTAClick(actionLabel, trackingLocation)}
-            >
-              <span>{actionLabel}</span>
-              <ArrowRight
-                className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
-                aria-hidden="true"
-              />
-            </Link>
-          </Button>
+          <TrackedCtaButton
+            label={actionLabel}
+            href={actionHref}
+            trackingLocation={trackingLocation}
+          />
         </div>
       </div>
     </Section>
