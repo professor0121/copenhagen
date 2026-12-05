@@ -1,92 +1,92 @@
 {
   "seo": {
-    "title": "Public Works & Case Studies",
-    "description": "Explore Copenhagen's public engineering works, editorial benchmarks, and verified Core Web Vitals case studies.",
-    "keywords": ["public works", "Next.js case studies", "Lighthouse 100 architecture", "editorial platform portfolio"]
+    "title": "Public Works & Agency Case Studies",
+    "description": "Explore Copenhagen's production engineering builds across Web Development, Mobile Architecture, Workflow Automation, Technical SEO, and Editorial Publishing.",
+    "keywords": ["agency portfolio", "web development case studies", "automation and SEO builds", "Next.js Cloudflare D1"]
   },
   "eyebrow": "Public Works",
-  "title": "Open benchmarks, editorial systems, and verified production builds.",
-  "subtitle": "Tangible proof of how Copenhagen combines calm Nordic design, Payload CMS + Cloudflare D1 publishing, and 95–100 Lighthouse performance.",
+  "title": "Production builds, automation pipelines, and verified SEO results.",
+  "subtitle": "Case studies demonstrating how Copenhagen delivers custom web platforms, mobile-ready architectures, AI automations, and high-ranking editorial hubs.",
   "works": [
     {
       "slug": "copenhagen-multi-vertical-media-engine",
-      "category": "Editorial Publishing",
+      "category": "Web & Editorial Publishing",
       "year": "2026",
-      "title": "Six-Vertical Digital Magazine & Monetization Engine",
-      "summary": "Unified publishing platform covering Share Market, Technology & AI, Global News, Personal Finance, Business, and Lifestyle with 100 SEO & Accessibility.",
+      "title": "Full-Stack CMS Publishing & Six-Vertical Blog Engine",
+      "summary": "Custom Next.js App Router + Payload CMS + Cloudflare D1 publishing platform with category hubs, instant cache invalidation, newsletter persistence, and RSS.",
       "image": "/images/markets-finance.jpg",
-      "imageAlt": "Nordic financial desk displaying market briefings and multi-vertical magazine layout",
+      "imageAlt": "Editorial research desk displaying multi-vertical blog and CMS publishing layout",
       "metrics": [
-        "97 Mobile Lighthouse Performance on Home",
-        "100 Accessibility, Best Practices & SEO",
-        "0.00 Cumulative Layout Shift (CLS)"
+        "100 Lighthouse SEO, Accessibility & Best Practices",
+        "0.00 Cumulative Layout Shift (CLS)",
+        "Instant tag-based cache revalidation on D1 writes"
       ],
       "deliverables": [
-        "Tag-cached Payload CMS + Cloudflare D1 + JSON fallback loader",
-        "RSS 2.0 (/feed.xml), dynamic sitemap & Discover metadata",
-        "Newsletter capture, YMYL disclosures & CLS-safe AdSlot"
+        "Payload CMS (/admin) + Cloudflare D1 schema across Posts, Works, Contact & Newsletter",
+        "RSS 2.0 (/feed.xml), dynamic sitemap & Schema.org JSON-LD",
+        "Interactive search, category filters, YMYL disclosures & CLS-safe AdSlot"
       ],
       "href": "/blog"
     },
     {
       "slug": "zero-cls-cwv-architecture",
-      "category": "Performance Engineering",
+      "category": "Technical SEO & Performance",
       "year": "2026",
-      "title": "Zero-Bloat Next.js App Router Core Web Vitals Blueprint",
-      "summary": "Eliminated render-blocking CSS and main-thread hydration bottlenecks via Server Component refactoring, inlineCss, and scroll-driven CSS reveals.",
+      "title": "Core Web Vitals & Technical SEO Engineering Blueprint",
+      "summary": "Eliminated render-blocking CSS and main-thread bottlenecks through Server Components, inline critical CSS, and native Metadata API schemas.",
       "image": "/images/service-performance.jpg",
       "imageAlt": "Wide workspace monitor showing fast Core Web Vitals and low Total Blocking Time",
       "metrics": [
-        "TBT reduced from 1,190 ms to 70–180 ms",
+        "95–100 Mobile Lighthouse Performance across routes",
         "FCP under 1.0 s on throttled mobile",
-        "Static prerendering across 40+ routes"
+        "Zero duplicate canonical or crawl conflicts"
       ],
       "deliverables": [
         "Automated multi-route Lighthouse CLI audit runner",
-        "Deferred desktop-only Lenis + GSAP initialization",
-        "Contrast-verified Light & Dark CSS custom property tokens"
+        "Server Component boundary optimization + deferred Lenis/GSAP",
+        "Dynamic Metadata API, robots.txt & JSON-LD structured data"
       ],
-      "href": "/services/performance-optimization"
+      "href": "/services/technical-seo-growth"
     },
     {
       "slug": "ai-assisted-editorial-pipeline",
-      "category": "AI & CMS Automation",
+      "category": "Automation & AI Workflows",
       "year": "2026",
-      "title": "Human-in-the-Loop AI Blog Authoring & Payload Pipeline",
-      "summary": "Token-authenticated automation API and Zustand/TanStack Query writer studio enabling fast structured article drafting directly into Payload + Cloudflare D1.",
+      "title": "Token-Authenticated AI Blog & Lead Automation Pipeline",
+      "summary": "End-to-end automation API and Zustand/TanStack Query writer composer generating structured, SEO-checked drafts directly into Cloudflare D1.",
       "image": "/images/service-architecture.jpg",
-      "imageAlt": "Architectural plans and laptop running structured content automation pipeline",
+      "imageAlt": "Architectural blueprints and laptop running structured content automation pipeline",
       "metrics": [
-        "Zod-enforced SEO metadata on every draft",
-        "Instant ISR cache invalidation on publish",
+        "Zod-enforced SEO metadata on every automated draft",
+        "Instant Next.js cache revalidation on publish",
         "Zero client-side exposure of API secrets"
       ],
       "deliverables": [
-        "POST /api/automation/posts webhook + AI generator",
+        "POST /api/automation/posts webhook + Gemini/OpenAI generator",
         "Interactive /write studio with live SEO scorecard",
-        "Automatic draft-first safety before live publishing"
+        "Protected D1 storage for /api/contact and /api/newsletter"
       ],
       "href": "/write"
     },
     {
-      "slug": "nordic-design-token-system",
-      "category": "Design Systems",
+      "slug": "cross-platform-mobile-design-system",
+      "category": "Web & Mobile Design Systems",
       "year": "2026",
-      "title": "Accessible shadcn/ui & CSS Variable Design System",
-      "summary": "Composable UI component library anchored in #1E3B2F, #7F8C6A, #C8B48A, and #F5F0E6 with effortless global theming.",
+      "title": "Unified Web & Mobile Component System",
+      "summary": "Accessible Tailwind v4 & shadcn/ui component tokens designed cleanly for responsive SaaS dashboards and cross-platform React Native apps.",
       "image": "/images/service-design.jpg",
       "imageAlt": "Scandinavian swatch book showing forest green, sage, sand, and cream palette",
       "metrics": [
         "100 / 100 WCAG AA/AAA contrast compliance",
-        "Zero-flash SSR theme initialization",
-        "Consistent 8-section editorial page cadence"
+        "Zero-flash Light & Dark theme switching",
+        "Shared API validation contracts across web & mobile"
       ],
       "deliverables": [
         "shadcn/ui primitives (Button, Card, Badge, Input, Textarea)",
-        "Accessible HorizontalCarousel & 3-slide HeroSlider",
-        "Reduced-motion compliance across all transitions"
+        "Accessible HorizontalCarousel & responsive 3-slide HeroSlider",
+        "Type-safe Zod contracts for cross-platform mobile clients"
       ],
-      "href": "/services/design-systems"
+      "href": "/services/mobile-development"
     }
   ]
 }

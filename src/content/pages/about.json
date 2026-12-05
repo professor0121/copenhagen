@@ -1,66 +1,66 @@
 {
   "seo": {
-    "title": "About Copenhagen",
-    "description": "About Copenhagen Media & Advisory: our editorial standards across markets, technology, and global affairs, plus our engineering principles.",
-    "keywords": ["about Copenhagen", "independent editorial media", "technical SEO advisory"]
+    "title": "About Agency",
+    "description": "About Copenhagen: a technology solutions agency & editorial studio delivering Web Development, Mobile Apps, Automation, Technical SEO, and Blog Writing.",
+    "keywords": ["about Copenhagen", "software development agency", "web mobile automation SEO agency"]
   },
-  "eyebrow": "About Copenhagen",
-  "title": "Independent journalism and disciplined software engineering under one roof.",
-  "subtitle": "Copenhagen publishes practical analysis across markets, technology, and global affairs while building ultra-fast digital publishing systems.",
-  "storyHeading": "Why We Built Copenhagen",
+  "eyebrow": "About Agency",
+  "title": "Product engineering, automation, and editorial authority under one roof.",
+  "subtitle": "Copenhagen builds reliable web platforms, cross-platform mobile apps, and automated business systems while publishing practical research across technology and finance.",
+  "storyHeading": "Who We Are",
   "storyParagraphs": [
-    "Most digital publications bury readers under intrusive popups, slow ad scripts, and recycled clickbait. Meanwhile, many corporate tech sites ship fragile codebases that cannot scale editorial output.",
-    "Copenhagen bridges both worlds: calm, distraction-free Nordic typography for readers paired with edge-cached Next.js architecture, Payload CMS + Cloudflare D1 workflows, and strict technical SEO."
+    "Too many organizations split software development, workflow automation, technical SEO, and blog publishing across disconnected vendors—resulting in slow websites, brittle integrations, and thin marketing content.",
+    "Copenhagen brings engineering and editorial strategy together. We ship custom Next.js web apps, iOS/Android mobile products, automated API workflows, and people-first SEO blogs backed by Cloudflare edge infrastructure."
   ],
   "storyImage": "/images/hero-studio.jpg",
-  "storyImageAlt": "Copenhagen editorial and engineering studio workspace in warm oak and deep forest green",
-  "valuesHeading": "Editorial & Engineering Principles",
+  "storyImageAlt": "Copenhagen software development agency workspace in warm oak and deep forest green",
+  "valuesHeading": "How Our Agency Operates",
   "values": [
     {
-      "id": "primary-sources",
-      "icon": "shield",
-      "title": "Primary Sources & Disclosures",
-      "description": "Every market, finance, and policy piece cites verifiable data, marks publish/update dates, and displays transparent disclosures."
+      "id": "engineering-craft",
+      "icon": "cpu",
+      "title": "Production-Grade Engineering",
+      "description": "Strict TypeScript, modular architecture, clean API boundaries, and zero unnecessary dependency bloat across web and mobile."
     },
     {
-      "id": "speed-first",
-      "icon": "cpu",
-      "title": "Zero-Bloat Performance",
-      "description": "Server-first rendering, inline critical CSS, and reserved ad slots protect reading comfort and Core Web Vitals."
+      "id": "automation-first",
+      "icon": "shield",
+      "title": "Validated & Reliable Automation",
+      "description": "Every webhook, AI pipeline, and database write uses Zod runtime validation, secret verification, and clean error handling."
     },
     {
       "id": "accessibility",
       "icon": "accessibility",
-      "title": "100% Accessible Reading",
-      "description": "WCAG AA contrast across light and dark themes, keyboard navigation, and reduced-motion safeguards on every page."
+      "title": "Accessible UX by Default",
+      "description": "WCAG AA/AAA color contrast across light and dark themes, keyboard navigation, and reduced-motion safeguards on every build."
     },
     {
-      "id": "ethical-seo",
+      "id": "organic-growth",
       "icon": "compass",
-      "title": "People-First Search Strategy",
-      "description": "We write to answer real reader decisions—never thin scaled content or misleading clickbait."
+      "title": "Code-Level SEO & Editorial Rigor",
+      "description": "Fast Core Web Vitals, clean Schema.org markup, and researched blog writing built for compounding search visibility."
     }
   ],
-  "teamHeading": "Editorial & Practice Desks",
-  "teamSubheading": "Dedicated research and engineering teams overseeing content accuracy, platform speed, and partner programs.",
+  "teamHeading": "Core Practice Teams",
+  "teamSubheading": "Dedicated engineering, automation, and editorial specialists collaborating across every client build and publication.",
   "team": [
     {
-      "id": "markets-desk",
-      "name": "Markets & Finance Desk",
-      "role": "Equities, Macro & Personal Wealth",
-      "bio": "Produces earnings frameworks, index vs. stock analyses, central bank explainers, and household wealth guides."
+      "id": "web-mobile-team",
+      "name": "Web & Mobile Engineering",
+      "role": "Next.js, React Native & Edge Databases",
+      "bio": "Architects responsive SaaS web platforms, headless CMS systems on Cloudflare D1, and cross-platform iOS/Android mobile apps."
     },
     {
-      "id": "tech-desk",
-      "name": "Technology & AI Desk",
-      "role": "Software, Cloud & Web Architecture",
-      "bio": "Tests developer tools, tracks AI infrastructure economics, and publishes hands-on Next.js and SEO benchmarks."
+      "id": "automation-team",
+      "name": "Automation & AI Systems",
+      "role": "APIs, Webhooks & CRM Pipelines",
+      "bio": "Connects forms, payments, CMS editors, and AI drafting APIs into dependable automated workflows without manual bottlenecks."
     },
     {
-      "id": "advisory-desk",
-      "name": "Platform & Growth Advisory",
-      "role": "Core Web Vitals, Payload CMS & Partnerships",
-      "bio": "Helps media brands and SaaS teams build 95+ Lighthouse web platforms and manages native editorial sponsorships."
+      "id": "seo-editorial-team",
+      "name": "SEO & Editorial Desk",
+      "role": "Technical SEO & Blog Publishing",
+      "bio": "Pairs Lighthouse performance tuning and Schema.org implementation with people-first blog writing across Tech, Markets, Business, and Finance."
     }
   ]
 }

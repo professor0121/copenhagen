@@ -1,22 +1,22 @@
 [
   {
-    "id": "cms-storage",
-    "question": "How are articles stored and cached for instant loading?",
-    "answer": "Articles are served through Next.js App Router static generation and tag-based ISR caching backed by Payload CMS 3 and Cloudflare D1 (with automatic local JSON fallback), keeping page loads fast while allowing instant updates via publish webhooks."
+    "id": "agency-services",
+    "question": "What services does Copenhagen provide?",
+    "answer": "We are a full-stack technology agency specializing in custom Web Development, cross-platform Mobile App Development, Business & AI Automation, Technical SEO, and Editorial Blog Writing—while also publishing our own multi-vertical blog."
   },
   {
-    "id": "sponsorship-standards",
-    "question": "How do sponsorships and affiliate reviews stay trustworthy?",
-    "answer": "Every sponsored newsletter slot or partner link is explicitly labeled with rel=\"sponsored\" attributes, and financial or market articles always include educational disclosures and primary-source context."
+    "id": "cms-storage",
+    "question": "How are blogs, inquiries, and newsletter subscribers stored?",
+    "answer": "Content is managed via Payload CMS 3 backed by Cloudflare D1 SQLite (blog-cloud-db) and cached with Next.js tag-based ISR, while contact inquiries and newsletter signups are safely persisted into admin-protected D1 tables."
   },
   {
     "id": "ai-automation",
-    "question": "Can our editorial team automate article drafts with AI?",
-    "answer": "Yes. Copenhagen includes a secret-protected automation API (/api/automation/posts) and writer studio (/write) that generates structured, SEO-checked Payload drafts stored in Cloudflare D1 so human editors can verify facts before publishing."
+    "question": "Can you build custom automation and AI content workflows for our team?",
+    "answer": "Yes. We build webhook pipelines, CRM lead routing, and secret-protected AI blog authoring APIs (/api/automation/posts) that save schema-validated, SEO-checked drafts for human editorial review before publishing."
   },
   {
-    "id": "lighthouse-ads",
-    "question": "Do display ads hurt Core Web Vitals or mobile speed?",
-    "answer": "No—our AdSlot containers reserve fixed vertical height to preserve 0 Cumulative Layout Shift (CLS), and ad scripts load lazily after main page interaction."
+    "id": "seo-ownership",
+    "question": "Do we own the source code and SEO setup when the project launches?",
+    "answer": "Yes—100%. Every custom web application, mobile codebase, automation workflow, and published article is delivered cleanly in your repository and CMS with full technical SEO documentation."
   }
 ]

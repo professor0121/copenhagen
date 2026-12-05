@@ -113,7 +113,7 @@ export interface ServiceProcessStep {
 export interface ServiceItem {
   slug: string;
   tag: string;
-  icon: "code" | "search" | "palette" | "gauge";
+  icon: "code" | "smartphone" | "workflow" | "search" | "pen-tool" | "palette" | "gauge";
   image: string;
   imageAlt: string;
   title: string;

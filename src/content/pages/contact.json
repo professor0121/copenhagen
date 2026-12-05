@@ -1,30 +1,31 @@
 {
   "seo": {
-    "title": "Contact & Partnerships",
-    "description": "Contact Copenhagen Media & Advisory for newsletter sponsorships, technical SEO sprints, Payload CMS & D1 integrations, or editorial inquiries.",
-    "keywords": ["contact Copenhagen", "newsletter sponsorship inquiry", "Next.js SEO consultation"]
+    "title": "Contact Agency",
+    "description": "Contact Copenhagen Technology & Editorial Agency for Web Development, Mobile App Development, Business Automation, Technical SEO, or Blog Writing.",
+    "keywords": ["hire web development agency", "mobile app development inquiry", "SEO and automation agency contact"]
   },
-  "eyebrow": "Contact & Partnerships",
-  "title": "Discuss a sponsorship, audit sprint, or editorial collaboration.",
-  "subtitle": "Share your goals and timeline below. Whether you want to sponsor our readers or build a 100-SEO platform, we respond within one business day.",
-  "formHeading": "Start an Inquiry",
-  "formSubheading": "All submissions are schema-validated and routed directly to our partnerships and engineering desk.",
+  "eyebrow": "Start a Project",
+  "title": "Tell us what you are building or automating next.",
+  "subtitle": "Share your goals and timeline below. Whether you need a web app, mobile product, workflow automation, technical SEO sprint, or blog engine, we reply within one business day.",
+  "formHeading": "Project & Partnership Inquiry",
+  "formSubheading": "Submissions are Zod-validated and saved directly into our Cloudflare D1 client inquiry pipeline.",
   "inquiryTypes": [
-    "Newsletter & Editorial Sponsorship",
-    "SEO & Performance Sprint ($2,400)",
-    "Flagship Media Partner Retainer",
-    "Payload CMS + Cloudflare D1 Setup",
-    "Editorial Pitch / Press"
+    "Custom Web Development",
+    "Mobile App Development (iOS & Android)",
+    "Business & AI Workflow Automation",
+    "Technical SEO & Core Web Vitals",
+    "Editorial & SEO Blog Writing",
+    "Full-Stack Agency Retainer"
   ],
-  "detailsHeading": "Direct Channels",
+  "detailsHeading": "Agency Channels",
   "details": [
     {
-      "label": "Editorial & Partnerships",
-      "value": "editorial@copenhagen.media",
-      "href": "mailto:editorial@copenhagen.media"
+      "label": "New Projects & Sales",
+      "value": "hello@copenhagen.studio",
+      "href": "mailto:hello@copenhagen.studio"
     },
     {
-      "label": "Newsroom & Studio",
+      "label": "Engineering Studio",
       "value": "Copenhagen, Denmark"
     },
     {
@@ -33,6 +34,6 @@
     }
   ],
   "studioImage": "/images/service-architecture.jpg",
-  "studioImageAlt": "Copenhagen editorial studio desk with architecture plans and laptop",
-  "responseNote": "Editorial independence guarantee: Sponsored placements are always clearly labeled and never influence our independent market or product reviews."
+  "studioImageAlt": "Copenhagen agency workspace with architectural blueprints and development laptop",
+  "responseNote": "Full code ownership guarantee: Every custom web application, mobile app, and automation workflow we build is delivered cleanly in your repository."
 }

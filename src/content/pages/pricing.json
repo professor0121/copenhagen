@@ -1,67 +1,67 @@
 {
   "seo": {
-    "title": "Sponsorships, Products & Advisory Pricing",
-    "description": "Sponsor Copenhagen's weekly editorial dispatch, unlock productized SEO & Core Web Vitals audits, or partner on full Payload + Next.js builds.",
-    "keywords": ["editorial sponsorships", "Core Web Vitals audit pricing", "Next.js advisory pricing"]
+    "title": "Agency Pricing & Retainers",
+    "description": "Transparent project pricing and retainers for Web Development, Mobile App Development, Business Automation, Technical SEO, and Blog Writing.",
+    "keywords": ["web development pricing", "SEO sprint pricing", "agency retainer packages"]
   },
-  "eyebrow": "Sponsorships & Services",
-  "title": "Transparent packages for sponsors, brands, and engineering teams.",
-  "subtitle": "Monetize attention ethically through native editorial placements or commission our engineering team to build your high-ranking platform.",
+  "eyebrow": "Pricing & Packages",
+  "title": "Transparent engagements built around measurable delivery.",
+  "subtitle": "Choose a focused growth sprint, launch a full-stack web or mobile product, or partner with our engineering and content team on an ongoing retainer.",
   "tiers": [
     {
-      "id": "sponsor",
-      "name": "Newsletter & Desk Sponsor",
-      "priceLabel": "$490",
-      "billingNote": "Per weekly dispatch & category placement",
-      "description": "Native sponsor placement across our Weekly Dispatch newsletter and high-intent editorial category hubs.",
+      "id": "seo-content-growth",
+      "name": "SEO & Blog Growth Engine",
+      "priceLabel": "$1,450 / mo",
+      "billingNote": "Monthly technical SEO + editorial blog writing",
+      "description": "Ongoing technical SEO monitoring paired with researched, SEO-structured blog writing published directly into your CMS.",
       "features": [
-        "Dedicated headline + 60-word editorial sponsor block",
-        "100% UTM-tracked CTA link with post-campaign click report",
-        "Category alignment across Markets, Tech & AI, or Business",
-        "Zero intrusive popups—respects reader trust & CTR"
+        "4 long-form, research-backed SEO blog posts monthly",
+        "Metadata, canonical checks, Schema.org JSON-LD & internal links",
+        "Monthly Core Web Vitals & Search Console performance review",
+        "Newsletter dispatch integration & editorial calendar planning"
       ],
       "cta": {
-        "label": "Book Sponsorship Slot",
-        "href": "/contact?plan=sponsor"
+        "label": "Start SEO & Blog Plan",
+        "href": "/contact?plan=seo-content-growth"
       }
     },
     {
-      "id": "audit-sprint",
-      "name": "SEO & Performance Sprint",
+      "id": "web-automation-launch",
+      "name": "Web & Automation Launch",
       "badge": "Most Popular",
       "highlighted": true,
-      "priceLabel": "$2,400",
-      "billingNote": "Fixed 2-week productized delivery",
-      "description": "Complete Core Web Vitals overhaul, technical SEO remediation, and Payload CMS + Cloudflare D1 integration.",
+      "priceLabel": "$3,800",
+      "billingNote": "Fixed 3–4 week agency delivery",
+      "description": "Complete Next.js web development, CMS + Cloudflare D1 backend, workflow automation, and 100-score technical SEO setup.",
       "features": [
-        "Mobile Lighthouse optimization targeting 95–100 & 0 CLS",
-        "App Router Metadata API, sitemap.xml, robots.txt & JSON-LD",
-        "Payload Admin (/admin) + Cloudflare D1 + tag-based ISR caching",
-        "Automated AI draft workflow endpoint + editorial checklist"
+        "Custom Next.js App Router site with shadcn/ui design system",
+        "Payload CMS + Cloudflare D1 tables (Blog, Works, Contact, Newsletter)",
+        "Automated webhook/AI blog publishing pipeline & CRM lead routing",
+        "Mobile Lighthouse optimization targeting 95–100 & 0 CLS"
       ],
       "cta": {
-        "label": "Book 2-Week Sprint",
-        "href": "/contact?plan=audit-sprint"
+        "label": "Book Web & Automation Build",
+        "href": "/contact?plan=web-automation-launch"
       }
     },
     {
-      "id": "enterprise",
-      "name": "Flagship Media Partner",
-      "priceLabel": "$4,800 / mo",
-      "billingNote": "Ongoing platform engineering & organic growth",
-      "description": "Dedicated senior web architecture, continuous Search Console optimization, and custom revenue integrations.",
+      "id": "full-product-partner",
+      "name": "Mobile & Full-Stack Partner",
+      "priceLabel": "$6,500 / mo",
+      "billingNote": "Dedicated web, mobile & automation squad",
+      "description": "End-to-end engineering for custom web platforms, iOS/Android mobile apps, complex API automations, and scalable content growth.",
       "features": [
-        "Full custom multi-category publication or SaaS marketing site",
-        "Stripe memberships, affiliate comparison engines & ad-slot tuning",
-        "Monthly technical SEO, Discover & Core Web Vitals monitoring",
-        "Priority Slack & architecture review access"
+        "Cross-platform iOS & Android mobile app + web dashboard delivery",
+        "Custom API integrations, payment flows & multi-step automations",
+        "Continuous technical SEO, Core Web Vitals & editorial strategy",
+        "Weekly roadmap sprints & direct engineering Slack channel"
       ],
       "cta": {
-        "label": "Apply for Retainer",
-        "href": "/contact?plan=enterprise"
+        "label": "Discuss Custom Scope",
+        "href": "/contact?plan=full-product-partner"
       }
     }
   ],
-  "faqHeading": "Sponsorship & Engagement FAQ",
-  "faqSubheading": "Clear answers on editorial independence, technical deliverables, and campaign attribution."
+  "faqHeading": "Agency & Engagement FAQ",
+  "faqSubheading": "Clear answers on project timelines, source code ownership, automation workflows, and editorial standards."
 }

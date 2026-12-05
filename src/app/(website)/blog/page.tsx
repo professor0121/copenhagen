@@ -147,18 +147,18 @@ export default async function BlogPage() {
 
       {/* 7. Related Capabilities Carousel */}
       <ServicesCarouselSection
-        eyebrow="Platform & Advisory"
-        heading="Explore Our Capabilities"
-        subheading="Interested in launching a fast, high-ranking publication or enterprise web platform like this?"
+        eyebrow="Agency Services"
+        heading="Explore Our Development & Growth Services"
+        subheading="Looking for custom Web Development, Mobile Apps, Workflow Automation, Technical SEO, or Editorial Blog Writing?"
         services={services}
         className="bg-surface/50"
       />
 
       {/* 8. Common CTA Banner */}
       <CtaBanner
-        title="Partner with Copenhagen Editorial & Engineering"
-        description="Reach out for sponsorships, custom content-platform builds, or technical SEO architecture."
-        actionLabel="Get in Touch"
+        title="Work with Copenhagen Technology & Editorial Agency"
+        description="Launch custom web and mobile software, automate manual pipelines, or scale organic traffic with SEO blog writing."
+        actionLabel="Start a Project"
         actionHref="/contact"
         trackingLocation="blog_cta"
       />

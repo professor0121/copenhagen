@@ -1,76 +1,76 @@
 {
   "metricsStrip": [
     {
-      "label": "Search & A11y",
-      "value": "100 / 100",
-      "detail": "Verified Lighthouse SEO, Accessibility & Best Practices"
+      "label": "Core Capabilities",
+      "value": "5 Services",
+      "detail": "Web, Mobile, Automation, Technical SEO & Blog Writing"
     },
     {
-      "label": "Editorial Scope",
-      "value": "6 Verticals",
-      "detail": "Markets, AI & Tech, Global News, Finance, Business & Lifestyle"
+      "label": "Lighthouse Targets",
+      "value": "95–100",
+      "detail": "100 SEO, Accessibility & Best Practices with 0.00 CLS"
     },
     {
-      "label": "Layout Stability",
-      "value": "0.00 CLS",
-      "detail": "Reserved media & ad slots with instant ISR edge caching"
-    },
-    {
-      "label": "CMS & D1 Ready",
+      "label": "Edge Storage",
       "value": "Payload + D1",
-      "detail": "Embedded /admin + Cloudflare D1 + AI automation pipeline"
+      "detail": "Cloudflare D1 database with ISR caching & /admin CMS"
+    },
+    {
+      "label": "Editorial Reach",
+      "value": "6 Verticals",
+      "detail": "Markets, Tech & AI, Global Economy, Finance, Business & Lifestyle"
     }
   ],
   "processSection": {
-    "eyebrow": "How We Deliver",
-    "heading": "Three-Phase Editorial & Engineering Loop",
-    "subheading": "From research and technical audits to cached global delivery and measurable revenue.",
+    "eyebrow": "How Our Agency Works",
+    "heading": "Three-Phase Engineering & Growth Loop",
+    "subheading": "From technical architecture and full-stack delivery to automated workflows and compounding SEO traffic.",
     "steps": [
       {
         "step": "01",
-        "title": "Research & Intent Mapping",
-        "description": "Audit high-intent search queries, primary financial/technical sources, and existing Core Web Vitals bottlenecks."
+        "title": "Discovery & System Architecture",
+        "description": "Scope web/mobile features, map API & automation triggers, audit SEO bottlenecks, and lock clean data contracts."
       },
       {
         "step": "02",
-        "title": "Structured Build & Caching",
-        "description": "Implement Payload collections on Cloudflare D1, tag-based ISR caching, Schema.org JSON-LD, and conversion-ready monetization blocks."
+        "title": "Build, Automate & Optimize",
+        "description": "Ship accessible Next.js/React Native interfaces, connect Cloudflare D1 + webhook automations, and implement Schema.org JSON-LD."
       },
       {
         "step": "03",
-        "title": "Verify & Compound",
-        "description": "Validate Lighthouse 95–100 scores, monitor Google Search Console impressions, and refine high-converting content."
+        "title": "Publish, Verify & Scale",
+        "description": "Validate Core Web Vitals, launch researched SEO blog content, monitor Search Console metrics, and iterate weekly."
       }
     ]
   },
   "standardsSection": {
-    "eyebrow": "Production Standards",
-    "heading": "Built Into Every Page & Publication",
-    "subheading": "Consistent design tokens, search compliance, and clean state architecture across the entire platform.",
+    "eyebrow": "Agency Engineering Standards",
+    "heading": "Built Into Every Client Product & Blog",
+    "subheading": "Consistent code quality, automated pipelines, and technical SEO across every platform we deliver.",
     "items": [
       {
         "id": "tokens",
         "icon": "layers",
-        "title": "Unified Nordic Design Tokens",
-        "description": "CSS custom properties power zero-flash Light, Dark, and System themes with WCAG AA/AAA contrast compliance."
+        "title": "Scalable Design & App Systems",
+        "description": "Reusable shadcn/ui components and CSS custom properties make web and mobile interfaces consistent and easy to evolve."
       },
       {
         "id": "seo",
         "icon": "search",
-        "title": "100% Technical SEO Coverage",
-        "description": "Canonical URLs, programmatic sitemaps, RSS (/feed.xml), Discover large-image directives, and rich JSON-LD markup."
+        "title": "100% Technical SEO & Content Ready",
+        "description": "Programmatic sitemaps, canonicals, RSS (/feed.xml), rich JSON-LD schemas, and E-E-A-T editorial structure."
       },
       {
         "id": "motion",
         "icon": "zap",
-        "title": "Zero-Bloat Core Web Vitals",
-        "description": "Server Components by default, inline critical CSS, GPU-composited scroll reveals, and deferred desktop smooth scroll."
+        "title": "Zero-Bloat Speed & 0.00 CLS",
+        "description": "Server Components by default, inline critical CSS, optimized AVIF/WebP media, and deferred desktop smooth scroll."
       },
       {
         "id": "security",
         "icon": "shield",
         "title": "Validated APIs & Automation",
-        "description": "Zod runtime validation, strict security headers, and token-protected Payload webhook & AI authoring endpoints."
+        "description": "Zod runtime validation, admin-restricted database tables, and token-authenticated webhook & AI automation endpoints."
       }
     ]
   }

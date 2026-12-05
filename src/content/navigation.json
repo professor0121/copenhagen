@@ -4,32 +4,32 @@
     { "label": "Public Works", "href": "/work" },
     { "label": "Services", "href": "/services" },
     { "label": "Pricing", "href": "/pricing" },
-    { "label": "Journal", "href": "/blog" },
+    { "label": "Blog", "href": "/blog" },
     { "label": "About", "href": "/about" }
   ],
   "cta": {
-    "label": "Partner With Us",
+    "label": "Start a Project",
     "href": "/contact"
   },
   "footerColumns": [
     {
-      "title": "Editorial Desks",
+      "title": "Services",
       "links": [
-        { "label": "All Briefings", "href": "/blog" },
-        { "label": "Share Market", "href": "/blog/category/share-market" },
-        { "label": "Technology & AI", "href": "/blog/category/technology-ai" },
-        { "label": "Global News", "href": "/blog/category/global-news" },
-        { "label": "Personal Finance", "href": "/blog/category/personal-finance" }
+        { "label": "Web Development", "href": "/services/web-development" },
+        { "label": "Mobile Development", "href": "/services/mobile-development" },
+        { "label": "Workflow Automation", "href": "/services/automation-ai-workflows" },
+        { "label": "Technical SEO", "href": "/services/technical-seo-growth" },
+        { "label": "Editorial Blog Writing", "href": "/services/editorial-blog-writing" }
       ]
     },
     {
-      "title": "Advisory & Works",
+      "title": "Agency & Blog",
       "links": [
+        { "label": "All Articles", "href": "/blog" },
         { "label": "Public Works", "href": "/work" },
-        { "label": "Services", "href": "/services" },
-        { "label": "Sponsorships & Pricing", "href": "/pricing" },
-        { "label": "Business & Startups", "href": "/blog/category/business" },
-        { "label": "Contact", "href": "/contact" }
+        { "label": "Pricing & Retainers", "href": "/pricing" },
+        { "label": "About Agency", "href": "/about" },
+        { "label": "Contact Us", "href": "/contact" }
       ]
     }
   ],

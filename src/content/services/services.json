@@ -1,196 +1,242 @@
 {
   "seo": {
-    "title": "Services",
-    "description": "End-to-end Next.js web engineering, technical SEO architecture, design systems, and Core Web Vitals performance optimization.",
+    "title": "Services — Web, Mobile, Automation, SEO & Blog Writing",
+    "description": "Full-stack technology agency services covering custom Web Development, Mobile App Development, Business Automation, Technical SEO, and Blog Writing.",
     "keywords": [
-      "Next.js engineering services",
-      "technical SEO architecture",
-      "design systems",
-      "web performance optimization"
+      "web development services",
+      "mobile app development",
+      "workflow automation agency",
+      "technical SEO services",
+      "SEO blog writing services"
     ]
   },
   "eyebrow": "Services",
-  "title": "Engineering & SEO capabilities built for production scale.",
-  "subtitle": "Modular engagements designed to help technology teams ship fast, search-ready, maintainable web platforms.",
+  "title": "Engineering, automation, and organic growth built under one roof.",
+  "subtitle": "From custom web and mobile applications to automated pipelines, technical SEO, and high-converting editorial blogs—we build digital systems that scale.",
   "services": [
     {
-      "slug": "web-engineering",
-      "tag": "01 / ENGINEERING",
+      "slug": "web-development",
+      "tag": "01 / WEB DEVELOPMENT",
       "icon": "code",
       "image": "/images/service-architecture.jpg",
-      "imageAlt": "Architectural grid blueprints and silver laptop on a warm oak engineering desk",
-      "title": "Enterprise Web Engineering",
-      "shortDescription": "Production Next.js App Router applications with strict TypeScript, modular architecture, and zero unnecessary backend bloat.",
-      "overview": "We design and build modern Next.js applications engineered around Server Components, clean domain boundaries, and schema-validated configuration so your site remains fast and easy to extend.",
-      "timeline": "4–8 weeks",
-      "idealFor": "Technology companies launching or replatforming their core web presence.",
+      "imageAlt": "Architectural blueprints and laptop representing modern custom web application engineering",
+      "title": "Custom Web Development",
+      "shortDescription": "Fast, scalable Next.js, React, and full-stack web applications engineered for conversion, accessibility, and edge speed.",
+      "overview": "We build custom websites, SaaS web apps, client portals, and headless CMS platforms using Next.js, TypeScript, and edge databases like Cloudflare D1—engineered with clean architecture, strict security, and zero bloat.",
+      "timeline": "3–8 weeks",
+      "idealFor": "Startups, B2B brands, and digital businesses launching custom web apps, SaaS platforms, or high-speed publishing sites.",
       "deliverables": [
-        "Next.js App Router architecture with strict TypeScript",
-        "Centralized JSON content layer with Zod runtime validation",
-        "Accessible, responsive component library powered by shadcn/ui",
-        "Production CI checks for type safety, linting, and static builds"
+        "Full-stack Next.js App Router & TypeScript architecture",
+        "Responsive, accessible UI system built with shadcn/ui & Tailwind CSS",
+        "Headless CMS, authentication, payments & REST/edge API integrations",
+        "Automated type safety, linting, CI/CD & Cloudflare/Vercel deployment"
       ],
       "outcomes": [
-        "Predictable codebase structure across growing engineering teams",
-        "Zero-database static simplicity where dynamic persistence is not required",
-        "Clean handoff with typed interfaces and maintainable conventions"
+        "Sub-second page loads and high mobile Core Web Vitals scores",
+        "Clean, maintainable codebase ready for rapid feature expansion",
+        "Conversion-focused UX with accessible light and dark themes"
       ],
       "process": [
         {
           "step": "01",
-          "title": "Architecture Blueprint",
-          "description": "Audit existing constraints, map routes and data contracts, and establish folder conventions."
+          "title": "Architecture & Scope",
+          "description": "Define data models, API contracts, UI wireframes, and deployment topology."
         },
         {
           "step": "02",
-          "title": "Foundation & Components",
-          "description": "Build design tokens, layout primitives, and reusable domain components."
+          "title": "Iterative Engineering",
+          "description": "Build responsive frontend modules, backend APIs, and database workflows in weekly milestones."
         },
         {
           "step": "03",
-          "title": "Validation & Handoff",
-          "description": "Verify TypeScript strict checks, accessibility, responsive layout, and production builds."
+          "title": "QA & Production Launch",
+          "description": "Verify Core Web Vitals, accessibility, security headers, and zero-downtime deployment."
         }
       ],
       "seo": {
-        "title": "Enterprise Web Engineering",
-        "description": "Production Next.js App Router and TypeScript web engineering services built for maintainability, security, and scale.",
-        "keywords": ["Next.js development", "enterprise web engineering", "TypeScript web architecture"]
+        "title": "Custom Web Development Agency",
+        "description": "Full-stack Next.js, React, and TypeScript web development agency building fast web applications, SaaS platforms, and CMS-powered sites.",
+        "keywords": ["custom web development", "Next.js agency", "full-stack web application development"]
       }
     },
     {
-      "slug": "technical-seo-architecture",
-      "tag": "02 / SEARCH",
+      "slug": "mobile-development",
+      "tag": "02 / MOBILE DEVELOPMENT",
+      "icon": "smartphone",
+      "image": "/images/service-design.jpg",
+      "imageAlt": "Nordic product design system and interface palette for mobile and cross-platform apps",
+      "title": "Mobile App Development",
+      "shortDescription": "Cross-platform iOS and Android apps built with React Native, smooth animations, offline support, and push notifications.",
+      "overview": "We design and ship reliable mobile applications for iOS and Android using shared TypeScript foundations—connecting seamlessly with your existing web APIs, authentication, real-time notifications, and payment flows.",
+      "timeline": "4–10 weeks",
+      "idealFor": "Product teams and businesses bringing customer apps, fintech tools, or on-the-go dashboards to iOS and Android.",
+      "deliverables": [
+        "Cross-platform iOS & Android app built with React Native / Expo",
+        "Shared API contracts, secure token auth & push notifications",
+        "Offline-resilient state syncing and intuitive gesture navigation",
+        "App Store Connect & Google Play Store release readiness"
+      ],
+      "outcomes": [
+        "Unified iOS and Android delivery with lower maintenance overhead",
+        "Consistent brand design shared between web and mobile products",
+        "Responsive 60fps interactions and crash-monitored releases"
+      ],
+      "process": [
+        {
+          "step": "01",
+          "title": "UX Flows & Prototyping",
+          "description": "Map core user journeys, navigation hierarchy, and mobile API endpoints."
+        },
+        {
+          "step": "02",
+          "title": "App Build & Integrations",
+          "description": "Implement screens, local caching, push alerts, and backend synchronization."
+        },
+        {
+          "step": "03",
+          "title": "Device Testing & Store Release",
+          "description": "Test across iOS and Android viewports and prepare store submission assets."
+        }
+      ],
+      "seo": {
+        "title": "Mobile App Development (iOS & Android)",
+        "description": "Cross-platform React Native iOS and Android mobile app development with secure APIs, push notifications, and App Store delivery.",
+        "keywords": ["mobile app development", "React Native agency", "iOS and Android development"]
+      }
+    },
+    {
+      "slug": "automation-ai-workflows",
+      "tag": "03 / AUTOMATION",
+      "icon": "workflow",
+      "image": "/images/service-performance.jpg",
+      "imageAlt": "Ultra-wide workstation monitor displaying automated workflows and operational telemetry",
+      "title": "Business & AI Automation",
+      "shortDescription": "End-to-end API integrations, CRM lead routing, webhook pipelines, and human-in-the-loop AI automation workflows.",
+      "overview": "Eliminate repetitive manual tasks across marketing, operations, and publishing. We engineer custom webhook APIs, n8n/Make orchestrations, CRM sync pipelines, and schema-validated AI workflows.",
+      "timeline": "2–5 weeks",
+      "idealFor": "Growing companies looking to automate lead handling, reporting, CMS publishing, or multi-tool operational workflows.",
+      "deliverables": [
+        "Custom webhook endpoints, queue workers & third-party API sync",
+        "Human-reviewed AI drafting & content enrichment pipelines",
+        "CRM, Slack, email & database automation workflows",
+        "Zod input validation, retry safeguards & secret authentication"
+      ],
+      "outcomes": [
+        "Hours saved weekly by removing manual copy-paste workflows",
+        "Reliable automated lead capture directly into your database",
+        "Zero silent failures with structured logging and validation"
+      ],
+      "process": [
+        {
+          "step": "01",
+          "title": "Bottleneck Audit",
+          "description": "Identify manual tasks, disconnected tools, and high-ROI automation triggers."
+        },
+        {
+          "step": "02",
+          "title": "Pipeline Engineering",
+          "description": "Build authenticated API connectors, scheduled jobs, and AI drafting endpoints."
+        },
+        {
+          "step": "03",
+          "title": "Monitoring & Handover",
+          "description": "Validate edge cases, error alerts, and team runbooks."
+        }
+      ],
+      "seo": {
+        "title": "Business & AI Workflow Automation Services",
+        "description": "Custom API integrations, webhook pipelines, CRM routing, and AI content automation built by an engineering agency.",
+        "keywords": ["workflow automation services", "AI automation agency", "custom API integrations"]
+      }
+    },
+    {
+      "slug": "technical-seo-growth",
+      "tag": "04 / SEO",
       "icon": "search",
       "image": "/images/hero-studio.jpg",
-      "imageAlt": "Calm Scandinavian studio monitor showing clean web structure and search metadata",
-      "title": "Technical SEO Architecture",
-      "shortDescription": "Search-engine-first Next.js implementation covering metadata, canonicalization, sitemaps, and Schema.org JSON-LD.",
-      "overview": "Technical SEO works best when built directly into the application layer. We implement native App Router metadata APIs, structured data, clean crawl paths, and Google Search Console readiness.",
+      "imageAlt": "Calm Scandinavian studio monitor displaying clean web architecture and search indexing data",
+      "title": "Technical SEO & Search Engineering",
+      "shortDescription": "Core Web Vitals optimization, Schema.org JSON-LD, programmatic sitemaps, canonicals, and Google Discover readiness.",
+      "overview": "We embed search performance straight into your codebase—fixing crawlability bottlenecks, optimizing Largest Contentful Paint (LCP) and Cumulative Layout Shift (CLS), and structuring metadata so search engines index every high-value page cleanly.",
       "timeline": "2–4 weeks",
-      "idealFor": "Teams seeking sustainable organic discoverability without brittle plugins or hacks.",
+      "idealFor": "Businesses and media sites aiming for 95–100 Lighthouse SEO/Accessibility scores and sustained organic search growth.",
       "deliverables": [
-        "Dynamic generateMetadata() and canonical URL helpers",
-        "Programmatic sitemap.ts, robots.ts, and opengraph-image generation",
-        "Page-specific JSON-LD schemas (Organization, WebSite, Service, Article, BreadcrumbList)",
-        "Technical crawlability, heading hierarchy, and internal linking audit"
+        "Core Web Vitals optimization (LCP, INP, 0.00 CLS) & bundle tuning",
+        "Programmatic Metadata API, canonical URLs, sitemap.xml & robots.txt",
+        "Rich Schema.org JSON-LD (Organization, Service, Article, Breadcrumbs)",
+        "Internal linking architecture, Google Discover directives & GA4/GSC setup"
       ],
       "outcomes": [
-        "Clean indexation signals with zero duplicate canonical conflicts",
-        "Rich result eligibility backed strictly by visible page content",
-        "Search Console and GA4 event instrumentation ready for measurement"
+        "Clean crawl signals with zero duplicate or broken canonical issues",
+        "Higher mobile Lighthouse scores supporting better search visibility",
+        "Actionable 30/60/90-day technical and content growth roadmap"
       ],
       "process": [
         {
           "step": "01",
-          "title": "Discovery & Crawl Audit",
-          "description": "Inspect URL architecture, indexing directives, metadata gaps, and Core Web Vitals."
+          "title": "Technical & CWV Audit",
+          "description": "Benchmark Lighthouse metrics, crawl traps, structured data gaps, and index coverage."
         },
         {
           "step": "02",
-          "title": "Native Next.js Implementation",
-          "description": "Wire centralized SEO config, canonicals, sitemaps, and Schema.org JSON-LD."
+          "title": "Code-Level Remediation",
+          "description": "Implement metadata, JSON-LD, font/image optimization, and server rendering."
         },
         {
           "step": "03",
-          "title": "Verification & Roadmap",
-          "description": "Validate structured data output and outline a 30/60/90-day organic growth plan."
+          "title": "Audit Verification",
+          "description": "Re-run multi-route Lighthouse and schema checks and verify Search Console readiness."
         }
       ],
       "seo": {
-        "title": "Technical SEO Architecture",
-        "description": "Native Next.js technical SEO implementation including Metadata API, canonicals, sitemaps, and Schema.org JSON-LD.",
-        "keywords": ["technical SEO", "Next.js SEO", "Schema.org JSON-LD"]
+        "title": "Technical SEO & Core Web Vitals Agency",
+        "description": "Code-level technical SEO services covering Core Web Vitals, Schema.org JSON-LD, canonical architecture, and search performance.",
+        "keywords": ["technical SEO services", "Core Web Vitals optimization", "Schema.org JSON-LD"]
       }
     },
     {
-      "slug": "design-systems",
-      "tag": "03 / DESIGN SYSTEMS",
-      "icon": "palette",
-      "image": "/images/service-design.jpg",
-      "imageAlt": "Scandinavian design system swatch book with forest green, sage, warm sand, and cream palettes",
-      "title": "Design Systems & Motion",
-      "shortDescription": "Tokenized CSS custom properties, light/dark/system theming, and accessible GSAP + Lenis interactions.",
-      "overview": "We bridge brand identity and frontend implementation using CSS variables as a single source of truth, paired with Radix-based UI primitives and motion that respects reduced-motion preferences.",
-      "timeline": "3–6 weeks",
-      "idealFor": "Product and marketing sites needing visual consistency and effortless future rebranding.",
+      "slug": "editorial-blog-writing",
+      "tag": "05 / BLOG WRITING",
+      "icon": "pen-tool",
+      "image": "/images/markets-finance.jpg",
+      "imageAlt": "Scandinavian financial and editorial research desk for SEO blog writing and digital publishing",
+      "title": "Editorial & SEO Blog Writing",
+      "shortDescription": "People-first, research-backed long-form articles across Tech, AI, Finance, Markets, Business, and Lifestyle.",
+      "overview": "We plan, write, and publish authoritative blog content built to rank and convert—combining human editorial research, clean H2/H3 structure, verified sources, YMYL compliance, and seamless CMS publishing.",
+      "timeline": "Ongoing monthly or per-sprint",
+      "idealFor": "Tech companies, SaaS startups, and digital publications building long-term organic traffic and newsletter audiences.",
       "deliverables": [
-        "Centralized CSS custom properties for color, typography, spacing, and elevation",
-        "Zero-flash Light, Dark, and System theme switcher",
-        "Composable shadcn/ui + Tailwind v4 component primitives",
-        "GSAP ScrollTrigger & Lenis smooth scrolling with clean lifecycle cleanup"
+        "Keyword & search-intent topic clusters mapped to buyer and reader journeys",
+        "Long-form structured blog posts with clear takeaways, FAQs & internal links",
+        "CMS publishing, RSS syndication, Open Graph metadata & Discover imagery",
+        "Optional human-reviewed AI drafting + editorial QA workflow"
       ],
       "outcomes": [
-        "Instant global palette updates without touching component markup",
-        "WCAG 2.2 AA contrast, keyboard navigation, and reduced-motion compliance",
-        "Refined interactive polish without layout shift or bundle bloat"
+        "Consistent publishing cadence across high-intent search topics",
+        "Trustworthy E-E-A-T content free of thin or generic filler",
+        "Compounding organic impressions, newsletter signups, and qualified leads"
       ],
       "process": [
         {
           "step": "01",
-          "title": "Token Definition",
-          "description": "Establish brand palette variables, semantic surface mappings, and contrast ratios."
+          "title": "Editorial Strategy & Topics",
+          "description": "Map commercial, evergreen, and trending topics tailored to your target audience."
         },
         {
           "step": "02",
-          "title": "Primitive Assembly",
-          "description": "Build accessible buttons, cards, navigation, and form controls."
+          "title": "Research & Writing",
+          "description": "Draft accurate, well-structured guides with verified references and strong readability."
         },
         {
           "step": "03",
-          "title": "Motion Integration",
-          "description": "Add purposeful GSAP + Lenis reveals with full cleanup and reduced-motion guards."
+          "title": "Publish & Measure",
+          "description": "Publish with full SEO metadata, monitor impressions, and refresh top performers."
         }
       ],
       "seo": {
-        "title": "Design Systems & Motion",
-        "description": "CSS-variable design systems, accessible shadcn/ui components, and reduced-motion-safe GSAP + Lenis interactions.",
-        "keywords": ["design system engineering", "CSS variables theme", "GSAP Lenis Next.js"]
-      }
-    },
-    {
-      "slug": "performance-optimization",
-      "tag": "04 / PERFORMANCE",
-      "icon": "gauge",
-      "image": "/images/service-performance.jpg",
-      "imageAlt": "Nordic workspace with ultra-wide monitor displaying Core Web Vitals performance telemetry",
-      "title": "Core Web Vitals & Speed",
-      "shortDescription": "Server-first rendering, bundle discipline, image/font optimization, and Core Web Vitals tuning.",
-      "overview": "Fast websites convert better and preserve crawl budget. We eliminate unnecessary client JavaScript, optimize media and font delivery, and verify real-world responsiveness across devices.",
-      "timeline": "2–3 weeks",
-      "idealFor": "Existing React or Next.js sites experiencing slow LCP, high INP, or layout shifts.",
-      "deliverables": [
-        "Server Component vs. Client Component boundary refactoring",
-        "next/image AVIF/WebP sizing and next/font swap configuration",
-        "Third-party analytics script loading optimization",
-        "LCP, INP, and CLS remediation report"
-      ],
-      "outcomes": [
-        "Leaner client-side JavaScript bundles",
-        "Stable layouts with zero unexpected cumulative shifts",
-        "Faster time-to-interactive across mobile networks"
-      ],
-      "process": [
-        {
-          "step": "01",
-          "title": "Baseline Profiling",
-          "description": "Measure bundle composition, rendering waterfalls, and Core Web Vitals bottlenecks."
-        },
-        {
-          "step": "02",
-          "title": "Targeted Refactoring",
-          "description": "Move non-interactive UI to Server Components and optimize asset loading."
-        },
-        {
-          "step": "03",
-          "title": "Post-Fix Verification",
-          "description": "Re-test production builds and document measurable improvements."
-        }
-      ],
-      "seo": {
-        "title": "Core Web Vitals & Speed",
-        "description": "Next.js performance optimization focused on Core Web Vitals (LCP, INP, CLS), lean bundles, and Server Components.",
-        "keywords": ["Core Web Vitals optimization", "Next.js performance", "LCP INP CLS"]
+        "title": "SEO & Editorial Blog Writing Services",
+        "description": "Research-backed editorial and technical SEO blog writing across technology, AI, finance, markets, and business growth.",
+        "keywords": ["SEO blog writing", "technical content writing", "editorial publishing services"]
       }
     }
   ]

@@ -7,8 +7,11 @@ import {
   Gauge,
   Layers,
   Palette,
+  PenTool,
   Search,
   ShieldCheck,
+  Smartphone,
+  Workflow,
   Zap,
   type LucideIcon,
 } from "lucide-react";
@@ -20,6 +23,9 @@ export type IconName =
   | "zap"
   | "database"
   | "code"
+  | "smartphone"
+  | "workflow"
+  | "pen-tool"
   | "palette"
   | "gauge"
   | "shield"
@@ -33,6 +39,9 @@ const ICON_MAP: Record<IconName, LucideIcon> = {
   zap: Zap,
   database: Database,
   code: Code2,
+  smartphone: Smartphone,
+  workflow: Workflow,
+  "pen-tool": PenTool,
   palette: Palette,
   gauge: Gauge,
   shield: ShieldCheck,

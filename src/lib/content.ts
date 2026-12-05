@@ -157,7 +157,7 @@ const servicesSchema = z.object({
     z.object({
       slug: z.string().min(1),
       tag: z.string().min(1),
-      icon: z.enum(["code", "search", "palette", "gauge"]),
+      icon: z.enum(["code", "smartphone", "workflow", "search", "pen-tool", "palette", "gauge"]),
       image: z.string().min(1),
       imageAlt: z.string().min(1),
       title: z.string().min(1),

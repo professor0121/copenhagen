@@ -227,8 +227,8 @@ export default async function PublicWorksPage() {
 
       {/* 8. Common CTA Banner */}
       <CtaBanner
-        title="Want these exact metrics on your web platform?"
-        description="Book a 2-week SEO & Core Web Vitals sprint or launch your Payload + Cloudflare D1 editorial site."
+        title="Ready to launch a product or automate your workflow?"
+        description="Book custom Web Development, Mobile Apps, Workflow Automation, Technical SEO, or Editorial Blog Writing with our team."
         actionLabel="View Packages"
         actionHref="/pricing"
         trackingLocation="work_cta"

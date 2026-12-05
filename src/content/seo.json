@@ -1,14 +1,14 @@
 {
   "titleTemplate": "%s | Copenhagen",
-  "defaultTitle": "Copenhagen — Independent Briefings, Public Works & Digital Advisory",
-  "defaultDescription": "Research-backed briefings across Share Market, Technology & AI, Global Economy, Personal Finance, Business, and Lifestyle—paired with public works and technical SEO advisory.",
+  "defaultTitle": "Copenhagen — Web, Mobile, Automation, SEO & Editorial Agency",
+  "defaultDescription": "Technology solutions agency specializing in Web Development, Mobile App Development, Business & AI Automation, Technical SEO, and SEO Blog Writing.",
   "keywords": [
-    "Copenhagen publication",
-    "share market analysis",
-    "technology and AI briefings",
-    "global economy news",
-    "personal finance guides",
-    "technical SEO and Next.js"
+    "web development agency",
+    "mobile app development",
+    "workflow automation",
+    "technical SEO services",
+    "SEO blog writing",
+    "Next.js development agency"
   ],
   "locale": "en_US",
   "ogImagePath": "/opengraph-image"

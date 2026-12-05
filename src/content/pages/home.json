@@ -1,94 +1,94 @@
 {
   "heroSlides": [
     {
-      "id": "editorial-briefings",
-      "eyebrow": "01 / COPENHAGEN EDITORIAL PUBLICATION",
-      "title": "Calm, research-backed briefings on markets, technology, and global change.",
-      "subtitle": "Independent reporting and evergreen guides across Share Market, AI & Software, Global Economy, Personal Finance, Business, and Lifestyle.",
+      "id": "agency-engineering",
+      "eyebrow": "01 / TECHNOLOGY SOLUTIONS AGENCY",
+      "title": "We build fast web platforms, mobile apps, and intelligent automation.",
+      "subtitle": "Copenhagen is a full-stack development agency & editorial platform delivering custom Web Development, Mobile Apps, Automation, Technical SEO, and Blog Writing.",
       "primaryCta": {
-        "label": "Read the Journal",
-        "href": "/blog"
+        "label": "Start a Project",
+        "href": "/contact"
       },
       "secondaryCta": {
+        "label": "Explore Services",
+        "href": "/services"
+      },
+      "image": "/images/hero-studio.jpg",
+      "imageAlt": "Minimalist Nordic software development studio workspace displaying web architecture",
+      "caption": "Web, Mobile & Automation Engineering"
+    },
+    {
+      "id": "seo-content-growth",
+      "eyebrow": "02 / TECHNICAL SEO & EDITORIAL WRITING",
+      "title": "Search-engineered software paired with authoritative blog publishing.",
+      "subtitle": "From Core Web Vitals optimization and Schema.org JSON-LD to high-intent editorial blogs across Tech, AI, Share Market, and Finance.",
+      "primaryCta": {
+        "label": "SEO & Content Services",
+        "href": "/services/technical-seo-growth"
+      },
+      "secondaryCta": {
+        "label": "Read the Blog",
+        "href": "/blog"
+      },
+      "image": "/images/markets-finance.jpg",
+      "imageAlt": "Scandinavian editorial research desk with charts and clean digital strategy notes",
+      "caption": "100 Technical SEO & High-Intent Blogs"
+    },
+    {
+      "id": "public-works-delivery",
+      "eyebrow": "03 / PUBLIC WORKS & PRODUCTION BUILDS",
+      "title": "Transparent builds, edge databases, and measurable engineering outcomes.",
+      "subtitle": "Inspect our live Payload CMS + Cloudflare D1 case studies, explore transparent project pricing, or book an engineering sprint with our team.",
+      "primaryCta": {
         "label": "Explore Public Works",
         "href": "/work"
       },
-      "image": "/images/hero-studio.jpg",
-      "imageAlt": "Minimalist Nordic editorial studio desk displaying research briefings and web systems",
-      "caption": "6 Independent Editorial Verticals"
-    },
-    {
-      "id": "markets-macro",
-      "eyebrow": "02 / SHARE MARKET & GLOBAL MACRO",
-      "title": "Financial clarity grounded in primary filings, cash flow, and macro cycles.",
-      "subtitle": "No hype or noise—structured earnings breakdowns, central bank explainers, and personal wealth math built for thoughtful readers.",
-      "primaryCta": {
-        "label": "Share Market Desk",
-        "href": "/blog/category/share-market"
-      },
       "secondaryCta": {
-        "label": "Global Economy",
-        "href": "/blog/category/global-news"
-      },
-      "image": "/images/markets-finance.jpg",
-      "imageAlt": "Scandinavian financial research desk with market index charts and leather ledger",
-      "caption": "Markets, Macro & Personal Finance"
-    },
-    {
-      "id": "public-works",
-      "eyebrow": "03 / PUBLIC WORKS & SPONSORSHIPS",
-      "title": "High-speed web platforms, sponsorships, and technical SEO built to compound.",
-      "subtitle": "Explore our public engineering case studies, book a newsletter placement, or partner with our advisory team on Core Web Vitals and Payload CMS.",
-      "primaryCta": {
-        "label": "View Sponsorships",
+        "label": "View Pricing",
         "href": "/pricing"
       },
-      "secondaryCta": {
-        "label": "Partner With Us",
-        "href": "/contact"
-      },
       "image": "/images/service-performance.jpg",
-      "imageAlt": "Nordic architectural workspace showing Core Web Vitals telemetry and search performance",
-      "caption": "95+ Mobile Lighthouse & Organic Growth"
+      "imageAlt": "Ultra-wide engineering monitor showing Core Web Vitals performance telemetry",
+      "caption": "Production Case Studies & Agency Retainers"
     }
   ],
-  "pillarsHeading": "Built on four editorial & technical pillars",
-  "pillarsSubheading": "Combining newsroom rigor with edge-cached engineering so readers get clarity fast and partners earn measurable trust.",
+  "pillarsHeading": "Five core capabilities built for modern digital businesses",
+  "pillarsSubheading": "One cohesive agency handling product engineering, automation, organic search, and editorial publishing so nothing breaks between code and growth.",
   "pillars": [
     {
-      "id": "editorial-depth",
-      "tag": "01 / MULTI-DESK JOURNALISM",
+      "id": "web-mobile-dev",
+      "tag": "01 / WEB & MOBILE DEVELOPMENT",
       "icon": "layers",
-      "title": "Six Specialized Research Verticals",
-      "description": "Focused coverage across Share Market, Technology & AI, Global Economy, Personal Finance, Business, and Lifestyle with clear source standards."
+      "title": "Full-Stack Web & Cross-Platform Mobile Apps",
+      "description": "Custom Next.js web platforms, SaaS dashboards, and iOS/Android mobile applications built with strict TypeScript and clean UI systems."
     },
     {
-      "id": "search-discover",
-      "tag": "02 / SEARCH & DISCOVER",
-      "icon": "search",
-      "title": "Semantic SEO & Structured Data",
-      "description": "Native metadata, canonicals, RSS feeds, Google Discover image previews, and page-specific JSON-LD schemas drive sustainable organic reach."
-    },
-    {
-      "id": "instant-delivery",
-      "tag": "03 / EDGE PERFORMANCE",
+      "id": "workflow-automation",
+      "tag": "02 / BUSINESS AUTOMATION",
       "icon": "zap",
-      "title": "Sub-Second Speed & Zero CLS",
-      "description": "ISR-cached pages, zero-shift ad containers, and GPU-composited motion keep reading effortless on mobile networks."
+      "title": "API Integrations & AI Workflows",
+      "description": "Automated webhook pipelines, CRM lead capture, database sync, and human-reviewed AI workflows that eliminate repetitive manual work."
     },
     {
-      "id": "cms-automation",
-      "tag": "04 / PAYLOAD & D1 WORKFLOWS",
+      "id": "technical-seo",
+      "tag": "03 / TECHNICAL SEO",
+      "icon": "search",
+      "title": "Core Web Vitals & Search Architecture",
+      "description": "Code-level SEO featuring Metadata API, canonical rules, Schema.org JSON-LD, programmatic sitemaps, and 95–100 Lighthouse performance."
+    },
+    {
+      "id": "blog-publishing",
+      "tag": "04 / BLOG WRITING & CMS",
       "icon": "database",
-      "title": "Scalable Publishing & Automation",
-      "description": "Structured Payload CMS + Cloudflare D1 storage paired with human-reviewed AI drafting APIs for consistent, high-accuracy publishing."
+      "title": "Editorial Blog Writing & Cloudflare D1 CMS",
+      "description": "Research-backed blog articles powered by Payload CMS and Cloudflare D1, combining human editorial standards with fast global delivery."
     }
   ],
-  "servicesCarouselHeading": "Advisory & Monetization Capabilities",
-  "servicesCarouselSubheading": "From technical SEO and Core Web Vitals sprints to sponsored editorial placements and Payload + Cloudflare D1 architecture.",
+  "servicesCarouselHeading": "Core Technology & Growth Services",
+  "servicesCarouselSubheading": "Web Development, Mobile Development, Workflow Automation, Technical SEO, and Editorial Blog Writing tailored to your roadmap.",
   "ctaBanner": {
-    "title": "Sponsor a briefing or launch your flagship platform",
-    "description": "Reach engaged investors, engineers, and operators—or work with Copenhagen to build a 100-SEO digital publication.",
+    "title": "Ready to launch your web app, mobile product, or growth engine?",
+    "description": "Tell us about your project scope—whether custom software development, workflow automation, SEO remediation, or ongoing blog publishing.",
     "action": {
       "label": "Start a Conversation",
       "href": "/contact"
