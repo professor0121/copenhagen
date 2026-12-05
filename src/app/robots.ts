@@ -9,10 +9,10 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: ["/admin", "/write", "/api/"],
       },
     ],
     sitemap: `${url}/sitemap.xml`,
     host: url,
   };
 }
-

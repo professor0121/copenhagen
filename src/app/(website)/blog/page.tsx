@@ -20,15 +20,17 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
-  getBlogContent,
+  fetchBlogContent,
   getServicesCatalogContent,
   getSharedSectionsContent,
 } from "@/lib/content";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { buildWebPageSchema } from "@/lib/seo/structured-data";
 
-export function generateMetadata(): Metadata {
-  const blog = getBlogContent();
+export const revalidate = 60;
+
+export async function generateMetadata(): Promise<Metadata> {
+  const blog = await fetchBlogContent();
   return buildPageMetadata({
     title: "Editorial Journal — Markets, Tech, Global News & Finance",
     description: blog.subheading,
@@ -36,11 +38,11 @@ export function generateMetadata(): Metadata {
   });
 }
 
-export default function BlogPage() {
-  const blog = getBlogContent();
+export default async function BlogPage() {
+  const blog = await fetchBlogContent();
   const shared = getSharedSectionsContent();
   const { services } = getServicesCatalogContent();
-  const featuredPosts = blog.posts.filter((_, idx) => idx % 2 === 0);
+  const featuredPosts = blog.posts.slice(0, 6);
 
   return (
     <>

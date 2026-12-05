@@ -1,96 +1,96 @@
 {
   "heroSlides": [
     {
-      "id": "architecture",
-      "eyebrow": "01 / COPENHAGEN DIGITAL FOUNDATION",
-      "title": "Resilient web architecture engineered for clarity, speed, and scale.",
-      "subtitle": "Built on Next.js App Router, strict TypeScript, centralized design tokens, structured SEO, and accessible interactive primitives.",
+      "id": "editorial-briefings",
+      "eyebrow": "01 / COPENHAGEN EDITORIAL PUBLICATION",
+      "title": "Calm, research-backed briefings on markets, technology, and global change.",
+      "subtitle": "Independent reporting and evergreen guides across Share Market, AI & Software, Global Economy, Personal Finance, Business, and Lifestyle.",
       "primaryCta": {
-        "label": "Explore Services",
-        "href": "/services"
+        "label": "Read the Journal",
+        "href": "/blog"
       },
       "secondaryCta": {
-        "label": "About Copenhagen",
-        "href": "/about"
+        "label": "Explore Public Works",
+        "href": "/work"
       },
       "image": "/images/hero-studio.jpg",
-      "imageAlt": "Nordic engineering workspace displaying clean dark-green and warm-sand web architecture wireframes",
-      "caption": "Modular App Router Architecture"
+      "imageAlt": "Minimalist Nordic editorial studio desk displaying research briefings and web systems",
+      "caption": "6 Independent Editorial Verticals"
     },
     {
-      "id": "design-systems",
-      "eyebrow": "02 / TOKENIZED DESIGN SYSTEM",
-      "title": "Unified design tokens built for zero-flash Light and Dark themes.",
-      "subtitle": "Every brand color, spacing scale, and UI primitive inherits from CSS custom properties—making future visual updates effortless.",
+      "id": "markets-macro",
+      "eyebrow": "02 / SHARE MARKET & GLOBAL MACRO",
+      "title": "Financial clarity grounded in primary filings, cash flow, and macro cycles.",
+      "subtitle": "No hype or noise—structured earnings breakdowns, central bank explainers, and personal wealth math built for thoughtful readers.",
       "primaryCta": {
-        "label": "See Pricing Tiers",
+        "label": "Share Market Desk",
+        "href": "/blog/category/share-market"
+      },
+      "secondaryCta": {
+        "label": "Global Economy",
+        "href": "/blog/category/global-news"
+      },
+      "image": "/images/markets-finance.jpg",
+      "imageAlt": "Scandinavian financial research desk with market index charts and leather ledger",
+      "caption": "Markets, Macro & Personal Finance"
+    },
+    {
+      "id": "public-works",
+      "eyebrow": "03 / PUBLIC WORKS & SPONSORSHIPS",
+      "title": "High-speed web platforms, sponsorships, and technical SEO built to compound.",
+      "subtitle": "Explore our public engineering case studies, book a newsletter placement, or partner with our advisory team on Core Web Vitals and Payload CMS.",
+      "primaryCta": {
+        "label": "View Sponsorships",
         "href": "/pricing"
       },
       "secondaryCta": {
-        "label": "Read Journal",
-        "href": "/blog"
-      },
-      "image": "/images/service-design.jpg",
-      "imageAlt": "Minimalist Scandinavian color swatch book featuring forest green, sage, warm sand, and cream tokens",
-      "caption": "CSS Variable Single Source of Truth"
-    },
-    {
-      "id": "technical-seo",
-      "eyebrow": "03 / SEARCH & PERFORMANCE",
-      "title": "Technical SEO and Core Web Vitals engineered directly into code.",
-      "subtitle": "Native metadata, canonicals, programmatic sitemaps, Schema.org JSON-LD, and GSAP + Lenis motion that respects reduced-motion preferences.",
-      "primaryCta": {
-        "label": "Start a Project",
+        "label": "Partner With Us",
         "href": "/contact"
       },
-      "secondaryCta": {
-        "label": "SEO Architecture",
-        "href": "/services/technical-seo-architecture"
-      },
       "image": "/images/service-performance.jpg",
-      "imageAlt": "Minimalist Nordic desk with ultra-wide display showing calm web performance telemetry",
-      "caption": "Core Web Vitals & Schema.org Ready"
+      "imageAlt": "Nordic architectural workspace showing Core Web Vitals telemetry and search performance",
+      "caption": "95+ Mobile Lighthouse & Organic Growth"
     }
   ],
-  "pillarsHeading": "Built on four structural disciplines",
-  "pillarsSubheading": "Every engagement is anchored by measurable performance budgets, strict type safety, and maintainable design tokens.",
+  "pillarsHeading": "Built on four editorial & technical pillars",
+  "pillarsSubheading": "Combining newsroom rigor with edge-cached engineering so readers get clarity fast and partners earn measurable trust.",
   "pillars": [
     {
-      "id": "design-system",
-      "tag": "01 / DESIGN SYSTEM",
+      "id": "editorial-depth",
+      "tag": "01 / MULTI-DESK JOURNALISM",
       "icon": "layers",
-      "title": "Tokenized Component Architecture",
-      "description": "Centralized CSS custom properties power light, dark, and system themes with zero-flash initial rendering and instant palette updates."
+      "title": "Six Specialized Research Verticals",
+      "description": "Focused coverage across Share Market, Technology & AI, Global Economy, Personal Finance, Business, and Lifestyle with clear source standards."
     },
     {
-      "id": "technical-seo",
-      "tag": "02 / TECHNICAL SEO",
+      "id": "search-discover",
+      "tag": "02 / SEARCH & DISCOVER",
       "icon": "search",
-      "title": "Semantic Structure & Crawlability",
-      "description": "Native App Router metadata, canonical URLs, dynamic sitemap and robots routes, and Schema.org JSON-LD structured data."
+      "title": "Semantic SEO & Structured Data",
+      "description": "Native metadata, canonicals, RSS feeds, Google Discover image previews, and page-specific JSON-LD schemas drive sustainable organic reach."
     },
     {
-      "id": "motion-performance",
-      "tag": "03 / MOTION & SPEED",
+      "id": "instant-delivery",
+      "tag": "03 / EDGE PERFORMANCE",
       "icon": "zap",
-      "title": "GSAP + Lenis Precision",
-      "description": "Smooth scrolling and scroll-triggered reveals wrapped in clean GSAP contexts that respect prefers-reduced-motion."
+      "title": "Sub-Second Speed & Zero CLS",
+      "description": "ISR-cached pages, zero-shift ad containers, and GPU-composited motion keep reading effortless on mobile networks."
     },
     {
-      "id": "type-safe-content",
-      "tag": "04 / CONTENT & STATE",
+      "id": "cms-automation",
+      "tag": "04 / PAYLOAD & D1 WORKFLOWS",
       "icon": "database",
-      "title": "Schema-Validated JSON Data",
-      "description": "Centralized JSON content validated with Zod, paired with Zustand UI state and centralized Axios + TanStack Query infrastructure."
+      "title": "Scalable Publishing & Automation",
+      "description": "Structured Payload CMS + Cloudflare D1 storage paired with human-reviewed AI drafting APIs for consistent, high-accuracy publishing."
     }
   ],
-  "servicesCarouselHeading": "Enterprise Services",
-  "servicesCarouselSubheading": "Explore our core capabilities in interactive detail—each backed by clear deliverables and typed architecture.",
+  "servicesCarouselHeading": "Advisory & Monetization Capabilities",
+  "servicesCarouselSubheading": "From technical SEO and Core Web Vitals sprints to sponsored editorial placements and Payload + Cloudflare D1 architecture.",
   "ctaBanner": {
-    "title": "Ready to customize for your brand",
-    "description": "Review our modular service capabilities or start a project conversation with our architecture team.",
+    "title": "Sponsor a briefing or launch your flagship platform",
+    "description": "Reach engaged investors, engineers, and operators—or work with Copenhagen to build a 100-SEO digital publication.",
     "action": {
-      "label": "Get in Touch",
+      "label": "Start a Conversation",
       "href": "/contact"
     }
   }

@@ -1,5 +1,5 @@
 import { getSiteConfig } from "@/config/site";
-import { getBlogContent } from "@/lib/content";
+import { fetchBlogContent } from "@/lib/content";
 import { buildCanonicalUrl } from "@/lib/seo/canonical";
 
 function escapeXml(value: string): string {
@@ -11,9 +11,9 @@ function escapeXml(value: string): string {
     .replace(/'/g, "&apos;");
 }
 
-export function GET() {
+export async function GET() {
   const site = getSiteConfig();
-  const blog = getBlogContent();
+  const blog = await fetchBlogContent();
 
   const itemsXml = blog.posts
     .map((post) => {

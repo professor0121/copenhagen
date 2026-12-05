@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { getPayloadClient } from "@/lib/payload/client";
 import { contactFormSchema } from "@/lib/validation/contact";
 
 export async function POST(request: Request) {
@@ -17,23 +18,42 @@ export async function POST(request: Request) {
       );
     }
 
-    // Starter implementation validates and acknowledges the inquiry.
-    // Integrate your transactional email provider or webhook here before production launch.
+    const payload = await getPayloadClient();
+    if (payload) {
+      await payload.create({
+        collection: "contact-inquiries",
+        overrideAccess: true,
+        data: {
+          name: parsed.data.name,
+          email: parsed.data.email,
+          company: parsed.data.company ?? "",
+          inquiryType: parsed.data.inquiryType,
+          message: parsed.data.message,
+          status: "new",
+        },
+      });
+    }
+
     return NextResponse.json(
       {
         ok: true,
-        message: `Thank you, ${parsed.data.name}. Your inquiry has been validated and received.`,
+        message: `Thank you, ${parsed.data.name}. Your inquiry has been saved and received.`,
       },
       { status: 200 }
     );
-  } catch {
+  } catch (err) {
+    const isJsonSyntaxError = err instanceof SyntaxError;
+    const message = isJsonSyntaxError
+      ? "Unable to process request payload."
+      : err instanceof Error
+        ? err.message
+        : "Unable to save contact inquiry.";
     return NextResponse.json(
       {
         ok: false,
-        message: "Unable to process request payload.",
+        message,
       },
-      { status: 400 }
+      { status: isJsonSyntaxError ? 400 : 500 }
     );
   }
 }
-

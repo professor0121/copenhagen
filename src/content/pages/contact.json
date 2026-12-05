@@ -1,38 +1,38 @@
 {
   "seo": {
-    "title": "Contact",
-    "description": "Start a conversation with Copenhagen about Next.js web engineering, design systems, or technical SEO.",
-    "keywords": ["contact Copenhagen", "Next.js consultation", "technical SEO inquiry"]
+    "title": "Contact & Partnerships",
+    "description": "Contact Copenhagen Media & Advisory for newsletter sponsorships, technical SEO sprints, Payload CMS & D1 integrations, or editorial inquiries.",
+    "keywords": ["contact Copenhagen", "newsletter sponsorship inquiry", "Next.js SEO consultation"]
   },
-  "eyebrow": "Contact",
-  "title": "Let's plan your next web architecture milestone.",
-  "subtitle": "Share your goals, timeline, and technical requirements. All form submissions are validated with Zod and wired through the centralized Axios + TanStack Query client.",
-  "formHeading": "Project Inquiry",
-  "formSubheading": "Fill in the details below and we will respond within one business day.",
+  "eyebrow": "Contact & Partnerships",
+  "title": "Discuss a sponsorship, audit sprint, or editorial collaboration.",
+  "subtitle": "Share your goals and timeline below. Whether you want to sponsor our readers or build a 100-SEO platform, we respond within one business day.",
+  "formHeading": "Start an Inquiry",
+  "formSubheading": "All submissions are schema-validated and routed directly to our partnerships and engineering desk.",
   "inquiryTypes": [
-    "Enterprise Web Engineering",
-    "Technical SEO Architecture",
-    "Design System & Motion",
-    "Core Web Vitals Optimization",
-    "General Consultation"
+    "Newsletter & Editorial Sponsorship",
+    "SEO & Performance Sprint ($2,400)",
+    "Flagship Media Partner Retainer",
+    "Payload CMS + Cloudflare D1 Setup",
+    "Editorial Pitch / Press"
   ],
   "detailsHeading": "Direct Channels",
   "details": [
     {
-      "label": "Email",
-      "value": "hello@example.com",
-      "href": "mailto:hello@example.com"
+      "label": "Editorial & Partnerships",
+      "value": "editorial@copenhagen.media",
+      "href": "mailto:editorial@copenhagen.media"
     },
     {
-      "label": "Location",
-      "value": "Copenhagen"
+      "label": "Newsroom & Studio",
+      "value": "Copenhagen, Denmark"
     },
     {
-      "label": "Availability",
+      "label": "Response Window",
       "value": "Monday – Friday, 09:00 – 17:30 CET"
     }
   ],
   "studioImage": "/images/service-architecture.jpg",
-  "studioImageAlt": "Copenhagen architectural engineering blueprints and workspace",
-  "responseNote": "Note: This starter endpoint validates and logs submissions safely on the server. Connect your preferred email provider or webhook inside src/app/api/contact/route.ts when deploying."
+  "studioImageAlt": "Copenhagen editorial studio desk with architecture plans and laptop",
+  "responseNote": "Editorial independence guarantee: Sponsored placements are always clearly labeled and never influence our independent market or product reviews."
 }

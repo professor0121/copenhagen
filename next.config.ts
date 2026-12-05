@@ -1,14 +1,8 @@
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+import { withPayload } from "@payloadcms/next/withPayload";
 import type { NextConfig } from "next";
 
-const securityHeaders = [
-  { key: "X-Content-Type-Options", value: "nosniff" },
-  { key: "X-Frame-Options", value: "SAMEORIGIN" },
-  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-  {
-    key: "Permissions-Policy",
-    value: "camera=(), microphone=(), geolocation=()",
-  },
-];
+initOpenNextCloudflareForDev();
 
 const nextConfig: NextConfig = {
   turbopack: {
@@ -20,16 +14,23 @@ const nextConfig: NextConfig = {
   },
   images: {
     formats: ["image/avif", "image/webp"],
+    localPatterns: [
+      { pathname: "/images/**" },
+      { pathname: "/api/media/**" },
+    ],
   },
   async headers() {
     return [
       {
         source: "/(.*)",
-        headers: securityHeaders,
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+        ],
       },
     ];
   },
 };
 
-export default nextConfig;
-
+export default withPayload(nextConfig);

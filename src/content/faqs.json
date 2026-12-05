@@ -1,23 +1,22 @@
 [
   {
-    "id": "no-database",
-    "question": "Does this architecture require an external database?",
-    "answer": "No. Static pages, services, pricing tiers, and editorial posts are managed through Zod-validated JSON files in src/content/. A database is only introduced if future transactional or user-generated requirements demand one."
+    "id": "cms-storage",
+    "question": "How are articles stored and cached for instant loading?",
+    "answer": "Articles are served through Next.js App Router static generation and tag-based ISR caching backed by Payload CMS 3 and Cloudflare D1 (with automatic local JSON fallback), keeping page loads fast while allowing instant updates via publish webhooks."
   },
   {
-    "id": "theme-customization",
-    "question": "How easy is it to change the brand color palette later?",
-    "answer": "All brand colors are centralized as CSS custom properties in src/app/globals.css (--brand-forest, --brand-sage, --brand-sand, --brand-cream) and mirrored in src/config/theme.ts for server-generated icons and Open Graph images."
+    "id": "sponsorship-standards",
+    "question": "How do sponsorships and affiliate reviews stay trustworthy?",
+    "answer": "Every sponsored newsletter slot or partner link is explicitly labeled with rel=\"sponsored\" attributes, and financial or market articles always include educational disclosures and primary-source context."
   },
   {
-    "id": "seo-readiness",
-    "question": "Is Google Search Console and GA4 tracking included?",
-    "answer": "Yes. You only need to populate NEXT_PUBLIC_GSC_VERIFICATION, NEXT_PUBLIC_GA4_ID, NEXT_PUBLIC_GTM_ID, or NEXT_PUBLIC_META_PIXEL_ID inside .env.local."
+    "id": "ai-automation",
+    "question": "Can our editorial team automate article drafts with AI?",
+    "answer": "Yes. Copenhagen includes a secret-protected automation API (/api/automation/posts) and writer studio (/write) that generates structured, SEO-checked Payload drafts stored in Cloudflare D1 so human editors can verify facts before publishing."
   },
   {
-    "id": "accessibility-motion",
-    "question": "How are animations handled for users who prefer reduced motion?",
-    "answer": "Both SmoothScrollProvider (Lenis) and GSAP scroll reveals check prefers-reduced-motion via useReducedMotion() and disable smooth-scroll inertia and entrance animations automatically."
+    "id": "lighthouse-ads",
+    "question": "Do display ads hurt Core Web Vitals or mobile speed?",
+    "answer": "No—our AdSlot containers reserve fixed vertical height to preserve 0 Cumulative Layout Shift (CLS), and ad scripts load lazily after main page interaction."
   }
 ]
-

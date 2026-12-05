@@ -19,6 +19,7 @@ import {
 import type { BlogCategory, BlogPost } from "@/types/blog";
 import type {
   HomePageContent,
+  PublicWorkItem,
   ServiceItem,
   SharedSectionsContent,
 } from "@/types/site";
@@ -28,6 +29,7 @@ interface HomeSectionsProps {
   services: ServiceItem[];
   posts: BlogPost[];
   categories: BlogCategory[];
+  works: PublicWorkItem[];
   shared: SharedSectionsContent;
 }
 
@@ -54,9 +56,11 @@ export function HomeSections({
   services,
   posts,
   categories,
+  works,
   shared,
 }: HomeSectionsProps) {
-  const featuredPosts = posts.filter((_, idx) => idx % 2 === 0);
+  const featuredPosts = posts.slice(0, 6);
+  const featuredWork = works[0];
   return (
     <div>
       {/* 1. Home Hero Slider */}
@@ -146,39 +150,59 @@ export function HomeSections({
           <Card data-reveal className="flex flex-col justify-between">
             <CardHeader>
               <p className="font-mono text-xs text-muted-foreground">
-                Home / Architecture / Common Hero
+                Public Works / {featuredWork?.year ?? "2026"}
               </p>
               <span className="mt-3 inline-flex w-fit rounded-full border border-border bg-background px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-secondary">
-                Common Hero Pattern
+                {featuredWork?.category ?? "Public Works Spotlight"}
               </span>
               <CardTitle className="mt-4 text-2xl sm:text-3xl">
-                Consistent inner-page framing across every route.
+                {featuredWork?.title ?? "Explore Copenhagen Public Works"}
               </CardTitle>
               <CardDescription className="mt-3 text-base">
-                About, Services, Pricing, Blog, and Contact inherit a unified
-                breadcrumb trail, monospace eyebrow badge, display H1, and
-                Shared CTA band.
+                {featuredWork?.summary ??
+                  "Real-world engineering builds, benchmarks, and CMS workflows stored in Payload CMS + Cloudflare D1."}
               </CardDescription>
             </CardHeader>
-            <CardContent className="flex flex-wrap gap-3 pt-2">
-              <Link
-                href="/about"
-                className="rounded-lg border border-border bg-background px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-secondary"
-              >
-                About &rarr;
-              </Link>
-              <Link
-                href="/pricing"
-                className="rounded-lg border border-border bg-background px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-secondary"
-              >
-                Pricing &rarr;
-              </Link>
-              <Link
-                href="/blog"
-                className="rounded-lg border border-border bg-background px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-secondary"
-              >
-                Blog &rarr;
-              </Link>
+            <CardContent className="space-y-4 pt-2">
+              {works.length > 1 ? (
+                <ul className="space-y-1.5 border-t border-border pt-4 text-sm text-foreground">
+                  {works.slice(0, 3).map((item) => (
+                    <li key={item.slug} className="flex items-center justify-between gap-2">
+                      <Link
+                        href={item.href}
+                        className="truncate transition-colors hover:text-secondary"
+                      >
+                        {item.title}
+                      </Link>
+                      <span className="shrink-0 font-mono text-xs text-muted-foreground">
+                        {item.year}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              <div className="flex flex-wrap gap-3">
+                <Link
+                  href="/work"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-secondary"
+                >
+                  All Public Works &rarr;
+                </Link>
+                {featuredWork ? (
+                  <Link
+                    href={featuredWork.href}
+                    className="rounded-lg border border-border bg-background px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-secondary"
+                  >
+                    Inspect Latest &rarr;
+                  </Link>
+                ) : null}
+                <Link
+                  href="/blog"
+                  className="rounded-lg border border-border bg-background px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-secondary"
+                >
+                  Blog &rarr;
+                </Link>
+              </div>
             </CardContent>
           </Card>
 

@@ -16,8 +16,8 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
+  fetchBlogContent,
   getAboutPageContent,
-  getBlogContent,
   getSharedSectionsContent,
 } from "@/lib/content";
 import { buildPageMetadata } from "@/lib/seo/metadata";
@@ -33,10 +33,11 @@ export function generateMetadata(): Metadata {
   });
 }
 
-export default function AboutPage() {
+export default async function AboutPage() {
   const about = getAboutPageContent();
-  const blog = getBlogContent();
+  const blog = await fetchBlogContent();
   const shared = getSharedSectionsContent();
+  const featuredPosts = blog.posts.filter((_, idx) => idx % 2 === 0);
 
   return (
     <>
@@ -172,9 +173,9 @@ export default function AboutPage() {
 
       {/* 7. Journal Carousel */}
       <BlogCarouselSection
-        heading="Engineering Notes"
-        subheading="Recent technical articles covering our design system, SEO, and App Router standards."
-        posts={blog.posts}
+        heading="Editorial Notes & Briefings"
+        subheading="Recent publications across markets, technology & AI, global economy, and personal finance."
+        posts={featuredPosts}
         categories={blog.categories}
         className="bg-surface/50"
       />

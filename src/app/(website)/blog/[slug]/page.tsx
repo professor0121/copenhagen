@@ -21,9 +21,9 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
-  getBlogCategoryBySlug,
-  getBlogContent,
-  getBlogPostBySlug,
+  fetchBlogCategoryBySlug,
+  fetchBlogContent,
+  fetchBlogPostBySlug,
   getServicesCatalogContent,
 } from "@/lib/content";
 import { buildPageMetadata } from "@/lib/seo/metadata";
@@ -39,8 +39,9 @@ function toAnchorId(text: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-export function generateStaticParams(): Array<{ slug: string }> {
-  return getBlogContent().posts.map((post) => ({
+export async function generateStaticParams(): Promise<Array<{ slug: string }>> {
+  const blog = await fetchBlogContent();
+  return blog.posts.map((post) => ({
     slug: post.slug,
   }));
 }
@@ -49,7 +50,7 @@ export async function generateMetadata({
   params,
 }: BlogDetailPageProps): Promise<Metadata> {
   const { slug } = await params;
-  const post = getBlogPostBySlug(slug);
+  const post = await fetchBlogPostBySlug(slug);
 
   if (!post) {
     return buildPageMetadata({
@@ -70,14 +71,14 @@ export async function generateMetadata({
 
 export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
   const { slug } = await params;
-  const post = getBlogPostBySlug(slug);
+  const post = await fetchBlogPostBySlug(slug);
 
   if (!post) {
     notFound();
   }
 
-  const blog = getBlogContent();
-  const category = getBlogCategoryBySlug(post.categorySlug);
+  const blog = await fetchBlogContent();
+  const category = await fetchBlogCategoryBySlug(post.categorySlug);
   const relatedPosts = blog.posts
     .filter((item) => item.slug !== post.slug)
     .sort((a, b) =>

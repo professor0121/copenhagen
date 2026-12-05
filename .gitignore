@@ -11,24 +11,32 @@
 # Testing
 /coverage
 
-# Next.js
+# Next.js & OpenNext Cloudflare
 /.next/
+/.open-next/
 /out/
-
-# Production
 /build
 
-# Debug
+# Cloudflare & Wrangler local state / secrets
+/.wrangler/
+/.dev.vars
+/.dev.vars.*
+wrangler.jsonc
+
+# Payload local uploaded media
+/public/media/
+
+# Debug & OS
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+.DS_Store
 
 # Env files
-.env*.local
 .env
+.env*.local
 
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
-

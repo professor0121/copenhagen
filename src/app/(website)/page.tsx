@@ -3,7 +3,8 @@ import { HomeSections } from "@/components/home/HomeSections";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getSeoConfig } from "@/config/seo";
 import {
-  getBlogContent,
+  fetchBlogContent,
+  fetchWorksCatalogContent,
   getHomePageContent,
   getServicesCatalogContent,
   getSharedSectionsContent,
@@ -11,16 +12,21 @@ import {
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { buildWebPageSchema } from "@/lib/seo/structured-data";
 
+export const revalidate = 60;
+
 export function generateMetadata(): Metadata {
   return buildPageMetadata({
     path: "/",
   });
 }
 
-export default function HomePage() {
+export default async function HomePage() {
   const content = getHomePageContent();
   const { services } = getServicesCatalogContent();
-  const blog = getBlogContent();
+  const [blog, worksCatalog] = await Promise.all([
+    fetchBlogContent(),
+    fetchWorksCatalogContent(),
+  ]);
   const shared = getSharedSectionsContent();
   const seo = getSeoConfig();
 
@@ -38,6 +44,7 @@ export default function HomePage() {
         services={services}
         posts={blog.posts}
         categories={blog.categories}
+        works={worksCatalog.works}
         shared={shared}
       />
     </>

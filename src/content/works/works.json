@@ -1,0 +1,92 @@
+{
+  "seo": {
+    "title": "Public Works & Case Studies",
+    "description": "Explore Copenhagen's public engineering works, editorial benchmarks, and verified Core Web Vitals case studies.",
+    "keywords": ["public works", "Next.js case studies", "Lighthouse 100 architecture", "editorial platform portfolio"]
+  },
+  "eyebrow": "Public Works",
+  "title": "Open benchmarks, editorial systems, and verified production builds.",
+  "subtitle": "Tangible proof of how Copenhagen combines calm Nordic design, Payload CMS + Cloudflare D1 publishing, and 95–100 Lighthouse performance.",
+  "works": [
+    {
+      "slug": "copenhagen-multi-vertical-media-engine",
+      "category": "Editorial Publishing",
+      "year": "2026",
+      "title": "Six-Vertical Digital Magazine & Monetization Engine",
+      "summary": "Unified publishing platform covering Share Market, Technology & AI, Global News, Personal Finance, Business, and Lifestyle with 100 SEO & Accessibility.",
+      "image": "/images/markets-finance.jpg",
+      "imageAlt": "Nordic financial desk displaying market briefings and multi-vertical magazine layout",
+      "metrics": [
+        "97 Mobile Lighthouse Performance on Home",
+        "100 Accessibility, Best Practices & SEO",
+        "0.00 Cumulative Layout Shift (CLS)"
+      ],
+      "deliverables": [
+        "Tag-cached Payload CMS + Cloudflare D1 + JSON fallback loader",
+        "RSS 2.0 (/feed.xml), dynamic sitemap & Discover metadata",
+        "Newsletter capture, YMYL disclosures & CLS-safe AdSlot"
+      ],
+      "href": "/blog"
+    },
+    {
+      "slug": "zero-cls-cwv-architecture",
+      "category": "Performance Engineering",
+      "year": "2026",
+      "title": "Zero-Bloat Next.js App Router Core Web Vitals Blueprint",
+      "summary": "Eliminated render-blocking CSS and main-thread hydration bottlenecks via Server Component refactoring, inlineCss, and scroll-driven CSS reveals.",
+      "image": "/images/service-performance.jpg",
+      "imageAlt": "Wide workspace monitor showing fast Core Web Vitals and low Total Blocking Time",
+      "metrics": [
+        "TBT reduced from 1,190 ms to 70–180 ms",
+        "FCP under 1.0 s on throttled mobile",
+        "Static prerendering across 40+ routes"
+      ],
+      "deliverables": [
+        "Automated multi-route Lighthouse CLI audit runner",
+        "Deferred desktop-only Lenis + GSAP initialization",
+        "Contrast-verified Light & Dark CSS custom property tokens"
+      ],
+      "href": "/services/performance-optimization"
+    },
+    {
+      "slug": "ai-assisted-editorial-pipeline",
+      "category": "AI & CMS Automation",
+      "year": "2026",
+      "title": "Human-in-the-Loop AI Blog Authoring & Payload Pipeline",
+      "summary": "Token-authenticated automation API and Zustand/TanStack Query writer studio enabling fast structured article drafting directly into Payload + Cloudflare D1.",
+      "image": "/images/service-architecture.jpg",
+      "imageAlt": "Architectural plans and laptop running structured content automation pipeline",
+      "metrics": [
+        "Zod-enforced SEO metadata on every draft",
+        "Instant ISR cache invalidation on publish",
+        "Zero client-side exposure of API secrets"
+      ],
+      "deliverables": [
+        "POST /api/automation/posts webhook + AI generator",
+        "Interactive /write studio with live SEO scorecard",
+        "Automatic draft-first safety before live publishing"
+      ],
+      "href": "/write"
+    },
+    {
+      "slug": "nordic-design-token-system",
+      "category": "Design Systems",
+      "year": "2026",
+      "title": "Accessible shadcn/ui & CSS Variable Design System",
+      "summary": "Composable UI component library anchored in #1E3B2F, #7F8C6A, #C8B48A, and #F5F0E6 with effortless global theming.",
+      "image": "/images/service-design.jpg",
+      "imageAlt": "Scandinavian swatch book showing forest green, sage, sand, and cream palette",
+      "metrics": [
+        "100 / 100 WCAG AA/AAA contrast compliance",
+        "Zero-flash SSR theme initialization",
+        "Consistent 8-section editorial page cadence"
+      ],
+      "deliverables": [
+        "shadcn/ui primitives (Button, Card, Badge, Input, Textarea)",
+        "Accessible HorizontalCarousel & 3-slide HeroSlider",
+        "Reduced-motion compliance across all transitions"
+      ],
+      "href": "/services/design-systems"
+    }
+  ]
+}

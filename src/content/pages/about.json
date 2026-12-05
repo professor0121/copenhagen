@@ -1,66 +1,66 @@
 {
   "seo": {
-    "title": "About",
-    "description": "Learn about Copenhagen's engineering standards, modular Next.js architecture philosophy, and senior delivery approach.",
-    "keywords": ["about Copenhagen", "web engineering studio", "Next.js architecture"]
+    "title": "About Copenhagen",
+    "description": "About Copenhagen Media & Advisory: our editorial standards across markets, technology, and global affairs, plus our engineering principles.",
+    "keywords": ["about Copenhagen", "independent editorial media", "technical SEO advisory"]
   },
   "eyebrow": "About Copenhagen",
-  "title": "Built on engineering discipline, clarity, and measurable quality.",
-  "subtitle": "We partner with technology-focused organizations to architect websites that stay fast, search-ready, and maintainable long after launch.",
-  "storyHeading": "Our Engineering Philosophy",
+  "title": "Independent journalism and disciplined software engineering under one roof.",
+  "subtitle": "Copenhagen publishes practical analysis across markets, technology, and global affairs while building ultra-fast digital publishing systems.",
+  "storyHeading": "Why We Built Copenhagen",
   "storyParagraphs": [
-    "Most company websites become brittle within months because styling, content, SEO metadata, and business logic are tangled together inside individual pages.",
-    "Copenhagen approaches web development like a core software product: strict TypeScript boundaries, tokenized CSS custom properties, schema-validated configuration, and technical SEO baked directly into the App Router."
+    "Most digital publications bury readers under intrusive popups, slow ad scripts, and recycled clickbait. Meanwhile, many corporate tech sites ship fragile codebases that cannot scale editorial output.",
+    "Copenhagen bridges both worlds: calm, distraction-free Nordic typography for readers paired with edge-cached Next.js architecture, Payload CMS + Cloudflare D1 workflows, and strict technical SEO."
   ],
   "storyImage": "/images/hero-studio.jpg",
-  "storyImageAlt": "Copenhagen Nordic engineering studio workspace in warm oak and forest green",
-  "valuesHeading": "Operating Principles",
+  "storyImageAlt": "Copenhagen editorial and engineering studio workspace in warm oak and deep forest green",
+  "valuesHeading": "Editorial & Engineering Principles",
   "values": [
     {
-      "id": "consistency",
+      "id": "primary-sources",
       "icon": "shield",
-      "title": "Consistency Over Shortcuts",
-      "description": "Shared design tokens, typed content loaders, and reusable UI primitives eliminate duplicated logic and visual drift."
+      "title": "Primary Sources & Disclosures",
+      "description": "Every market, finance, and policy piece cites verifiable data, marks publish/update dates, and displays transparent disclosures."
     },
     {
-      "id": "performance",
+      "id": "speed-first",
       "icon": "cpu",
-      "title": "Server-First Performance",
-      "description": "We default to React Server Components, optimize media and fonts natively, and keep client-side JavaScript lean."
+      "title": "Zero-Bloat Performance",
+      "description": "Server-first rendering, inline critical CSS, and reserved ad slots protect reading comfort and Core Web Vitals."
     },
     {
       "id": "accessibility",
       "icon": "accessibility",
-      "title": "Accessible by Default",
-      "description": "Semantic HTML, keyboard navigation, WCAG-conscious contrast, and reduced-motion safeguards are mandatory."
+      "title": "100% Accessible Reading",
+      "description": "WCAG AA contrast across light and dark themes, keyboard navigation, and reduced-motion safeguards on every page."
     },
     {
-      "id": "transparency",
+      "id": "ethical-seo",
       "icon": "compass",
-      "title": "Evidence-Based SEO",
-      "description": "We follow official search engine documentation, build clean crawlable structures, and avoid ranking gimmicks."
+      "title": "People-First Search Strategy",
+      "description": "We write to answer real reader decisions—never thin scaled content or misleading clickbait."
     }
   ],
-  "teamHeading": "Core Practice Leads",
-  "teamSubheading": "Placeholder leadership profiles stored in src/content/pages/about.json—ready to update with your team details.",
+  "teamHeading": "Editorial & Practice Desks",
+  "teamSubheading": "Dedicated research and engineering teams overseeing content accuracy, platform speed, and partner programs.",
   "team": [
     {
-      "id": "lead-architect",
-      "name": "Principal Web Architect",
-      "role": "System Architecture & Next.js",
-      "bio": "Oversees modular App Router design, strict TypeScript contracts, and long-term platform maintainability."
+      "id": "markets-desk",
+      "name": "Markets & Finance Desk",
+      "role": "Equities, Macro & Personal Wealth",
+      "bio": "Produces earnings frameworks, index vs. stock analyses, central bank explainers, and household wealth guides."
     },
     {
-      "id": "seo-strategist",
-      "name": "Technical SEO Lead",
-      "role": "Search Architecture & Analytics",
-      "bio": "Leads crawlability audits, Schema.org structured data, Search Console readiness, and GA4 instrumentation."
+      "id": "tech-desk",
+      "name": "Technology & AI Desk",
+      "role": "Software, Cloud & Web Architecture",
+      "bio": "Tests developer tools, tracks AI infrastructure economics, and publishes hands-on Next.js and SEO benchmarks."
     },
     {
-      "id": "ui-engineer",
-      "name": "Design Systems Engineer",
-      "role": "UI Primitives & Motion",
-      "bio": "Maintains CSS variable tokens, accessible shadcn/ui components, and GSAP + Lenis interactions."
+      "id": "advisory-desk",
+      "name": "Platform & Growth Advisory",
+      "role": "Core Web Vitals, Payload CMS & Partnerships",
+      "bio": "Helps media brands and SaaS teams build 95+ Lighthouse web platforms and manages native editorial sponsorships."
     }
   ]
 }

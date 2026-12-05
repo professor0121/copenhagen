@@ -22,9 +22,9 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import {
-  getBlogCategoryBySlug,
-  getBlogContent,
-  getBlogPostsByCategory,
+  fetchBlogCategoryBySlug,
+  fetchBlogContent,
+  fetchBlogPostsByCategory,
   getFaqsContent,
   getServicesCatalogContent,
   getSharedSectionsContent,
@@ -36,8 +36,9 @@ interface BlogCategoryPageProps {
   params: Promise<{ slug: string }>;
 }
 
-export function generateStaticParams(): Array<{ slug: string }> {
-  return getBlogContent().categories.map((category) => ({
+export async function generateStaticParams(): Promise<Array<{ slug: string }>> {
+  const blog = await fetchBlogContent();
+  return blog.categories.map((category) => ({
     slug: category.slug,
   }));
 }
@@ -46,7 +47,7 @@ export async function generateMetadata({
   params,
 }: BlogCategoryPageProps): Promise<Metadata> {
   const { slug } = await params;
-  const category = getBlogCategoryBySlug(slug);
+  const category = await fetchBlogCategoryBySlug(slug);
 
   if (!category) {
     return buildPageMetadata({
@@ -67,14 +68,14 @@ export default async function BlogCategoryPage({
   params,
 }: BlogCategoryPageProps) {
   const { slug } = await params;
-  const blog = getBlogContent();
-  const category = getBlogCategoryBySlug(slug);
+  const blog = await fetchBlogContent();
+  const category = await fetchBlogCategoryBySlug(slug);
 
   if (!category) {
     notFound();
   }
 
-  const posts = getBlogPostsByCategory(category.slug);
+  const posts = await fetchBlogPostsByCategory(category.slug);
   const shared = getSharedSectionsContent();
   const { services } = getServicesCatalogContent();
   const faqs = getFaqsContent();

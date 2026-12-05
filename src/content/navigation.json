@@ -1,20 +1,21 @@
 {
   "header": [
     { "label": "Home", "href": "/" },
-    { "label": "About", "href": "/about" },
+    { "label": "Public Works", "href": "/work" },
     { "label": "Services", "href": "/services" },
     { "label": "Pricing", "href": "/pricing" },
-    { "label": "Blog", "href": "/blog" }
+    { "label": "Journal", "href": "/blog" },
+    { "label": "About", "href": "/about" }
   ],
   "cta": {
-    "label": "Contact",
+    "label": "Partner With Us",
     "href": "/contact"
   },
   "footerColumns": [
     {
-      "title": "Publication",
+      "title": "Editorial Desks",
       "links": [
-        { "label": "All Articles", "href": "/blog" },
+        { "label": "All Briefings", "href": "/blog" },
         { "label": "Share Market", "href": "/blog/category/share-market" },
         { "label": "Technology & AI", "href": "/blog/category/technology-ai" },
         { "label": "Global News", "href": "/blog/category/global-news" },
@@ -22,12 +23,12 @@
       ]
     },
     {
-      "title": "Company",
+      "title": "Advisory & Works",
       "links": [
-        { "label": "Business & Startups", "href": "/blog/category/business" },
-        { "label": "Lifestyle & Focus", "href": "/blog/category/lifestyle" },
+        { "label": "Public Works", "href": "/work" },
         { "label": "Services", "href": "/services" },
-        { "label": "Pricing", "href": "/pricing" },
+        { "label": "Sponsorships & Pricing", "href": "/pricing" },
+        { "label": "Business & Startups", "href": "/blog/category/business" },
         { "label": "Contact", "href": "/contact" }
       ]
     }

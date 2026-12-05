@@ -1,69 +1,67 @@
 {
   "seo": {
-    "title": "Pricing",
-    "description": "Transparent engagement tiers for Next.js architecture, technical SEO implementation, and enterprise web development.",
-    "keywords": ["web development pricing", "Next.js engagement", "technical SEO packages"]
+    "title": "Sponsorships, Products & Advisory Pricing",
+    "description": "Sponsor Copenhagen's weekly editorial dispatch, unlock productized SEO & Core Web Vitals audits, or partner on full Payload + Next.js builds.",
+    "keywords": ["editorial sponsorships", "Core Web Vitals audit pricing", "Next.js advisory pricing"]
   },
-  "eyebrow": "Pricing & Engagements",
-  "title": "Structured tiers tailored to your platform stage.",
-  "subtitle": "Configurable engagement placeholders in src/content/pages/pricing.json. Update figures and scope to match your commercial model.",
+  "eyebrow": "Sponsorships & Services",
+  "title": "Transparent packages for sponsors, brands, and engineering teams.",
+  "subtitle": "Monetize attention ethically through native editorial placements or commission our engineering team to build your high-ranking platform.",
   "tiers": [
     {
-      "id": "foundation",
-      "name": "Core Foundation",
-      "priceLabel": "Custom Scope",
-      "billingNote": "Ideal for early launch & technical audit",
-      "description": "Essential Next.js App Router setup, tokenized design system, and baseline technical SEO.",
+      "id": "sponsor",
+      "name": "Newsletter & Desk Sponsor",
+      "priceLabel": "$490",
+      "billingNote": "Per weekly dispatch & category placement",
+      "description": "Native sponsor placement across our Weekly Dispatch newsletter and high-intent editorial category hubs.",
       "features": [
-        "Strict TypeScript + Tailwind CSS + shadcn/ui setup",
-        "Centralized CSS variable palette & Light/Dark switcher",
-        "Metadata API, sitemap.ts, robots.ts & Organization JSON-LD",
-        "Typecheck, ESLint & production build validation"
+        "Dedicated headline + 60-word editorial sponsor block",
+        "100% UTM-tracked CTA link with post-campaign click report",
+        "Category alignment across Markets, Tech & AI, or Business",
+        "Zero intrusive popups—respects reader trust & CTR"
       ],
       "cta": {
-        "label": "Inquire About Foundation",
-        "href": "/contact?plan=foundation"
+        "label": "Book Sponsorship Slot",
+        "href": "/contact?plan=sponsor"
       }
     },
     {
-      "id": "growth",
-      "name": "Growth Platform",
-      "badge": "Recommended",
+      "id": "audit-sprint",
+      "name": "SEO & Performance Sprint",
+      "badge": "Most Popular",
       "highlighted": true,
-      "priceLabel": "Fixed Milestone",
-      "billingNote": "Full marketing site + blog + technical SEO",
-      "description": "Complete multi-page architecture with centralized JSON CMS layer, analytics, and GSAP motion.",
+      "priceLabel": "$2,400",
+      "billingNote": "Fixed 2-week productized delivery",
+      "description": "Complete Core Web Vitals overhaul, technical SEO remediation, and Payload CMS + Cloudflare D1 integration.",
       "features": [
-        "All Core Foundation deliverables",
-        "Service, Pricing, About, Contact & Blog routes",
-        "GSAP ScrollTrigger + Lenis smooth scroll integration",
-        "GA4 / GTM / Meta Pixel event tracking utilities",
-        "Schema.org Service, Article & BreadcrumbList markup"
+        "Mobile Lighthouse optimization targeting 95–100 & 0 CLS",
+        "App Router Metadata API, sitemap.xml, robots.txt & JSON-LD",
+        "Payload Admin (/admin) + Cloudflare D1 + tag-based ISR caching",
+        "Automated AI draft workflow endpoint + editorial checklist"
       ],
       "cta": {
-        "label": "Start Growth Engagement",
-        "href": "/contact?plan=growth"
+        "label": "Book 2-Week Sprint",
+        "href": "/contact?plan=audit-sprint"
       }
     },
     {
       "id": "enterprise",
-      "name": "Enterprise Retainer",
-      "priceLabel": "Monthly Partnership",
-      "billingNote": "Ongoing architecture, SEO & Core Web Vitals",
-      "description": "Continuous engineering, Search Console monitoring, experimentation, and feature expansion.",
+      "name": "Flagship Media Partner",
+      "priceLabel": "$4,800 / mo",
+      "billingNote": "Ongoing platform engineering & organic growth",
+      "description": "Dedicated senior web architecture, continuous Search Console optimization, and custom revenue integrations.",
       "features": [
-        "Dedicated senior architecture & technical SEO support",
-        "Core Web Vitals (LCP, INP, CLS) profiling & tuning",
-        "Custom API integrations via Axios & TanStack Query",
-        "Ongoing content optimization & technical audits"
+        "Full custom multi-category publication or SaaS marketing site",
+        "Stripe memberships, affiliate comparison engines & ad-slot tuning",
+        "Monthly technical SEO, Discover & Core Web Vitals monitoring",
+        "Priority Slack & architecture review access"
       ],
       "cta": {
-        "label": "Discuss Enterprise Needs",
+        "label": "Apply for Retainer",
         "href": "/contact?plan=enterprise"
       }
     }
   ],
-  "faqHeading": "Frequently Asked Questions",
-  "faqSubheading": "Common questions around project architecture, content management, and SEO readiness."
+  "faqHeading": "Sponsorship & Engagement FAQ",
+  "faqSubheading": "Clear answers on editorial independence, technical deliverables, and campaign attribution."
 }
-

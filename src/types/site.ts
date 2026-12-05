@@ -230,3 +230,24 @@ export interface SharedSectionsContent {
     items: StandardItem[];
   };
 }
+
+export interface PublicWorkItem {
+  slug: string;
+  category: string;
+  year: string;
+  title: string;
+  summary: string;
+  image: string;
+  imageAlt: string;
+  metrics: string[];
+  deliverables: string[];
+  href: string;
+}
+
+export interface WorksCatalogContent {
+  seo: PageSeoCopy;
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  works: PublicWorkItem[];
+}

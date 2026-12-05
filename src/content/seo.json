@@ -1,14 +1,15 @@
 {
   "titleTemplate": "%s | Copenhagen",
-  "defaultTitle": "Copenhagen — Modern Digital Engineering & Web Architecture",
-  "defaultDescription": "Production-ready web architecture built with Next.js, TypeScript, accessible UI primitives, technical SEO, and performance-first engineering.",
+  "defaultTitle": "Copenhagen — Independent Briefings, Public Works & Digital Advisory",
+  "defaultDescription": "Research-backed briefings across Share Market, Technology & AI, Global Economy, Personal Finance, Business, and Lifestyle—paired with public works and technical SEO advisory.",
   "keywords": [
-    "web engineering",
-    "Next.js architecture",
-    "technical SEO",
-    "enterprise web development"
+    "Copenhagen publication",
+    "share market analysis",
+    "technology and AI briefings",
+    "global economy news",
+    "personal finance guides",
+    "technical SEO and Next.js"
   ],
   "locale": "en_US",
-  "ogImagePath": "/og-image.png"
+  "ogImagePath": "/opengraph-image"
 }
-

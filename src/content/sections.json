@@ -1,76 +1,76 @@
 {
   "metricsStrip": [
     {
-      "label": "Type Safety",
-      "value": "Strict TS",
-      "detail": "Zero any across UI, loaders & APIs"
+      "label": "Search & A11y",
+      "value": "100 / 100",
+      "detail": "Verified Lighthouse SEO, Accessibility & Best Practices"
     },
     {
-      "label": "Persistence",
-      "value": "JSON + Zod",
-      "detail": "Schema-validated static content layer"
+      "label": "Editorial Scope",
+      "value": "6 Verticals",
+      "detail": "Markets, AI & Tech, Global News, Finance, Business & Lifestyle"
     },
     {
-      "label": "Accessibility",
-      "value": "WCAG 2.2 AA",
-      "detail": "Semantic HTML & reduced-motion safe"
+      "label": "Layout Stability",
+      "value": "0.00 CLS",
+      "detail": "Reserved media & ad slots with instant ISR edge caching"
     },
     {
-      "label": "Search Ready",
-      "value": "JSON-LD + SEO",
-      "detail": "Native App Router metadata & sitemaps"
+      "label": "CMS & D1 Ready",
+      "value": "Payload + D1",
+      "detail": "Embedded /admin + Cloudflare D1 + AI automation pipeline"
     }
   ],
   "processSection": {
-    "eyebrow": "Methodology",
-    "heading": "Consistent Three-Phase Delivery",
-    "subheading": "Every engagement follows an auditable architecture, implementation, and validation workflow.",
+    "eyebrow": "How We Deliver",
+    "heading": "Three-Phase Editorial & Engineering Loop",
+    "subheading": "From research and technical audits to cached global delivery and measurable revenue.",
     "steps": [
       {
         "step": "01",
-        "title": "Analyze & Audit",
-        "description": "Inspect existing requirements, URL structure, performance bottlenecks, and design constraints before writing code."
+        "title": "Research & Intent Mapping",
+        "description": "Audit high-intent search queries, primary financial/technical sources, and existing Core Web Vitals bottlenecks."
       },
       {
         "step": "02",
-        "title": "Architect & Tokenize",
-        "description": "Establish CSS custom properties, strict TypeScript interfaces, reusable components, and Schema.org structured data."
+        "title": "Structured Build & Caching",
+        "description": "Implement Payload collections on Cloudflare D1, tag-based ISR caching, Schema.org JSON-LD, and conversion-ready monetization blocks."
       },
       {
         "step": "03",
-        "title": "Validate & Deliver",
-        "description": "Verify TypeScript strict mode, ESLint, responsive breakpoints, accessibility, and clean static production builds."
+        "title": "Verify & Compound",
+        "description": "Validate Lighthouse 95–100 scores, monitor Google Search Console impressions, and refine high-converting content."
       }
     ]
   },
   "standardsSection": {
-    "eyebrow": "Engineering Baseline",
-    "heading": "Included Across Every Engagement",
-    "subheading": "Non-negotiable production standards built into every route, component, and deployment.",
+    "eyebrow": "Production Standards",
+    "heading": "Built Into Every Page & Publication",
+    "subheading": "Consistent design tokens, search compliance, and clean state architecture across the entire platform.",
     "items": [
       {
         "id": "tokens",
         "icon": "layers",
-        "title": "Centralized CSS Variables",
-        "description": "Brand colors, radii, spacing, and typography live in globals.css for effortless light/dark theming and future rebrands."
+        "title": "Unified Nordic Design Tokens",
+        "description": "CSS custom properties power zero-flash Light, Dark, and System themes with WCAG AA/AAA contrast compliance."
       },
       {
         "id": "seo",
         "icon": "search",
-        "title": "Technical SEO & Canonicals",
-        "description": "Programmatic sitemap.ts, robots.ts, canonical URLs, and verified Schema.org JSON-LD blocks on every page."
+        "title": "100% Technical SEO Coverage",
+        "description": "Canonical URLs, programmatic sitemaps, RSS (/feed.xml), Discover large-image directives, and rich JSON-LD markup."
       },
       {
         "id": "motion",
         "icon": "zap",
-        "title": "GSAP + Lenis Choreography",
-        "description": "Smooth scroll and subtle onload/onhover animations with automatic cleanup and prefers-reduced-motion fallbacks."
+        "title": "Zero-Bloat Core Web Vitals",
+        "description": "Server Components by default, inline critical CSS, GPU-composited scroll reveals, and deferred desktop smooth scroll."
       },
       {
         "id": "security",
         "icon": "shield",
-        "title": "Validated Inputs & Headers",
-        "description": "Zod runtime validation, strict security response headers, and centralized Axios + TanStack Query state handling."
+        "title": "Validated APIs & Automation",
+        "description": "Zod runtime validation, strict security headers, and token-protected Payload webhook & AI authoring endpoints."
       }
     ]
   }
