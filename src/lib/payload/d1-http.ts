@@ -61,7 +61,6 @@ async function callD1Endpoint<T>(
       "Content-Type": "application/json",
     },
     body: JSON.stringify({ sql, params }),
-    cache: "no-store",
   });
 
   const data = (await response.json()) as CloudflareApiResponse<T>;

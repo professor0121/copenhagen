@@ -13,7 +13,7 @@ import faqsJson from "@/content/faqs.json";
 import blogJson from "@/content/blog/posts.json";
 import sectionsJson from "@/content/sections.json";
 import worksJson from "@/content/works/works.json";
-import { getPayloadClient } from "@/lib/payload/client";
+import { getPayloadClient, isD1BindingReady } from "@/lib/payload/client";
 import type {
   AboutPageContent,
   ContactPageContent,
@@ -613,6 +613,15 @@ export async function fetchBlogContent(): Promise<BlogContentData> {
   const local = getBlogContent();
 
   try {
+    if (!(await isD1BindingReady())) {
+      return {
+        heading: local.heading,
+        subheading: local.subheading,
+        categories: local.categories,
+        posts: [],
+      };
+    }
+
     const cached = await queryPayloadCategoriesAndPosts();
     if (!cached) {
       return {
@@ -672,6 +681,10 @@ export async function fetchWorksCatalogContent(): Promise<WorksCatalogContent> {
   const local = getWorksCatalogContent();
 
   try {
+    if (!(await isD1BindingReady())) {
+      return local;
+    }
+
     const works = await queryPayloadWorks();
     if (!works || works.length === 0) {
       return local;
