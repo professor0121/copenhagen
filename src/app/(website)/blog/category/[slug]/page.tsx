@@ -4,6 +4,8 @@ import { ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import { BlogCard } from "@/components/blog/BlogCard";
 import { CategoryFilter } from "@/components/blog/CategoryFilter";
+import { EditorialDisclaimer } from "@/components/blog/EditorialDisclaimer";
+import { NewsletterCard } from "@/components/blog/NewsletterCard";
 import { CtaBanner } from "@/components/common/CtaBanner";
 import { PageHeader } from "@/components/common/PageHeader";
 import { RevealGroup } from "@/components/common/RevealGroup";
@@ -11,7 +13,6 @@ import { Section } from "@/components/common/Section";
 import { FaqGridSection } from "@/components/sections/FaqGridSection";
 import { MetricsStripSection } from "@/components/sections/MetricsStripSection";
 import { ServicesCarouselSection } from "@/components/sections/ServicesCarouselSection";
-import { StandardsGridSection } from "@/components/sections/StandardsGridSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
   Card,
@@ -56,7 +57,7 @@ export async function generateMetadata({
   }
 
   return buildPageMetadata({
-    title: `${category.name} Articles`,
+    title: `${category.name} — Editorial Desk`,
     description: category.description,
     path: `/blog/category/${category.slug}`,
   });
@@ -95,7 +96,7 @@ export default async function BlogCategoryPage({
           { name: "Blog", href: "/blog" },
           { name: category.name, href: `/blog/category/${category.slug}` },
         ]}
-        eyebrow="Blog Category"
+        eyebrow="Editorial Vertical"
         title={category.name}
         subtitle={category.description}
       />
@@ -105,6 +106,10 @@ export default async function BlogCategoryPage({
 
       {/* 3. Category Filter & Filtered Articles Grid */}
       <Section className="border-t border-border bg-surface/50">
+        {category.isYMYL ? (
+          <EditorialDisclaimer categoryName={category.name} />
+        ) : null}
+
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
           <CategoryFilter
             categories={blog.categories}
@@ -117,8 +122,13 @@ export default async function BlogCategoryPage({
 
         {posts.length > 0 ? (
           <RevealGroup mode="scroll" className="mt-8 grid gap-6 md:grid-cols-2">
-            {posts.map((post) => (
-              <BlogCard key={post.slug} post={post} category={category} />
+            {posts.map((post, idx) => (
+              <BlogCard
+                key={post.slug}
+                post={post}
+                category={category}
+                priority={idx === 0}
+              />
             ))}
           </RevealGroup>
         ) : (
@@ -128,7 +138,7 @@ export default async function BlogCategoryPage({
         )}
       </Section>
 
-      {/* 4. Browse All Categories */}
+      {/* 4. Browse All 6 Categories */}
       <Section className="border-t border-border">
         <p className="font-mono text-xs uppercase tracking-wider text-secondary">
           Topics
@@ -136,7 +146,10 @@ export default async function BlogCategoryPage({
         <h2 className="mt-2 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
           All Editorial Categories
         </h2>
-        <RevealGroup mode="scroll" className="mt-8 grid gap-6 md:grid-cols-3">
+        <RevealGroup
+          mode="scroll"
+          className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        >
           {blog.categories.map((item) => (
             <Card
               key={item.slug}
@@ -163,20 +176,20 @@ export default async function BlogCategoryPage({
         </RevealGroup>
       </Section>
 
-      {/* 5. Engineering Baseline */}
-      <StandardsGridSection
-        eyebrow={shared.standardsSection.eyebrow}
-        heading={shared.standardsSection.heading}
-        subheading={shared.standardsSection.subheading}
-        items={shared.standardsSection.items}
-        className="bg-surface/50"
-      />
+      {/* 5. Category Newsletter Subscription */}
+      <Section className="border-t border-border bg-surface/50">
+        <NewsletterCard
+          topic={category.slug}
+          heading={`Get ${category.name} Briefings`}
+          description={`Subscribe for weekly research-backed updates from our ${category.name} desk.`}
+        />
+      </Section>
 
       {/* 6. Related Capabilities Carousel */}
       <ServicesCarouselSection
         eyebrow="Capabilities"
         heading="Explore Our Services"
-        subheading="Turn architectural research into reliable Next.js software."
+        subheading="Turn editorial research into reliable Next.js software."
         services={services}
       />
 
@@ -186,7 +199,7 @@ export default async function BlogCategoryPage({
       {/* 8. Common CTA Banner */}
       <CtaBanner
         title="Ready to collaborate with Copenhagen?"
-        description="Start a project conversation about web engineering, design systems, or technical SEO."
+        description="Start a project conversation about web engineering, editorial platforms, or sponsorships."
         actionLabel="Get in Touch"
         actionHref="/contact"
         trackingLocation={`blog_category_${category.slug}_cta`}

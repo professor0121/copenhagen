@@ -12,26 +12,29 @@
   },
   "footerColumns": [
     {
-      "title": "Company",
+      "title": "Publication",
       "links": [
-        { "label": "Home", "href": "/" },
-        { "label": "About", "href": "/about" },
-        { "label": "Pricing", "href": "/pricing" },
-        { "label": "Contact", "href": "/contact" }
+        { "label": "All Articles", "href": "/blog" },
+        { "label": "Share Market", "href": "/blog/category/share-market" },
+        { "label": "Technology & AI", "href": "/blog/category/technology-ai" },
+        { "label": "Global News", "href": "/blog/category/global-news" },
+        { "label": "Personal Finance", "href": "/blog/category/personal-finance" }
       ]
     },
     {
-      "title": "Capabilities",
+      "title": "Company",
       "links": [
-        { "label": "All Services", "href": "/services" },
-        { "label": "Web Engineering", "href": "/services/web-engineering" },
-        { "label": "Technical SEO", "href": "/services/technical-seo-architecture" },
-        { "label": "Engineering Blog", "href": "/blog" }
+        { "label": "Business & Startups", "href": "/blog/category/business" },
+        { "label": "Lifestyle & Focus", "href": "/blog/category/lifestyle" },
+        { "label": "Services", "href": "/services" },
+        { "label": "Pricing", "href": "/pricing" },
+        { "label": "Contact", "href": "/contact" }
       ]
     }
   ],
   "legalLinks": [
     { "label": "Privacy Policy", "href": "/privacy" },
-    { "label": "Terms of Service", "href": "/terms" }
+    { "label": "Terms of Service", "href": "/terms" },
+    { "label": "RSS Feed", "href": "/feed.xml" }
   ]
 }

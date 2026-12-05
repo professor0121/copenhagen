@@ -56,6 +56,7 @@ export function HomeSections({
   categories,
   shared,
 }: HomeSectionsProps) {
+  const featuredPosts = posts.filter((_, idx) => idx % 2 === 0);
   return (
     <div>
       {/* 1. Home Hero Slider */}
@@ -231,11 +232,12 @@ export function HomeSections({
         </RevealGroup>
       </Section>
 
-      {/* 7. Latest Engineering Journal Carousel */}
+      {/* 7. Latest Engineering & Editorial Journal Carousel */}
       <BlogCarouselSection
-        heading="Latest from the Journal"
-        subheading="Architecture essays, technical SEO checklists, and design-system implementation notes."
-        posts={posts}
+        eyebrow="6 Editorial Verticals"
+        heading="Latest Across Markets, Tech, Global News & More"
+        subheading="Browse curated briefings across Share Market, Technology & AI, Global Economy, Personal Finance, Business, and Lifestyle."
+        posts={featuredPosts}
         categories={categories}
       />
 

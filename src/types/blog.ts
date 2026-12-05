@@ -2,6 +2,7 @@ export interface BlogCategory {
   slug: string;
   name: string;
   description: string;
+  isYMYL?: boolean;
 }
 
 export interface BlogAuthor {
@@ -26,6 +27,7 @@ export interface BlogPost {
   imageAlt: string;
   author: BlogAuthor;
   tags: string[];
+  isYMYL?: boolean;
   sections: BlogSection[];
 }
 

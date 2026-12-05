@@ -17,7 +17,7 @@ export function CategoryFilter({
         href="/blog"
         aria-current={!activeSlug ? "page" : undefined}
         className={cn(
-          "rounded-full border px-4 py-1.5 text-sm font-medium transition-colors",
+          "inline-flex min-h-10 items-center rounded-full border px-4 py-1.5 text-sm font-medium transition-colors",
           !activeSlug
             ? "border-primary bg-primary text-primary-foreground"
             : "border-border bg-surface text-muted-foreground hover:text-foreground"
@@ -33,7 +33,7 @@ export function CategoryFilter({
             href={`/blog/category/${category.slug}`}
             aria-current={isActive ? "page" : undefined}
             className={cn(
-              "rounded-full border px-4 py-1.5 text-sm font-medium transition-colors",
+              "inline-flex min-h-10 items-center rounded-full border px-4 py-1.5 text-sm font-medium transition-colors",
               isActive
                 ? "border-primary bg-primary text-primary-foreground"
                 : "border-border bg-surface text-muted-foreground hover:text-foreground"
@@ -46,4 +46,3 @@ export function CategoryFilter({
     </nav>
   );
 }
-

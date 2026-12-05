@@ -61,7 +61,8 @@ const themeInitScript = `
 const hasAnalyticsEnabled = Boolean(
   process.env.NEXT_PUBLIC_GA4_ID ||
     process.env.NEXT_PUBLIC_GTM_ID ||
-    process.env.NEXT_PUBLIC_META_PIXEL_ID
+    process.env.NEXT_PUBLIC_META_PIXEL_ID ||
+    process.env.NEXT_PUBLIC_ADSENSE_CLIENT
 );
 
 export default function RootLayout({

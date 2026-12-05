@@ -4,7 +4,8 @@ import { buildCanonicalUrl } from "@/lib/seo/canonical";
 import type { PageSeoInput } from "@/types/seo";
 
 /**
- * Generates consistent, Next.js App Router Metadata for pages and layouts.
+ * Generates consistent, Next.js App Router Metadata for pages and layouts,
+ * including Google Discover large image preview directives.
  */
 export function buildPageMetadata(input: PageSeoInput = {}): Metadata {
   const seo = getSeoConfig();
@@ -22,7 +23,17 @@ export function buildPageMetadata(input: PageSeoInput = {}): Metadata {
     },
     robots: input.noIndex
       ? { index: false, follow: false }
-      : { index: true, follow: true },
+      : {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+          },
+        },
     openGraph: {
       type: "website",
       locale: seo.locale,
@@ -48,4 +59,3 @@ export function buildPageMetadata(input: PageSeoInput = {}): Metadata {
     },
   };
 }
-

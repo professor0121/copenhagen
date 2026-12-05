@@ -80,14 +80,21 @@ export function buildServiceSchema(service: ServiceItem) {
 export function buildArticleSchema(post: BlogPost) {
   const site = getSiteConfig();
   const url = buildCanonicalUrl(`/blog/${post.slug}`);
+  const imageUrl = post.image.startsWith("http")
+    ? post.image
+    : buildCanonicalUrl(post.image);
 
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: post.title,
     description: post.excerpt,
+    image: [imageUrl],
     datePublished: post.publishedAt,
     dateModified: post.updatedAt ?? post.publishedAt,
+    articleSection: post.categorySlug,
+    keywords: post.tags.join(", "),
+    isAccessibleForFree: true,
     url,
     mainEntityOfPage: {
       "@type": "WebPage",

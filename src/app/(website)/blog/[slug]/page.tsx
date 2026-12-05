@@ -3,7 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Clock } from "lucide-react";
+import { AdSlot } from "@/components/blog/AdSlot";
 import { CategoryFilter } from "@/components/blog/CategoryFilter";
+import { EditorialDisclaimer } from "@/components/blog/EditorialDisclaimer";
+import { NewsletterCard } from "@/components/blog/NewsletterCard";
 import { CtaBanner } from "@/components/common/CtaBanner";
 import { PageHeader } from "@/components/common/PageHeader";
 import { RevealGroup } from "@/components/common/RevealGroup";
@@ -27,6 +30,13 @@ import { buildPageMetadata } from "@/lib/seo/metadata";
 
 interface BlogDetailPageProps {
   params: Promise<{ slug: string }>;
+}
+
+function toAnchorId(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
 }
 
 export function generateStaticParams(): Array<{ slug: string }> {
@@ -53,6 +63,7 @@ export async function generateMetadata({
     title: post.title,
     description: post.excerpt,
     keywords: post.tags,
+    ogImage: post.image,
     path: `/blog/${post.slug}`,
   });
 }
@@ -67,8 +78,16 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
 
   const blog = getBlogContent();
   const category = getBlogCategoryBySlug(post.categorySlug);
-  const relatedPosts = blog.posts.filter((item) => item.slug !== post.slug);
+  const relatedPosts = blog.posts
+    .filter((item) => item.slug !== post.slug)
+    .sort((a, b) =>
+      a.categorySlug === post.categorySlug && b.categorySlug !== post.categorySlug
+        ? -1
+        : 1
+    )
+    .slice(0, 4);
   const { services } = getServicesCatalogContent();
+  const showFinancialDisclaimer = Boolean(post.isYMYL || category?.isYMYL);
 
   return (
     <>
@@ -103,7 +122,9 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
               alt={post.imageAlt}
               fill
               priority
-              sizes="(max-width: 1200px) 100vw, 1200px"
+              fetchPriority="high"
+              quality={75}
+              sizes="(max-width: 1200px) 94vw, 1160px"
               className="object-cover"
             />
           </div>
@@ -112,8 +133,17 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
               By <strong className="text-foreground">{post.author.name}</strong>{" "}
               &middot; {post.author.role}
             </span>
-            <div className="flex items-center gap-4 font-mono">
-              <time dateTime={post.publishedAt}>{post.publishedAt}</time>
+            <div className="flex flex-wrap items-center gap-4 font-mono">
+              <span>
+                Published{" "}
+                <time dateTime={post.publishedAt}>{post.publishedAt}</time>
+              </span>
+              {post.updatedAt ? (
+                <span>
+                  Updated{" "}
+                  <time dateTime={post.updatedAt}>{post.updatedAt}</time>
+                </span>
+              ) : null}
               <span className="inline-flex items-center gap-1.5">
                 <Clock className="h-3.5 w-3.5" aria-hidden="true" />
                 {post.readingTimeMinutes} min read
@@ -123,7 +153,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
         </div>
       </Section>
 
-      {/* 3. Article Body & Section Outline */}
+      {/* 3. Article Body, Jump-Link Outline & YMYL Disclaimer */}
       <Section className="border-t border-border bg-surface/50">
         <div className="grid gap-10 lg:grid-cols-12">
           <aside className="lg:col-span-4">
@@ -132,37 +162,62 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                 <span className="font-mono text-xs uppercase tracking-wider text-secondary">
                   In This Article
                 </span>
-                <CardTitle className="mt-1 text-lg">Outline</CardTitle>
-                <ul className="mt-3 space-y-2.5 text-sm text-muted-foreground">
-                  {post.sections.map((section, idx) => (
-                    <li key={section.heading}>
-                      <span className="font-mono text-xs text-secondary">
-                        0{idx + 1}.{" "}
-                      </span>
-                      <span className="text-foreground">{section.heading}</span>
-                    </li>
-                  ))}
+                <CardTitle className="mt-1 text-lg">Contents</CardTitle>
+                <ul className="mt-3 space-y-2.5 text-sm">
+                  {post.sections.map((section, idx) => {
+                    const anchorId = toAnchorId(section.heading);
+                    return (
+                      <li key={section.heading}>
+                        <a
+                          href={`#${anchorId}`}
+                          className="inline-flex items-start gap-2 text-muted-foreground transition-colors hover:text-foreground"
+                        >
+                          <span className="font-mono text-xs text-secondary">
+                            0{idx + 1}.
+                          </span>
+                          <span>{section.heading}</span>
+                        </a>
+                      </li>
+                    );
+                  })}
                 </ul>
               </CardHeader>
             </Card>
           </aside>
 
-          <article className="space-y-10 lg:col-span-8">
-            {post.sections.map((section) => (
-              <div key={section.heading} className="space-y-4">
-                <h2 className="text-2xl font-semibold tracking-tight text-foreground">
-                  {section.heading}
-                </h2>
-                {section.paragraphs.map((paragraph) => (
-                  <p
-                    key={paragraph}
-                    className="text-base leading-relaxed text-muted-foreground sm:text-lg"
+          <article className="space-y-8 lg:col-span-8">
+            {showFinancialDisclaimer ? (
+              <EditorialDisclaimer categoryName={category?.name} />
+            ) : null}
+
+            <AdSlot slotId="article-top-banner" />
+
+            <div className="space-y-10">
+              {post.sections.map((section) => {
+                const anchorId = toAnchorId(section.heading);
+                return (
+                  <div
+                    key={section.heading}
+                    id={anchorId}
+                    className="scroll-mt-24 space-y-4"
                   >
-                    {paragraph}
-                  </p>
-                ))}
-              </div>
-            ))}
+                    <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+                      {section.heading}
+                    </h2>
+                    {section.paragraphs.map((paragraph) => (
+                      <p
+                        key={paragraph}
+                        className="text-base leading-relaxed text-muted-foreground sm:text-lg"
+                      >
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                );
+              })}
+            </div>
+
+            <AdSlot slotId="article-bottom-rectangle" format="rectangle" />
 
             <div className="flex flex-wrap items-center justify-between gap-4 border-t border-border pt-6">
               <div className="flex flex-wrap gap-2">
@@ -188,7 +243,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
         </div>
       </Section>
 
-      {/* 4. Practice Takeaways */}
+      {/* 4. Key Takeaways */}
       <Section className="border-t border-border">
         <p className="font-mono text-xs uppercase tracking-wider text-secondary">
           Key Sections
@@ -214,21 +269,23 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
       <BlogCarouselSection
         eyebrow="Keep Reading"
         heading="More from the Journal"
-        subheading="Explore additional engineering notes and technical SEO guides."
+        subheading="Explore related briefings across our 6 editorial categories."
         posts={relatedPosts}
         categories={blog.categories}
         className="bg-surface/50"
       />
 
-      {/* 6. Browse Categories */}
-      <Section className="border-t border-border">
+      {/* 6. Newsletter Capture & Category Hub Filter */}
+      <Section className="border-t border-border space-y-10">
+        <NewsletterCard topic={post.categorySlug} />
+
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
           <div>
             <p className="font-mono text-xs uppercase tracking-wider text-secondary">
               Topics
             </p>
             <h2 className="mt-1 text-2xl font-semibold tracking-tight text-foreground">
-              Browse by Category
+              Browse All Categories
             </h2>
           </div>
           <CategoryFilter
@@ -241,18 +298,18 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
       {/* 7. Related Capabilities Carousel */}
       <ServicesCarouselSection
         eyebrow="Implementation"
-        heading="Related Services"
-        subheading="See how Copenhagen puts these engineering patterns into production."
+        heading="Related Capabilities"
+        subheading="Turn editorial authority and fast architecture into measurable organic growth."
         services={services}
         className="bg-surface/50"
       />
 
       {/* 8. Common CTA Banner */}
       <CtaBanner
-        title="Applying these patterns to your website?"
-        description="Explore our Next.js engineering and technical SEO services or start a conversation."
-        actionLabel="Explore Services"
-        actionHref="/services"
+        title="Interested in custom content platforms or sponsorships?"
+        description="Connect with the Copenhagen team to discuss editorial partnerships or web engineering."
+        actionLabel="Get in Touch"
+        actionHref="/contact"
         trackingLocation={`blog_${post.slug}_cta`}
       />
     </>

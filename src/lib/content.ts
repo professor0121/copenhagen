@@ -251,6 +251,7 @@ const blogSchema = z.object({
       slug: z.string().min(1),
       name: z.string().min(1),
       description: z.string().min(1),
+      isYMYL: z.boolean().optional(),
     })
   ),
   posts: z.array(
@@ -269,6 +270,7 @@ const blogSchema = z.object({
         role: z.string().min(1),
       }),
       tags: z.array(z.string().min(1)),
+      isYMYL: z.boolean().optional(),
       sections: z.array(
         z.object({
           heading: z.string().min(1),

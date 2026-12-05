@@ -8,6 +8,7 @@ import { trackPageView } from "@/lib/analytics/tracker";
 const GA4_ID = process.env.NEXT_PUBLIC_GA4_ID;
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
 const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID;
+const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
 
 function RoutePageViewTracker() {
   const pathname = usePathname();
@@ -69,6 +70,14 @@ export function AnalyticsScripts() {
             fbq('init', '${META_PIXEL_ID}');
           `}
         </Script>
+      ) : null}
+
+      {ADSENSE_CLIENT ? (
+        <Script
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+          crossOrigin="anonymous"
+          strategy="lazyOnload"
+        />
       ) : null}
 
       <RoutePageViewTracker />
