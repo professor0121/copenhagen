@@ -54,13 +54,19 @@ async function callD1Endpoint<T>(
     accountId
   )}/d1/database/${encodeURIComponent(databaseId)}/${endpoint}`;
 
+  const safeParams = params.map((value) => {
+    if (typeof value === "bigint") return Number(value);
+    if (value === undefined) return null;
+    return value;
+  });
+
   const response = await fetch(url, {
     method: "POST",
     headers: {
       Authorization: `Bearer ${apiToken}`,
       "Content-Type": "application/json",
     },
-    body: JSON.stringify({ sql, params }),
+    body: JSON.stringify({ sql, params: safeParams }),
   });
 
   const data = (await response.json()) as CloudflareApiResponse<T>;
